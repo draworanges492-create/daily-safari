@@ -1,0 +1,1938 @@
+{
+ "animals": 13576,
+ "terms": 20419,
+ "phoneticGroups": {
+  "ADR": [
+   "adder",
+   "eider"
+  ],
+  "KMNDR": [
+   "adder",
+   "eider"
+  ],
+  "SRK": [
+   "adder",
+   "sargo"
+  ],
+  "WLDK": [
+   "african-wild-dog",
+   "mallard",
+   "yak"
+  ],
+  "AKK": [
+   "akeke-e",
+   "akohekohe"
+  ],
+  "ALKTRKR": [
+   "alligator-gar",
+   "electric-ray"
+  ],
+  "ALPK": [
+   "alpaca",
+   "ili-pika",
+   "walleye"
+  ],
+  "ALPKS": [
+   "alpaca",
+   "arctic-fox"
+  ],
+  "KMNKR": [
+   "american-crow",
+   "common-hawker"
+  ],
+  "WL": [
+   "ammodile",
+   "walleye",
+   "whale",
+   "woylie"
+  ],
+  "SKD": [
+   "amphipod",
+   "cicada",
+   "squid"
+  ],
+  "SNDFL": [
+   "amphipod",
+   "sand-fly"
+  ],
+  "ANDNKT": [
+   "andean-coot",
+   "andean-mountain-cat"
+  ],
+  "ANDNPT": [
+   "andean-potoo",
+   "indian-pitta"
+  ],
+  "AN": [
+   "anoa",
+   "sea-urchin"
+  ],
+  "ANL": [
+   "anole",
+   "nyala"
+  ],
+  "KRNFL": [
+   "aphid",
+   "crane-fly"
+  ],
+  "PX": [
+   "arapaima",
+   "baiji",
+   "pichi"
+  ],
+  "ARKTKXR": [
+   "arctic-char",
+   "arctic-shrew"
+  ],
+  "XR": [
+   "arctic-char",
+   "chiru",
+   "shrew"
+  ],
+  "KMNKL": [
+   "asian-koel",
+   "common-gull"
+  ],
+  "RSL": [
+   "asian-swamp-eel",
+   "ross-seal"
+  ],
+  "RKFX": [
+   "atlantic-wreckfish",
+   "scorpionfish"
+  ],
+  "BLKDDRL": [
+   "audubons-oriole",
+   "black-hooded-oriole"
+  ],
+  "AK": [
+   "auk",
+   "mariana-crow",
+   "yak"
+  ],
+  "AKS": [
+   "auk",
+   "cattle",
+   "yak"
+  ],
+  "S0RNBBK": [
+   "australian-boobook",
+   "mountain-brushtail-possum"
+  ],
+  "KRR": [
+   "australian-pied-cormorant",
+   "common-wood-pigeon",
+   "coruro",
+   "kelp-gull",
+   "little-penguin",
+   "rhea"
+  ],
+  "MNTNDK": [
+   "australian-shelduck",
+   "mountain-degu"
+  ],
+  "SRDN": [
+   "axolotl",
+   "sardine"
+  ],
+  "RTL": [
+   "badger",
+   "right-whale"
+  ],
+  "BJ": [
+   "baiji",
+   "budgerigar"
+  ],
+  "BLXRK": [
+   "bala-shark",
+   "blue-shark",
+   "bull-shark"
+  ],
+  "BLDKR": [
+   "bald-uakari",
+   "blue-duiker"
+  ],
+  "BLKTL": [
+   "bali-cattle",
+   "new-zealand-scaup"
+  ],
+  "BLKS": [
+   "balicassiao",
+   "snow-goose"
+  ],
+  "BNTNK": [
+   "banteng",
+   "bunting"
+  ],
+  "BNTNKS": [
+   "banteng",
+   "bunting"
+  ],
+  "BRWNKDRL": [
+   "bar-winged-oriole",
+   "bar-winged-rail"
+  ],
+  "BRDRL": [
+   "bare-eyed-rail",
+   "barred-rail"
+  ],
+  "BRNL": [
+   "barn-owl",
+   "tawny-owl"
+  ],
+  "BRL": [
+   "barreleye",
+   "bharal",
+   "brill"
+  ],
+  "BS": [
+   "basa-fish",
+   "bass",
+   "bee",
+   "boa-constrictor"
+  ],
+  "BKRT": [
+   "basa-fish",
+   "philippine-crocodile"
+  ],
+  "RK": [
+   "bass",
+   "rook",
+   "school-shark"
+  ],
+  "BT": [
+   "bat",
+   "betta",
+   "river-dolphin"
+  ],
+  "BTFX": [
+   "batfish",
+   "betta"
+  ],
+  "BKKL": [
+   "bay-coucal",
+   "biak-coucal"
+  ],
+  "BXSTNKRL": [
+   "beach-stone-curlew",
+   "bush-stone-curlew"
+  ],
+  "BR": [
+   "bear",
+   "beira",
+   "donkey",
+   "wild-boar"
+  ],
+  "BRS": [
+   "bear",
+   "rices-whale",
+   "wild-boar"
+  ],
+  "PKN": [
+   "bearded-dragon",
+   "fisher"
+  ],
+  "BLK": [
+   "beluga",
+   "bleak",
+   "blue-coua",
+   "mountain-black-eye"
+  ],
+  "WTL": [
+   "beluga",
+   "snowy-owl"
+  ],
+  "SR": [
+   "big-eared-opossum",
+   "sea-hare",
+   "serow",
+   "sora"
+  ],
+  "BLKBS": [
+   "black-baza",
+   "florida-bass"
+  ],
+  "BLKBR": [
+   "black-bear",
+   "forest-cobra"
+  ],
+  "BLKRP": [
+   "black-carp",
+   "black-crappie"
+  ],
+  "BLKKL": [
+   "black-coucal",
+   "black-eagle"
+  ],
+  "BLKKXRK": [
+   "black-cuckooshrike",
+   "blue-cuckooshrike"
+  ],
+  "BLKRS": [
+   "black-curassow",
+   "grouse"
+  ],
+  "BLKWN": [
+   "black-guan",
+   "blue-iguana"
+  ],
+  "BLKRN": [
+   "black-heron",
+   "black-rhinoceros",
+   "black-slug",
+   "blue-crane",
+   "blue-korhaan"
+  ],
+  "BLKLR": [
+   "black-howler",
+   "black-lory"
+  ],
+  "BLKT": [
+   "black-kite",
+   "goat"
+  ],
+  "BLKMNKN": [
+   "black-manakin",
+   "black-mannikin"
+  ],
+  "BLKRL": [
+   "black-oriole",
+   "black-rail",
+   "blue-coral"
+  ],
+  "BLKXK": [
+   "black-sparrowhawk",
+   "cormorant"
+  ],
+  "BLKBLDKK": [
+   "black-bellied-cuckoo",
+   "black-billed-cuckoo"
+  ],
+  "BLKPDKNKFXR": [
+   "black-capped-kingfisher",
+   "hombrons-kingfisher"
+  ],
+  "BLKPDTNJR": [
+   "black-capped-tanager",
+   "blue-capped-tanager"
+  ],
+  "BLKLRDPRT": [
+   "black-lored-parrot",
+   "blue-collared-parrot"
+  ],
+  "TLR": [
+   "bleak",
+   "tolai-hare"
+  ],
+  "BLKR": [
+   "blue-acara",
+   "cape-crow",
+   "pinyon-jay"
+  ],
+  "BLFNX": [
+   "blue-finch",
+   "eurasian-bullfinch"
+  ],
+  "DR": [
+   "blue-tang",
+   "deer",
+   "hydra"
+  ],
+  "BLL": [
+   "blue-whale",
+   "bluefin-trevally"
+  ],
+  "BLBRD": [
+   "bluebird",
+   "new-zealand-bellbird"
+  ],
+  "BLBK": [
+   "bluebuck",
+   "sockeye-salmon"
+  ],
+  "BLFNTN": [
+   "bluefin-tuna",
+   "tuna"
+  ],
+  "BLFX": [
+   "bluefish",
+   "pufferfish"
+  ],
+  "BBKT": [
+   "bobcat",
+   "indri"
+  ],
+  "BNKS": [
+   "bongo",
+   "skua"
+  ],
+  "BD": [
+   "boodie",
+   "bowhead-whale"
+  ],
+  "BRNXRK": [
+   "borneo-shark",
+   "brown-shrike"
+  ],
+  "BRN0RX": [
+   "borneo-thrush",
+   "brown-headed-thrush"
+  ],
+  "BTLNSDLFN": [
+   "bottlenose-dolphin",
+   "dolphin"
+  ],
+  "KRNL": [
+   "bowfin",
+   "green-hylia"
+  ],
+  "ARKTKL": [
+   "bowhead-whale",
+   "snowy-owl"
+  ],
+  "KFX": [
+   "boxfish",
+   "hagfish",
+   "hogfish",
+   "koi"
+  ],
+  "SMNK": [
+   "brine-shrimp",
+   "sea-mink",
+   "siamang"
+  ],
+  "SMNKS": [
+   "brine-shrimp",
+   "sea-mink",
+   "siamang"
+  ],
+  "TRN": [
+   "broad-toothed-mouse",
+   "tern"
+  ],
+  "BRNSNK": [
+   "bronzy-inca",
+   "brown-snake"
+  ],
+  "KRSL": [
+   "brown-bear",
+   "grey-seal"
+  ],
+  "BRNLR": [
+   "brown-howler",
+   "brown-lory"
+  ],
+  "BRNDDPRT": [
+   "brown-headed-parrot",
+   "brown-hooded-parrot"
+  ],
+  "KLK": [
+   "bushbaby",
+   "colugo",
+   "horsefly",
+   "kaluga"
+  ],
+  "MTT": [
+   "bushwren",
+   "mayotte-white-eye"
+  ],
+  "SMLT": [
+   "cabbage-white",
+   "flathead-grey-mullet"
+  ],
+  "KRSPNMS": [
+   "cairo-spiny-mouse",
+   "gray-spiny-mouse"
+  ],
+  "KNDR": [
+   "candiru",
+   "condor",
+   "goose"
+  ],
+  "MS": [
+   "cape-sparrow",
+   "european-anchovy",
+   "japanese-shrew-mole",
+   "moa",
+   "moose",
+   "mosquito",
+   "mouse"
+  ],
+  "KRKR": [
+   "caracara",
+   "grey-crow",
+   "kri-kri"
+  ],
+  "KRDNL": [
+   "cardinal",
+   "garden-eel"
+  ],
+  "KRDNLS": [
+   "cardinal",
+   "garden-eel"
+  ],
+  "KRP": [
+   "carp",
+   "crappie"
+  ],
+  "KRPS": [
+   "carp",
+   "crappie"
+  ],
+  "KT": [
+   "cat",
+   "coati",
+   "coot",
+   "coyote",
+   "goat",
+   "kite",
+   "red-faced-spider-monkey"
+  ],
+  "SKT": [
+   "cat",
+   "skate"
+  ],
+  "KTL": [
+   "cattle",
+   "long-eared-owl"
+  ],
+  "BL": [
+   "cattle",
+   "klosss-gibbon"
+  ],
+  "KS": [
+   "cattle",
+   "goose",
+   "great-spotted-woodpecker",
+   "hake",
+   "hawk",
+   "kea"
+  ],
+  "FR": [
+   "cattle",
+   "veery"
+  ],
+  "STR": [
+   "cattle",
+   "sea-otter"
+  ],
+  "PR": [
+   "chatham-pigeon",
+   "payara",
+   "siphonophore"
+  ],
+  "KRTT": [
+   "chickadee",
+   "great-white-shark",
+   "grey-tit"
+  ],
+  "XK": [
+   "chicken",
+   "cormorant"
+  ],
+  "XNSKRT": [
+   "chinese-egret",
+   "many-banded-krait"
+  ],
+  "WM": [
+   "chinese-hwamei",
+   "woma-python"
+  ],
+  "XKTPKL": [
+   "choco-tapaculo",
+   "chucao-tapaculo"
+  ],
+  "XKR": [
+   "chukar-partridge",
+   "shikra"
+  ],
+  "XN": [
+   "chunyi",
+   "huchen"
+  ],
+  "SNRSFNX": [
+   "cinereous-finch",
+   "sinai-rosefinch"
+  ],
+  "SNMNTL": [
+   "cinnamon-attila",
+   "cinnamon-teal"
+  ],
+  "KWK": [
+   "clam",
+   "quagga",
+   "quokka"
+  ],
+  "KTS": [
+   "coati",
+   "coot",
+   "coyote",
+   "kite"
+  ],
+  "KB": [
+   "cobia",
+   "goby",
+   "kob"
+  ],
+  "KBR": [
+   "cobra",
+   "ethiopian-wolf"
+  ],
+  "KD": [
+   "cod",
+   "goat",
+   "kudu"
+  ],
+  "KLT": [
+   "coleto",
+   "horse"
+  ],
+  "DS": [
+   "common-dace",
+   "hyrax"
+  ],
+  "KMNKK": [
+   "common-hawk-cuckoo",
+   "cuckoo"
+  ],
+  "SMRTN": [
+   "common-house-martin",
+   "marten"
+  ],
+  "KMNR": [
+   "common-iora",
+   "rhea"
+  ],
+  "XL": [
+   "common-rudd",
+   "south-american-gray-fox"
+  ],
+  "KK": [
+   "common-wood-pigeon",
+   "cuckoo",
+   "fairy-tern",
+   "kagu",
+   "kaka",
+   "potoo"
+  ],
+  "KNK": [
+   "conch",
+   "kiang"
+  ],
+  "KNKN": [
+   "concon",
+   "hartebeest"
+  ],
+  "KNXL": [
+   "cone-snail",
+   "mouse-deer"
+  ],
+  "KRL": [
+   "coral",
+   "curlew",
+   "gharial",
+   "goral",
+   "gorilla",
+   "gray-whale",
+   "krill"
+  ],
+  "KRLS": [
+   "coral",
+   "curlew",
+   "gharial",
+   "goral",
+   "gray-whale",
+   "krill"
+  ],
+  "PK": [
+   "corroboree-frog",
+   "paca",
+   "pacu",
+   "pig",
+   "pika",
+   "pike",
+   "puku"
+  ],
+  "MNTNLN": [
+   "cougar",
+   "mountain-elaenia"
+  ],
+  "KRB": [
+   "crab",
+   "crow",
+   "grebe",
+   "reindeer"
+  ],
+  "KRBS": [
+   "crab",
+   "grebe"
+  ],
+  "KRFX": [
+   "crayfish",
+   "gar"
+  ],
+  "KRSTDKLT": [
+   "crested-auklet",
+   "crested-gallito"
+  ],
+  "KRSTDK": [
+   "crested-coua",
+   "crested-duck"
+  ],
+  "KRSTDL": [
+   "crested-heleia",
+   "crested-owl"
+  ],
+  "KR": [
+   "crow",
+   "gar",
+   "gaur",
+   "kuhls-lorikeet"
+  ],
+  "KRS": [
+   "crow",
+   "gaur",
+   "grouse",
+   "jackal"
+  ],
+  "KRNTR": [
+   "crow-honeyeater",
+   "grey-honeyeater"
+  ],
+  "KBNTJR": [
+   "cuban-nightjar",
+   "square-tailed-nightjar"
+  ],
+  "KKS": [
+   "cuckoo",
+   "kagu"
+  ],
+  "ANDNFKS": [
+   "culpeo",
+   "indian-fox"
+  ],
+  "MRKSL": [
+   "dama-gazelle",
+   "mhor-gazelle"
+  ],
+  "DRNPK": [
+   "daurian-pika",
+   "philippine-porcupine"
+  ],
+  "WTTLDR": [
+   "deer",
+   "white-tailed-deer"
+  ],
+  "DRMS": [
+   "deer-mouse",
+   "dormouse"
+  ],
+  "DK": [
+   "degu",
+   "dog",
+   "douc-langur",
+   "duck",
+   "haddock"
+  ],
+  "DKS": [
+   "degu",
+   "duck",
+   "haddock"
+  ],
+  "RDK": [
+   "dhole",
+   "ruddy-duck"
+  ],
+  "WSTLNKDK": [
+   "dhole",
+   "whistling-duck"
+  ],
+  "DNKS": [
+   "dingiso",
+   "dingo"
+  ],
+  "DNK": [
+   "dingo",
+   "donkey",
+   "dunnock"
+  ],
+  "PP": [
+   "dog",
+   "eurasian-bullfinch"
+  ],
+  "JKS": [
+   "donkey",
+   "gecko"
+  ],
+  "AKL": [
+   "eagle",
+   "oahu-akialoa"
+  ],
+  "ASTRNKRL": [
+   "eastern-gorilla",
+   "far-eastern-curlew"
+  ],
+  "ASTRNT": [
+   "eastern-towhee",
+   "red-eft"
+  ],
+  "AL": [
+   "eel",
+   "mahi-mahi",
+   "owl",
+   "trevally"
+  ],
+  "ALS": [
+   "eel",
+   "owl"
+  ],
+  "SNK": [
+   "elephant-shrew",
+   "sangai",
+   "snake"
+  ],
+  "RF": [
+   "eurasian-bullfinch",
+   "ruff"
+  ],
+  "RDWRBLR": [
+   "eurasian-reed-warbler",
+   "red-warbler"
+  ],
+  "RNK": [
+   "eurasian-wryneck",
+   "herring"
+  ],
+  "SSLK": [
+   "european-ground-squirrel",
+   "nudibranch"
+  ],
+  "MLNKRL": [
+   "false-gharial",
+   "himalayan-goral"
+  ],
+  "RNKL": [
+   "fin-whale",
+   "seagull"
+  ],
+  "FNX": [
+   "finch",
+   "hawfinch"
+  ],
+  "FRFL": [
+   "firefly",
+   "hoverfly"
+  ],
+  "TRK": [
+   "firefly-squid",
+   "taruca",
+   "turaco",
+   "turkey"
+  ],
+  "FL": [
+   "flea",
+   "fly",
+   "horse",
+   "vole"
+  ],
+  "FLS": [
+   "flea",
+   "fly",
+   "vole"
+  ],
+  "KBNFPR": [
+   "gaboon-viper",
+   "viper"
+  ],
+  "KL": [
+   "galah",
+   "hawk-owl",
+   "koala",
+   "pollock",
+   "seagull"
+  ],
+  "SS": [
+   "ganges-river-dolphin",
+   "hornbill"
+  ],
+  "KNT": [
+   "gannet",
+   "grebe"
+  ],
+  "KRKN": [
+   "garganey",
+   "giant-squid"
+  ],
+  "JK": [
+   "gecko",
+   "hedgehog",
+   "trevally"
+  ],
+  "JNT": [
+   "genet",
+   "gentoo-penguin"
+  ],
+  "JNTS": [
+   "genet",
+   "gentoo-penguin"
+  ],
+  "LR": [
+   "gibbon",
+   "howler-monkey",
+   "lorikeet",
+   "turaco"
+  ],
+  "DRD": [
+   "gilt-head-bream",
+   "mahi-mahi"
+  ],
+  "NT": [
+   "gnat",
+   "newt",
+   "red-knot"
+  ],
+  "NTS": [
+   "gnat",
+   "newt"
+  ],
+  "WNKR": [
+   "golden-bandicoot",
+   "hawaiian-crow"
+  ],
+  "JS": [
+   "goose",
+   "great-white-shark",
+   "jay"
+  ],
+  "KRLNDK": [
+   "gray-lined-hawk",
+   "wood-duck"
+  ],
+  "KRTNM": [
+   "great-tinamou",
+   "grey-tinamou"
+  ],
+  "KRNKX": [
+   "green-acouchi",
+   "green-cochoa"
+  ],
+  "RNDR": [
+   "green-and-golden-bell-frog",
+   "reindeer"
+  ],
+  "KRNR": [
+   "green-iora",
+   "korean-hare"
+  ],
+  "KRNMNK": [
+   "green-mango",
+   "vervet-monkey"
+  ],
+  "MM": [
+   "grey-crowned-crane",
+   "mahi-mahi",
+   "reef-triggerfish"
+  ],
+  "KRRN": [
+   "grey-heron",
+   "grey-wren"
+  ],
+  "RBK": [
+   "grey-rhebok",
+   "impala"
+  ],
+  "KRDDPRKT": [
+   "grey-headed-parakeet",
+   "grey-hooded-parakeet"
+  ],
+  "KRDDWRBLR": [
+   "grey-headed-warbler",
+   "grey-hooded-warbler"
+  ],
+  "RKXK": [
+   "groundhog",
+   "rock-shag"
+  ],
+  "KWR": [
+   "guiara",
+   "kowari",
+   "maned-wolf"
+  ],
+  "MR": [
+   "guillemot",
+   "horse",
+   "hummingbird",
+   "mara",
+   "moray-eel"
+  ],
+  "KP": [
+   "guppy",
+   "nutria"
+  ],
+  "RFRK": [
+   "hairy-frog",
+   "osprey"
+  ],
+  "MRD": [
+   "hammerhead-shark",
+   "yellow-footed-antechinus"
+  ],
+  "MSTR": [
+   "hamster",
+   "humes-wheatear"
+  ],
+  "RDD": [
+   "hardhead",
+   "redhead"
+  ],
+  "KPR": [
+   "hare",
+   "herring",
+   "kouprey"
+  ],
+  "KM": [
+   "hartebeest",
+   "kama-o"
+  ],
+  "XTFX": [
+   "hatchetfish",
+   "wels-catfish"
+  ],
+  "SMS": [
+   "hausa-mouse",
+   "house-mouse"
+  ],
+  "AKP": [
+   "hawai-i-akepa",
+   "okapi"
+  ],
+  "RN": [
+   "heron",
+   "rhinoceros",
+   "roan-antelope",
+   "sumatran-rhinoceros",
+   "wren"
+  ],
+  "RNS": [
+   "heron",
+   "rhinoceros",
+   "wren"
+  ],
+  "MLNFLDRT": [
+   "himalayan-field-rat",
+   "malayan-field-rat"
+  ],
+  "MLNWTRXR": [
+   "himalayan-water-shrew",
+   "malayan-water-shrew"
+  ],
+  "RL": [
+   "hirola",
+   "rail"
+  ],
+  "SPDR": [
+   "hispid-hare",
+   "spider"
+  ],
+  "RBT": [
+   "hoary-bat",
+   "rabbit"
+  ],
+  "KDR": [
+   "hog-deer",
+   "key-deer"
+  ],
+  "DDPT": [
+   "hooded-pitohui",
+   "hooded-pitta"
+  ],
+  "KWRM": [
+   "hookworm",
+   "slow-worm"
+  ],
+  "RS": [
+   "horse",
+   "rhea",
+   "wrasse"
+  ],
+  "PN": [
+   "horse",
+   "peacock"
+  ],
+  "SSPDR": [
+   "house-spider",
+   "sea-spider"
+  ],
+  "TNK": [
+   "houting",
+   "raccoon-dog",
+   "tiny-hawk"
+  ],
+  "RDFL": [
+   "humboldt-squid",
+   "reed-vole"
+  ],
+  "SPTDN": [
+   "hyena",
+   "spotted-danio",
+   "spotted-hyena"
+  ],
+  "RKS": [
+   "hyrax",
+   "rook"
+  ],
+  "STNBK": [
+   "ibex",
+   "steenbok"
+  ],
+  "AW": [
+   "iiwi",
+   "sheep"
+  ],
+  "ANDNBR": [
+   "indian-boar",
+   "spectacled-bear"
+  ],
+  "JFNKKL": [
+   "javan-hawk-eagle",
+   "sunda-coucal"
+  ],
+  "MST": [
+   "javan-heleia",
+   "mesite"
+  ],
+  "JFNMN": [
+   "javan-munia",
+   "javan-myna"
+  ],
+  "RDKT": [
+   "jungle-cat",
+   "red-kite"
+  ],
+  "MLKSNK": [
+   "king-brown-snake",
+   "milk-snake"
+  ],
+  "KW": [
+   "kiwi",
+   "yeti-crab"
+  ],
+  "KWBRD": [
+   "kiwi",
+   "turaco"
+  ],
+  "KLS": [
+   "klosss-gibbon",
+   "saiga",
+   "seagull"
+  ],
+  "TRKN": [
+   "lace-monitor",
+   "trogon"
+  ],
+  "KN": [
+   "laotian-rock-rat",
+   "monitor-lizard",
+   "newt",
+   "poponejo"
+  ],
+  "LX": [
+   "leech",
+   "loach"
+  ],
+  "LXS": [
+   "leech",
+   "loach"
+  ],
+  "SLTBRSTDRL": [
+   "lewins-rail",
+   "slaty-breasted-rail"
+  ],
+  "LN": [
+   "lion",
+   "loon"
+  ],
+  "LNS": [
+   "lion",
+   "loon"
+  ],
+  "LTLKRL": [
+   "little-corella",
+   "little-curlew"
+  ],
+  "LTLKL": [
+   "little-eagle",
+   "little-gull"
+  ],
+  "LNKBLDKRL": [
+   "long-billed-corella",
+   "long-billed-curlew"
+  ],
+  "LNKTLDK": [
+   "long-tailed-duck",
+   "long-tailed-hawk"
+  ],
+  "AP": [
+   "long-tailed-pangolin",
+   "marquesan-imperial-pigeon"
+  ],
+  "MK": [
+   "macaw",
+   "mako-shark",
+   "rock-cavy"
+  ],
+  "MDKSKRL": [
+   "madagascar-owl",
+   "madagascar-rail"
+  ],
+  "AR": [
+   "mahi-mahi",
+   "wallaroo"
+  ],
+  "ML": [
+   "maleo",
+   "mole",
+   "molly",
+   "mule",
+   "ocean-sunfish",
+   "pere-davids-deer",
+   "south-andean-deer"
+  ],
+  "MNT": [
+   "manatee",
+   "manta-ray"
+  ],
+  "SK": [
+   "manatee",
+   "osprey",
+   "saiga",
+   "salmon",
+   "skua"
+  ],
+  "MNTS": [
+   "manatee",
+   "praying-mantis"
+  ],
+  "MNKRFKNKFXR": [
+   "mangrove-kingfisher",
+   "tuamotu-kingfisher"
+  ],
+  "MNTR": [
+   "manta-ray",
+   "monitor-lizard"
+  ],
+  "MRLN": [
+   "marlin",
+   "merlin"
+  ],
+  "MRLNS": [
+   "marlin",
+   "merlin"
+  ],
+  "MRS": [
+   "marozi",
+   "moray-eel"
+  ],
+  "MSKDK": [
+   "masked-duck",
+   "musk-duck"
+  ],
+  "MNK": [
+   "mink",
+   "minke-whale",
+   "monkey"
+  ],
+  "MNKS": [
+   "mink",
+   "mongoose",
+   "monkey"
+  ],
+  "MN": [
+   "minnow",
+   "myna",
+   "onager"
+  ],
+  "KMNMN": [
+   "minnow",
+   "myna"
+  ],
+  "MLS": [
+   "mole",
+   "molly",
+   "mule"
+  ],
+  "KMNML": [
+   "mole",
+   "ocean-sunfish"
+  ],
+  "WTRN": [
+   "moorhen",
+   "white-rhinoceros"
+  ],
+  "MNTNKT": [
+   "mountain-coyote",
+   "mountain-goat"
+  ],
+  "ANDNTPR": [
+   "mountain-tapir",
+   "tapir"
+  ],
+  "SLNK": [
+   "mountain-weasel",
+   "peleng-tarsier"
+  ],
+  "MSL": [
+   "mussel",
+   "omani-owl"
+  ],
+  "MNBRD": [
+   "myna",
+   "short-tailed-shearwater"
+  ],
+  "SMN": [
+   "myna",
+   "salmon"
+  ],
+  "TTR": [
+   "neon-tetra",
+   "tuatara"
+  ],
+  "TTRS": [
+   "neon-tetra",
+   "tuatara"
+  ],
+  "SRN": [
+   "northern-house-wren",
+   "siren"
+  ],
+  "NR0RNPK": [
+   "northern-pika",
+   "northern-pike"
+  ],
+  "WTR": [
+   "northern-wheatear",
+   "snow-hare"
+  ],
+  "ALM": [
+   "olm",
+   "oloma-o"
+  ],
+  "PRTS": [
+   "olm",
+   "parrot"
+  ],
+  "PLT": [
+   "orange-river-white-eye",
+   "platy"
+  ],
+  "ARKS": [
+   "orca",
+   "oryx"
+  ],
+  "ARL": [
+   "oriole",
+   "urial"
+  ],
+  "TL": [
+   "owl",
+   "teal"
+  ],
+  "SP": [
+   "oystercatcher",
+   "sapayoa",
+   "scalloped-hammerhead"
+  ],
+  "PKS": [
+   "paca",
+   "pacu",
+   "pika",
+   "pike"
+  ],
+  "PSFKL": [
+   "pacific-gull",
+   "pacific-koel"
+  ],
+  "PLL": [
+   "palau-owl",
+   "palila"
+  ],
+  "PPNKL": [
+   "papuan-eagle",
+   "papuan-hawk-owl"
+  ],
+  "PL": [
+   "parrot",
+   "po-ouli"
+  ],
+  "PTS": [
+   "patas-monkey",
+   "potto"
+  ],
+  "FLPNKKL": [
+   "philippine-coucal",
+   "philippine-hawk-eagle"
+  ],
+  "SWN": [
+   "pig",
+   "swan"
+  ],
+  "PLTS": [
+   "pileated-gibbon",
+   "platy"
+  ],
+  "PLTFX": [
+   "pilot-fish",
+   "platy"
+  ],
+  "PNTL": [
+   "pintail",
+   "puna-teal"
+  ],
+  "PRN": [
+   "piranha",
+   "prawn"
+  ],
+  "PRNS": [
+   "piranha",
+   "prawn"
+  ],
+  "PLK": [
+   "pleco",
+   "pollock"
+  ],
+  "PT": [
+   "potoo",
+   "potto"
+  ],
+  "TK": [
+   "przewalskis-horse",
+   "south-island-saddleback",
+   "takahe",
+   "tegu",
+   "tick"
+  ],
+  "PKML": [
+   "pygmy-heleia",
+   "pygmy-owl"
+  ],
+  "KWKS": [
+   "quagga",
+   "quokka"
+  ],
+  "KWL": [
+   "quail",
+   "quoll"
+  ],
+  "KWLS": [
+   "quail",
+   "quoll"
+  ],
+  "RDR": [
+   "red-deer",
+   "roe-deer"
+  ],
+  "RDKR": [
+   "red-uakari",
+   "red-billed-chough"
+  ],
+  "RDBLDPRT": [
+   "red-bellied-parrot",
+   "red-billed-parrot"
+  ],
+  "RDBLDX": [
+   "red-billed-chough",
+   "red-billed-quelea"
+  ],
+  "RDDDTNJR": [
+   "red-headed-tanager",
+   "red-hooded-tanager"
+  ],
+  "RDFX": [
+   "reedfish",
+   "sockeye-salmon"
+  ],
+  "RSS": [
+   "rhesus-macaque",
+   "wrasse"
+  ],
+  "RNSRS": [
+   "rhinoceros",
+   "sumatran-rhinoceros"
+  ],
+  "RKMRTN": [
+   "rock-martin",
+   "rok-marten"
+  ],
+  "RKPJN": [
+   "rock-pigeon",
+   "ryukyu-wood-pigeon"
+  ],
+  "ALX": [
+   "sable",
+   "yoyo-loach"
+  ],
+  "XNK": [
+   "salmon",
+   "tiang"
+  ],
+  "SLT": [
+   "saltwater-crocodile",
+   "sloth"
+  ],
+  "SNDSKPSL": [
+   "sandy-scops-owl",
+   "sunda-scops-owl"
+  ],
+  "SL": [
+   "saola",
+   "seal",
+   "sei-whale",
+   "sole"
+  ],
+  "TRPNK": [
+   "sea-cucumber",
+   "variable-oystercatcher"
+  ],
+  "SRS": [
+   "sea-hare",
+   "seahorse",
+   "serow"
+  ],
+  "SKL": [
+   "seagull",
+   "white-tailed-eagle"
+  ],
+  "KMNSL": [
+   "seal",
+   "sole"
+  ],
+  "XP": [
+   "sheep",
+   "tahr"
+  ],
+  "XRS": [
+   "shrew",
+   "tasmanian-devil"
+  ],
+  "SLFRBKDTNJR": [
+   "silver-backed-tanager",
+   "silver-beaked-tanager"
+  ],
+  "WKS": [
+   "silvereye",
+   "weka"
+  ],
+  "MLX": [
+   "silvery-gibbon",
+   "thorny-devil"
+  ],
+  "SNLPRD": [
+   "sinai-leopard",
+   "snow-leopard"
+  ],
+  "SKNK": [
+   "skink",
+   "skunk"
+  ],
+  "SKS": [
+   "skua",
+   "sockeye-salmon"
+  ],
+  "SNKS": [
+   "snake",
+   "snow-goose"
+  ],
+  "SNKRB": [
+   "snow-crab",
+   "sungrebe"
+  ],
+  "SLNT": [
+   "solenette",
+   "sri-lanka-white-eye"
+  ],
+  "TR": [
+   "tahr",
+   "tayra"
+  ],
+  "TKN": [
+   "takin",
+   "toucan"
+  ],
+  "TRPN": [
+   "tarpon",
+   "turtle",
+   "wild-horse"
+  ],
+  "TNKL": [
+   "tawny-eagle",
+   "tenkile"
+  ],
+  "TNTKTK": [
+   "tawny-tuco-tuco",
+   "tiny-tuco-tuco"
+  ],
+  "TKS": [
+   "tegu",
+   "tick"
+  ],
+  "TJRXRK": [
+   "tiger-shark",
+   "tiger-shrike"
+  ],
+  "TRTS": [
+   "tortoise",
+   "trout"
+  ],
+  "TRBT": [
+   "tree-bat",
+   "turbot"
+  ],
+  "TRKS": [
+   "turaco",
+   "turkey"
+  ],
+  "WTRFL": [
+   "vole",
+   "water-flea"
+  ],
+  "WLR": [
+   "wallaroo",
+   "woolly-hare"
+  ],
+  "WLRS": [
+   "wallaroo",
+   "walrus"
+  ],
+  "WLS": [
+   "walleye",
+   "wels-catfish",
+   "whale"
+  ],
+  "WSTRNKRL": [
+   "western-corella",
+   "western-gorilla"
+  ],
+  "WTBLDKR": [
+   "white-bellied-duiker",
+   "white-billed-crow"
+  ],
+  "WLDKT": [
+   "wild-goat",
+   "wildcat"
+  ],
+  "R0DRNBL": [
+   "wreathed-hornbill",
+   "writhed-hornbill"
+  ],
+  "ALBLDLN": [
+   "yellow-bellied-elaenia",
+   "yellow-billed-diver"
+  ],
+  "ALDDBLKBRD": [
+   "yellow-headed-blackbird",
+   "yellow-hooded-blackbird"
+  ]
+ },
+ "nearCollisions": [
+  [
+   "austens-brown-hornbill",
+   "austens-brwon-hornbill",
+   1
+  ],
+  [
+   "baikal-seal",
+   "baikal-teal",
+   1
+  ],
+  [
+   "batfish",
+   "catfish",
+   1
+  ],
+  [
+   "beira",
+   "besra",
+   1
+  ],
+  [
+   "black-nunbird",
+   "black-sunbird",
+   1
+  ],
+  [
+   "blue-duck",
+   "bluebuck",
+   1
+  ],
+  [
+   "bog-turtle",
+   "box-turtle",
+   1
+  ],
+  [
+   "brill",
+   "drill",
+   1
+  ],
+  [
+   "brill",
+   "krill",
+   1
+  ],
+  [
+   "burbot",
+   "turbot",
+   1
+  ],
+  [
+   "cobia",
+   "cobra",
+   1
+  ],
+  [
+   "coral",
+   "goral",
+   1
+  ],
+  [
+   "degu",
+   "tegu",
+   1
+  ],
+  [
+   "dogfish",
+   "hogfish",
+   1
+  ],
+  [
+   "donkey",
+   "monkey",
+   1
+  ],
+  [
+   "drill",
+   "krill",
+   1
+  ],
+  [
+   "european-cat-snake",
+   "european-ratsnake",
+   1
+  ],
+  [
+   "fishing-bat",
+   "fishing-cat",
+   1
+  ],
+  [
+   "geoffroys-bat",
+   "geoffroys-cat",
+   1
+  ],
+  [
+   "glass-frog",
+   "grass-frog",
+   1
+  ],
+  [
+   "glow-worm",
+   "slow-worm",
+   1
+  ],
+  [
+   "gnat",
+   "goat",
+   1
+  ],
+  [
+   "goose",
+   "moose",
+   1
+  ],
+  [
+   "gorilla",
+   "zorilla",
+   1
+  ],
+  [
+   "grey-seal",
+   "grey-teal",
+   1
+  ],
+  [
+   "hagfish",
+   "hogfish",
+   1
+  ],
+  [
+   "hake",
+   "hare",
+   1
+  ],
+  [
+   "horsefly",
+   "house-fly",
+   1
+  ],
+  [
+   "house-spider",
+   "mouse-spider",
+   1
+  ],
+  [
+   "iberian-chiffchaff",
+   "siberian-chiffchaff",
+   1
+  ],
+  [
+   "iberian-ibex",
+   "siberian-ibex",
+   1
+  ],
+  [
+   "iberian-lynx",
+   "siberian-lynx",
+   1
+  ],
+  [
+   "iiwi",
+   "kiwi",
+   1
+  ],
+  [
+   "insular-mole",
+   "insular-vole",
+   1
+  ],
+  [
+   "kiang",
+   "tiang",
+   1
+  ],
+  [
+   "kite",
+   "mite",
+   1
+  ],
+  [
+   "kudu",
+   "pudu",
+   1
+  ],
+  [
+   "lesser-bamboo-bat",
+   "lesser-bamboo-rat",
+   1
+  ],
+  [
+   "lion",
+   "loon",
+   1
+  ],
+  [
+   "long-tailed-mole",
+   "long-tailed-vole",
+   1
+  ],
+  [
+   "louse",
+   "mouse",
+   1
+  ],
+  [
+   "marlin",
+   "merlin",
+   1
+  ],
+  [
+   "mole",
+   "mule",
+   1
+  ],
+  [
+   "mole",
+   "sole",
+   1
+  ],
+  [
+   "mole",
+   "vole",
+   1
+  ],
+  [
+   "moose",
+   "mouse",
+   1
+  ],
+  [
+   "northern-pika",
+   "northern-pike",
+   1
+  ],
+  [
+   "opossum",
+   "possum",
+   1
+  ],
+  [
+   "paca",
+   "pacu",
+   1
+  ],
+  [
+   "pere-davids-mole",
+   "pere-davids-vole",
+   1
+  ],
+  [
+   "pika",
+   "pike",
+   1
+  ],
+  [
+   "potoo",
+   "potto",
+   1
+  ],
+  [
+   "pudu",
+   "puku",
+   1
+  ],
+  [
+   "ringed-seal",
+   "ringed-teal",
+   1
+  ],
+  [
+   "seal",
+   "teal",
+   1
+  ],
+  [
+   "skink",
+   "skunk",
+   1
+  ],
+  [
+   "sole",
+   "vole",
+   1
+  ],
+  [
+   "weka",
+   "weta",
+   1
+  ],
+  [
+   "wood-mouse",
+   "woodlouse",
+   1
+  ],
+  [
+   "yellow-bellied-glider",
+   "yellow-bellied-slider",
+   1
+  ]
+ ]
+}

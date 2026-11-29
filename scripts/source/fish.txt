@@ -1,0 +1,106 @@
+# Name | class | habitats | tag tokens | tier | popularity | aliases
+Goldfish|fish|home,lake|omnivore pet domestic worldwide tiny orange|1|92|gold fish,goldfishes,goldfsh
+Shark|fish|ocean,reef|carnivore worldwide large|1|95|sharks,shark fish,shrak
+Salmon|fish|river,ocean|carnivore nam europe asia medium migrates pink|1|84|atlantic salmon,sockeye,chinook,salmons,samon
+Tuna|fish|ocean|carnivore worldwide large fast migrates|1|82|bluefin tuna,tunafish,tuna fish,yellowfin
+Clownfish|fish|reef|omnivore asia australia tiny orange stripes colorful|1|84|clown fish,anemonefish,nemo,clownfishes
+Seahorse|fish|reef,ocean|carnivore worldwide tiny camo|1|82|sea horse,seahorses,hippocampus,seahorce
+Great White Shark|fish|ocean,coast|carnivore worldwide huge fast endangered|1|80|great white,white shark,jaws,great whites
+Swordfish|fish|ocean|piscivore worldwide large fast constellation|2|62|broadbill,sword fish,swordfishes
+Piranha|fish|river|carnivore sam small|2|66|piranhas,pirana,piranah,red bellied piranha
+Catfish|fish|river,lake|omnivore worldwide medium whiskers|2|62|cat fish,catfishes,channel catfish
+Eel|fish|river,ocean|carnivore worldwide medium longtail|2|62|eels,european eel,american eel
+Stingray|fish|ocean,reef,coast|carnivore worldwide medium venom camo|2|64|sting ray,stingrays,stingrey
+Manta Ray|fish|ocean,reef|filter worldwide huge|2|60|manta,devil ray,manta rays,giant manta
+Hammerhead Shark|fish|ocean,reef|carnivore worldwide large|2|64|hammerhead,hammer head shark,hammerheads
+Whale Shark|fish|ocean|filter worldwide huge spots endangered|2|62|whale sharks,whaleshark
+Tiger Shark|fish|ocean,reef|carnivore worldwide huge stripes|3|42|tiger sharks
+Bull Shark|fish|ocean,river,coast|carnivore worldwide large|3|40|bull sharks,zambezi shark
+Mako Shark|fish|ocean|carnivore worldwide large fast|3|30|mako,shortfin mako
+Goblin Shark|fish|deepsea|carnivore worldwide large pink|4|16|goblin sharks,elfin shark
+Frilled Shark|fish|deepsea|carnivore worldwide medium|4|12|frilled sharks,frill shark
+Megamouth Shark|fish|deepsea,ocean|filter worldwide huge|5|6|megamouth,megamouths
+Greenland Shark|fish|ocean,deepsea,polar|carnivore arctic huge|4|14|sleeper shark,greenland sharks
+Basking Shark|fish|ocean|filter worldwide huge|3|26|basking sharks,sunfish shark
+Nurse Shark|fish|reef,coast|carnivore worldwide large nocturnal|3|28|nurse sharks
+Pufferfish|fish|reef,ocean|omnivore worldwide small poison spines|2|64|puffer fish,blowfish,fugu,puffer,globefish
+Anglerfish|fish|deepsea|carnivore worldwide small glow|2|56|angler fish,anglerfishes,monkfish angler
+Barracuda|fish|reef,ocean|carnivore worldwide medium fast|2|56|barracudas,baracuda
+Trout|fish|river,lake|carnivore nam europe asia medium spots|1|74|rainbow trout,brown trout,trouts
+Cod|fish|ocean|carnivore europe nam medium|2|62|atlantic cod,codfish
+Carp|fish|lake,river|omnivore worldwide medium|2|58|common carp,carps
+Koi|fish|lake,home|omnivore asia medium colorful pet domestic|2|62|koi carp,koi fish,nishikigoi
+Pike|fish|lake,river|piscivore europe nam asia medium|3|46|northern pike,jackfish,pikes
+Perch|fish|lake,river|carnivore europe nam small stripes|3|44|yellow perch,european perch
+Bass|fish|lake,river,ocean|carnivore worldwide medium|2|56|largemouth bass,sea bass,striped bass
+Sardine|fish|ocean|filter worldwide tiny colony|2|58|sardines,pilchard,sardeen
+Anchovy|fish|ocean|filter worldwide tiny colony|3|46|anchovies,anchovie
+Herring|fish|ocean|filter europe nam small colony|3|46|atlantic herring,herrings,kipper
+Mackerel|fish|ocean|carnivore worldwide small stripes|3|44|atlantic mackerel,mackrel
+Halibut|fish|ocean|carnivore nam europe large camo|3|38|atlantic halibut,pacific halibut
+Flounder|fish|ocean,coast|carnivore worldwide medium camo|3|44|flatfish,plaice,flounders
+Sole|fish|ocean|carnivore europe small camo|3|26|dover sole,common sole
+Sturgeon|fish|river,ocean|carnivore europe asia nam huge armor endangered|3|38|beluga sturgeon,sturgeons
+Marlin|fish|ocean|piscivore worldwide huge fast|3|42|blue marlin,marlins,black marlin
+Sailfish|fish|ocean|piscivore worldwide large fast|3|38|sail fish,sailfishes
+Mahi-mahi|fish|ocean|carnivore worldwide medium colorful constellation|3|28|dorado,dolphinfish,mahi mahi
+Grouper|fish|reef,ocean|carnivore worldwide large|3|38|giant grouper,goliath grouper,groupers
+Red Snapper|fish|reef,ocean|carnivore nam medium red|3|28|snapper,snappers
+Tilapia|fish|lake,river,farm|omnivore africa medium|3|40|tilapias,nile tilapia
+Guppy|fish|home,river|omnivore pet sam tiny colorful|2|58|guppies,million fish,guppie
+Betta|fish|home,river|carnivore pet asia tiny colorful|2|56|betta fish,siamese fighting fish,fighting fish
+Angelfish|fish|reef,river,home|omnivore pet worldwide small stripes colorful|3|46|angel fish,freshwater angelfish,angelfishes
+Neon Tetra|fish|river,home|omnivore pet sam tiny colorful blue|3|40|tetra,neon fish,tetras
+Lionfish|fish|reef|carnivore asia australia small venom stripes|3|42|lion fish,turkeyfish,firefish
+Parrotfish|fish|reef|herbivore worldwide medium colorful|3|38|parrot fish,parrotfishes
+Triggerfish|fish|reef|carnivore worldwide small colorful|3|24|trigger fish,picasso triggerfish
+Blue Tang|fish|reef|herbivore asia australia small blue|3|46|dory,regal tang,surgeonfish,palette surgeonfish
+Moray Eel|fish|reef|carnivore worldwide large|3|40|moray,morays,moray eels
+Electric Eel|fish|river|carnivore sam large electric|3|46|electric eels,electric knifefish
+Lamprey|fish|river,ocean|carnivore worldwide medium|3|28|sea lamprey,lampreys,lamprey eel
+Hagfish|fish|deepsea,ocean|scavenger worldwide small|3|26|slime eel,hagfishes
+Coelacanth|fish|deepsea,ocean|carnivore africa asia large endangered|4|18|coelacanths,living fossil,seelakant
+Lungfish|fish|river,wetland|omnivore africa australia sam medium|4|16|african lungfish,lungfishes
+Arapaima|fish|river|piscivore sam huge|4|14|pirarucu,paiche,arapaimas
+Oarfish|fish|deepsea,ocean|filter worldwide huge|4|16|king of herrings,giant oarfish
+Ocean Sunfish|fish|ocean|carnivore worldwide huge|3|26|mola,mola mola,sunfish
+Flying Fish|fish|ocean|filter worldwide small glides constellation|3|42|flyingfish,flying fishes
+Mudskipper|fish|wetland,coast|carnivore africa asia australia tiny jumps|3|28|mudskippers,mud skipper
+Archerfish|fish|river,wetland|insectivore asia australia small|4|14|archer fish,archerfishes
+Blobfish|fish|deepsea|carnivore australia small pink|3|42|blob fish,blobfishes
+Viperfish|fish|deepsea|carnivore worldwide small glow|4|12|viper fish,sloane's viperfish
+Gulper Eel|fish|deepsea|carnivore worldwide medium glow|4|10|pelican eel,umbrellamouth gulper
+Barreleye|fish|deepsea|carnivore worldwide small|5|6|barreleye fish,spookfish
+Stonefish|fish|reef|carnivore asia australia small venom camo|3|30|stone fish,reef stonefish
+Scorpionfish|fish|reef|carnivore worldwide small venom camo|4|14|scorpion fish,rockfish
+Wrasse|fish|reef|carnivore worldwide small colorful|4|14|cleaner wrasse,wrasses,humphead wrasse
+Goby|fish|reef,river|omnivore worldwide tiny|3|20|gobies,round goby
+Blenny|fish|reef,coast|omnivore worldwide tiny|4|10|blennies,combtooth blenny
+Remora|fish|ocean|scavenger worldwide small|3|24|suckerfish,sharksucker,remoras
+Sawfish|fish|coast,river|carnivore worldwide huge endangered|3|26|carpenter shark,sawfishes,saw fish
+Guitarfish|fish|coast,ocean|carnivore worldwide medium|5|6|guitar fish,shovelnose ray
+Leafy Seadragon|fish|reef,coast|carnivore australia small camo|3|24|leafy sea dragon,sea dragon,weedy seadragon
+Pipefish|fish|reef,coast|carnivore worldwide tiny camo|4|12|pipe fish,pipefishes
+Cichlid|fish|lake,river,home|omnivore africa sam small colorful pet|3|24|cichlids,oscar,peacock cichlid
+Discus|fish|river,home|carnivore sam small colorful pet|4|14|discus fish,pompadour fish
+Minnow|fish|river,lake|omnivore europe nam tiny|3|40|minnows,fathead minnow
+Loach|fish|river,home|omnivore asia europe small pet|4|12|clown loach,loaches,kuhli loach
+John Dory|fish|ocean|carnivore worldwide medium spots|4|12|dory fish,st peters fish,john dorey
+Haddock|fish|ocean|carnivore europe nam medium|3|40|haddocks,haddok
+Pollock|fish|ocean|carnivore nam europe asia medium|3|28|alaska pollock,pollack,coley
+Tarpon|fish|coast,ocean|piscivore nam sam large|4|14|silver king,tarpons
+Wahoo|fish|ocean|piscivore worldwide large fast stripes|4|12|ono fish,wahoos
+Arctic Char|fish|lake,river|carnivore arctic europe nam medium|4|12|char,charr,arctic charr
+Walleye|fish|lake,river|carnivore nam medium|3|26|yellow pike,pickerel,walleyes
+Gar|fish|river,lake|piscivore nam large scales|4|16|alligator gar,longnose gar,garfish
+Bowfin|fish|lake,wetland|carnivore nam medium|5|6|dogfish bowfin,mudfish,grinnel
+Paddlefish|fish|river|filter nam asia large|4|12|spoonbill fish,paddlefishes
+Handfish|fish|coast|carnivore australia tiny endangered|5|4|spotted handfish,red handfish
+Sarcastic Fringehead|fish|coast,ocean|carnivore nam small|5|4|fringehead
+Tripod Fish|fish|deepsea|carnivore worldwide small|5|4|tripodfish,tripod spiderfish
+Fangtooth|fish|deepsea|carnivore worldwide tiny|4|12|fangtooth fish,ogrefish
+Monkfish|fish|ocean,deepsea|carnivore europe nam medium camo|3|28|goosefish,sea devil monkfish,monk fish
+Pacu|fish|river|herbivore sam medium|4|14|pacus,tambaqui
+Dogfish|fish|ocean,coast|carnivore worldwide small spots|3|22|spiny dogfish,catshark,dogfish shark
+Skate|fish|ocean|carnivore worldwide medium|3|24|skates,thornback ray
+Cuttlefish|moll|reef,ocean,coast|carnivore europe asia africa australia small changecolor ink tentacles camo|3|46|cuttle fish,cuttlefishes,cuttlefsh

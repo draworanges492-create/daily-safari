@@ -1,0 +1,118 @@
+import { describe, expect, it } from 'vitest';
+import animalsJson from '../../src/data/animals.json';
+import promptsJson from '../../src/data/prompts.json';
+import type { Animal, Prompt } from '../../src/data/types';
+import { MIN_ANIMALS, MIN_PROMPTS, validateAnimals, validatePrompts } from '../../src/data/validate';
+import { promptPool } from '../../src/game/pool';
+
+const animals = animalsJson as Animal[];
+const prompts = promptsJson as Prompt[];
+
+describe('animal dataset', () => {
+  it('passes validation with no errors', () => {
+    expect(validateAnimals(animals).errors).toEqual([]);
+  });
+  it(`has ${MIN_ANIMALS}+ animals and every tier is populated`, () => {
+    expect(animals.length).toBeGreaterThanOrEqual(MIN_ANIMALS);
+    for (let t = 1; t <= 4; t++) expect(animals.filter((a) => a.tier === t).length).toBeGreaterThanOrEqual(20);
+  });
+  it('includes common and obscure animals', () => {
+    const ids = new Set(animals.map((a) => a.id));
+    for (const id of ['dog', 'cat', 'horse', 'aye-aye', 'pangolin', 'axolotl', 'tardigrade']) expect(ids).toContain(id);
+  });
+  it('covers mammals, birds, reptiles, amphibians, fish, insects, arachnids, molluscs and marine invertebrates', () => {
+    const classes = new Set(animals.map((a) => a.class));
+    for (const c of ['mammal', 'bird', 'reptile', 'amphibian', 'fish', 'insect', 'arachnid', 'mollusc', 'marine-invertebrate']) {
+      expect(classes).toContain(c);
+    }
+  });
+});
+
+describe('prompt bank', () => {
+  it('passes validation (every pool >= minPool)', () => {
+    expect(validatePrompts(prompts, animals).errors).toEqual([]);
+  });
+  it(`has ${MIN_PROMPTS}+ prompts spanning tag groups`, () => {
+    expect(prompts.length).toBeGreaterThanOrEqual(MIN_PROMPTS);
+    const groups = new Set(prompts.flatMap((p) => p.tags.map((t) => t.replace('!', '').split(':')[0])));
+    for (const g of ['class', 'habitat', 'region', 'diet', 'feature', 'behavior', 'trait', 'letter', 'name']) expect(groups).toContain(g);
+  });
+  it('mixes many kinds of concrete questions', () => {
+    const families = new Set((prompts as { family: string }[]).map((p) => p.family));
+    for (const f of ['place', 'ocean', 'continent', 'weight', 'letters', 'kind']) expect(families).toContain(f);
+    const texts = prompts.map((p) => p.text);
+    expect(texts).toContain('Name an animal found in the Indian Ocean');
+    expect(texts).toContain('Name a kind of shark');
+    // No vague relative sizes: only concrete weight classes.
+    expect(prompts.some((p) => p.tags.some((t) => ['size:small', 'size:large', 'size:huge'].includes(t)))).toBe(false);
+  });
+  it('every prompt is a rarity pyramid: 3-10 Trailside, a growing Undergrowth and Canopy, most in Deep Jungle, 1-2 Legendary', async () => {
+    const { realData } = await import('../helpers');
+    const data = realData();
+    for (const p of data.prompts) {
+      const tiers = [...data.tiers(p.id).values()];
+      const [t, u, c, d, l] = [1, 2, 3, 4, 5].map((k) => tiers.filter((x) => x === k).length);
+      expect(t, p.text).toBeGreaterThanOrEqual(3);
+      expect(t, p.text).toBeLessThanOrEqual(10);
+      expect(u, p.text).toBeGreaterThanOrEqual(3);
+      expect(c, p.text).toBeGreaterThan(u);
+      expect(d, p.text).toBeGreaterThan(c);
+      expect(l === 1 || l === 2, p.text).toBe(true);
+    }
+  });
+  it('a specific animal always scores more than its generic name', () => {
+    const byId = new Map(animals.map((a) => [a.id, a]));
+    const children = animals.filter((a) => a.parentId);
+    expect(children.length).toBeGreaterThan(200);
+    for (const c of children) {
+      const parent = byId.get(c.parentId!)!;
+      expect(c.popularity, c.name).toBeLessThan(parent.popularity);
+      expect(c.tier, c.name).toBeGreaterThanOrEqual(Math.min(4, parent.tier + 1));
+    }
+    expect(byId.get('tiger')!.tier).toBe(1);
+    expect(byId.get('sumatran-tiger')!.tier).toBeGreaterThan(1);
+  });
+  it('within a prompt, a specific animal is in a rarer tier than its generic name', async () => {
+    const { realData } = await import('../helpers');
+    const data = realData();
+    let checked = 0;
+    for (const p of data.prompts) {
+      const tiers = data.tiers(p.id);
+      for (const [id, tier] of tiers) {
+        const parent = data.byId.get(id)!.parentId;
+        if (parent && tiers.has(parent)) {
+          // Deep Jungle is the floor, so a child can only tie its parent there.
+          if (tiers.get(parent)! < 4) expect(tier, `${id} in ${p.id}`).toBeGreaterThan(tiers.get(parent)!);
+          checked++;
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(100);
+  });
+  it('heavy sea animals count for "heavier than an adult human" in their ocean', () => {
+    const pool = promptPool({ tags: ['ocean:arctic', 'mass:over-70kg'] }, animals).map((a) => a.id);
+    for (const id of ['narwhal', 'beluga', 'walrus']) expect(pool).toContain(id);
+    const indian = promptPool({ tags: ['ocean:indian', 'mass:over-70kg'] }, animals).map((a) => a.id);
+    for (const id of ['whale', 'saltwater-crocodile']) expect(indian).toContain(id);
+  });
+  it('"bird that can\'t fly" accepts penguin and rejects eagle', () => {
+    const pool = promptPool({ tags: ['class:bird', 'trait:cannot-fly'] }, animals).map((a) => a.id);
+    expect(pool).toContain('penguin');
+    expect(pool).toContain('kiwi');
+    expect(pool).not.toContain('eagle');
+  });
+});
+
+describe('legendary answers', () => {
+  it('every prompt has exactly one Legendary answer, very occasionally two', async () => {
+    const { realData } = await import('../helpers');
+    const data = realData();
+    let two = 0;
+    for (const p of data.prompts) {
+      const n = data.legendary(p.id).size;
+      expect(n === 1 || n === 2).toBe(true);
+      if (n === 2) two++;
+    }
+    expect(two / data.prompts.length).toBeLessThan(0.1);
+  });
+});

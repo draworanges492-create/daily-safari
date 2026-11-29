@@ -1,0 +1,8 @@
+[
+  { "name": "Quetzalcoatlus", "class": "reptile", "tier": 5, "popularity": 3, "habitats": ["coast"], "tags": ["trait:extinct", "behavior:flies", "size:huge"], "aliases": ["quetzalcoatl pterosaur"] },
+  { "name": "Pink Fairy Armadillo", "class": "mammal", "tier": 5, "popularity": 8, "habitats": ["desert", "underground"], "tags": ["behavior:burrows", "color:pink", "diet:insectivore", "feature:armor", "region:south-america", "size:tiny"], "aliases": ["pichiciego", "pink fairy armadillos"] },
+  { "name": "Sea Pig", "class": "marine-invertebrate", "tier": 5, "popularity": 6, "habitats": ["deep-sea"], "tags": ["color:pink", "diet:scavenger", "region:worldwide", "size:tiny"], "aliases": ["scotoplanes", "sea pigs"] },
+  { "name": "Shoebill", "class": "bird", "aliases": ["whale-headed stork"] },
+  { "name": "Gerenuk", "class": "Mammalia", "scientificName": "Litocranius walleri" },
+  { "name": "Irrawaddy Dolphin", "class": "mammal", "popularity": 9, "habitats": ["river", "coast"], "tags": ["diet:piscivore", "region:asia", "behavior:swims", "trait:endangered", "size:large", "feature:fins"] }
+]

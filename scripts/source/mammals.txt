@@ -1,0 +1,230 @@
+# Name | class | habitats | tag tokens | tier | popularity | aliases
+Dog|mam|home,urban,farm|omnivore domestic pet worldwide medium fur constellation zodiac pack|1|100|puppy,doggo,hound,canine,pup,dgo
+Cat|mam|home,urban,farm|carnivore domestic pet worldwide small fur whiskers nocturnal climbs|1|100|kitten,kitty,house cat,feline,moggy
+Horse|mam|farm,grassland|herbivore domestic farm worldwide large fur mane hooves fast herd zodiac constellation|1|98|pony,stallion,mare,foal,colt,horsey
+Cattle|mam|farm,grassland|herbivore domestic farm worldwide large horns hooves herd zodiac|1|97|cow,bull,ox,calf,cows,heifer,steer
+Pig|mam|farm|omnivore domestic farm worldwide medium pink zodiac|1|96|hog,swine,piglet,sow,piggy
+Sheep|mam|farm,mountain,grassland|herbivore domestic farm worldwide medium fur white herd hooves constellation|1|95|lamb,ram,ewe
+Goat|mam|farm,mountain|herbivore domestic farm worldwide medium horns hooves zodiac constellation climbs|1|93|billy goat,nanny goat,kid
+Mouse|mam|home,urban,farm,grassland|omnivore worldwide tiny fur whiskers longtail nocturnal pet gray|1|94|house mouse,mousey
+Rat|mam|urban,home,farm|omnivore worldwide small fur whiskers longtail nocturnal zodiac pet|1|90|brown rat,sewer rat,black rat
+Rabbit|mam|grassland,farm,home,forest|herbivore pet worldwide small fur burrows jumps zodiac|1|95|bunny,hare rabbit,bunny rabbit,rabit
+Lion|mam|savanna,grassland|carnivore africa large fur mane pack constellation endangered|1|99|lioness,king of the jungle,panthera leo,lion cub,loin
+Tiger|mam|forest,rainforest,grassland|carnivore asia large fur stripes orange solitary swims endangered zodiac|1|98|bengal tiger,siberian tiger,sumatran tiger,malayan tiger,indochinese tiger,south china tiger,tigress,panthera tigris
+Elephant|mam|savanna,forest,grassland|herbivore africa asia huge trunk tusks herd endangered gray|1|98|african elephant,asian elephant,elefant,elephent
+Giraffe|mam|savanna|herbivore africa huge longneck spots hooves herd constellation|1|96|girafe,giraff,camelopard
+Zebra|mam|savanna,grassland|herbivore africa large stripes blackwhite hooves herd|1|95|zeebra
+Monkey|mam|rainforest,forest|omnivore africa asia sam medium fur longtail climbs zodiac|1|96|monkeys,monky
+Bear|mam|forest,mountain|omnivore nam europe asia large fur claws hibernates solitary constellation|1|95|bears
+Wolf|mam|forest,tundra,mountain,grassland|carnivore nam europe asia medium fur pack constellation gray nocturnal|1|93|gray wolf,grey wolf,timber wolf,canis lupus
+Fox|mam|forest,grassland,urban|omnivore nam europe asia small fur nocturnal orange solitary constellation|1|92|red fox,vixen
+Deer|mam|forest,grassland|herbivore nam europe asia medium antlers hooves fur herd brown|1|92|white tailed deer,whitetail,doe,stag,buck,fawn,roe deer,red deer
+Whale|mam|ocean|filter worldwide huge swims migrates sings constellation|1|94|whales
+Dolphin|mam|ocean,coast|piscivore worldwide large swims fins gray constellation colony|1|95|bottlenose dolphin,porpoise dolphin,dolfin
+Kangaroo|mam|grassland,desert,savanna|herbivore australia large pouch jumps fur herd|1|93|roo,red kangaroo,kangeroo,kangaroos
+Giant Panda|mam|forest,mountain|herbivore asia large fur blackwhite endangered|1|95|panda,panda bear,pandas
+Camel|mam|desert|herbivore africa asia large hump hooves domestic farm|1|90|dromedary,bactrian camel,arabian camel
+Gorilla|mam|rainforest,forest|herbivore africa large fur endangered black|1|90|silverback,mountain gorilla,gorila
+Bat|mam|cave,forest,urban|insectivore worldwide small wings flies nocturnal hangs fur|1|90|bats,microbat,pipistrelle
+Squirrel|mam|forest,urban|herbivore nam europe asia small fur climbs longtail|1|91|grey squirrel,gray squirrel,red squirrel,squirel,squirrle
+Hippopotamus|mam|river,lake,savanna|herbivore africa huge swims herd|1|90|hippo,river horse,hippopotamuses,hipo,hippopotamous
+Cheetah|mam|savanna,grassland|carnivore africa large fur spots fast solitary endangered|1|88|cheeta,chetah
+Leopard|mam|savanna,forest,rainforest|carnivore africa asia large fur spots climbs solitary nocturnal|1|86|leapord,lepard
+Jaguar|mam|rainforest,wetland|carnivore sam large fur spots swims solitary|1|80|jagaur,panthera onca
+Polar Bear|mam|polar,tundra,coast|carnivore arctic huge fur white swims solitary endangered|1|88|ice bear,white bear,polar bears
+Brown Bear|mam|forest,mountain|omnivore nam europe asia huge fur claws hibernates solitary brown|1|78|grizzly,grizzly bear,kodiak bear
+Black Bear|mam|forest,mountain|omnivore nam large fur claws hibernates black climbs|2|68|american black bear
+Koala|mam|forest|herbivore australia small fur pouch climbs nocturnal gray|1|88|koala bear,kaola,koalla
+Sloth|mam|rainforest|herbivore sam medium fur climbs hangs|1|84|three toed sloth,two toed sloth,slot
+Otter|mam|river,coast,ocean|piscivore worldwide small fur swims whiskers webbed|1|84|river otter,otters,ottor
+Sea Otter|mam|ocean,coast|carnivore nam asia small fur swims whiskers endangered|2|68|sea otters
+Beaver|mam|river,lake,forest|herbivore nam europe medium fur swims builds webbed|1|82|beavers,bever
+Raccoon|mam|forest,urban|omnivore nam small fur nocturnal climbs stripes|1|85|racoon,trash panda,raccon
+Hedgehog|mam|forest,grassland,urban|insectivore europe africa asia small spines nocturnal hibernates pet|1|84|hedge hog,hedgie,hedghog
+Hamster|mam|home,grassland|herbivore pet asia europe tiny fur burrows nocturnal|1|83|syrian hamster,dwarf hamster,hampster
+Guinea Pig|mam|home|herbivore pet domestic sam small fur|1|80|cavy,guineapig
+Donkey|mam|farm,desert|herbivore domestic farm worldwide medium hooves gray|1|85|burro,ass,jackass
+Llama|mam|mountain,farm|herbivore sam domestic farm large fur herd|1|80|lama,llamas
+Moose|mam|forest,wetland|herbivore nam europe huge antlers hooves swims solitary brown|1|82|eurasian elk,mose,moos
+Rhinoceros|mam|savanna,grassland|herbivore africa asia huge horns armor endangered gray|1|86|rhino,rhinocerous,rhinos,rhinosaurus
+Chimpanzee|mam|rainforest,forest|omnivore africa medium fur climbs endangered black|1|84|chimp,chimpanze,chimpanzie
+Orangutan|mam|rainforest|herbivore asia large fur climbs endangered orange solitary|1|80|orangutang,orang utan,orangatan
+Seal|mam|ocean,coast,polar|piscivore worldwide large swims whiskers fins|1|85|harbor seal,harbour seal,seals,grey seal
+Sea Lion|mam|ocean,coast|piscivore nam sam medium swims whiskers fins colony|1|80|sealion,california sea lion
+Walrus|mam|polar,coast,ocean|carnivore arctic huge tusks whiskers swims colony|1|80|walruses,wallrus,walrous
+Skunk|mam|forest,grassland,urban|omnivore nam small fur stripes blackwhite nocturnal|1|80|polecat skunk,striped skunk,skunck
+Mole|mam|underground,grassland,farm|insectivore europe nam asia tiny fur burrows claws black|1|72|moles
+Badger|mam|forest,grassland|omnivore europe nam asia medium fur stripes blackwhite burrows nocturnal|1|72|honey badger,european badger,badgers
+Hyena|mam|savanna|carnivore africa large fur spots scavenger pack nocturnal|1|78|hyaena,spotted hyena,hiena
+Buffalo|mam|savanna,grassland,wetland|herbivore africa asia large horns hooves herd|1|80|water buffalo,cape buffalo,bufalo
+Bison|mam|grassland|herbivore nam europe huge horns hump hooves herd brown|1|76|american bison,wisent,buffalo bison
+Reindeer|mam|tundra,forest|herbivore arctic europe nam large antlers hooves migrates herd|1|80|caribou,rudolph,raindeer
+Meerkat|mam|desert,savanna|insectivore africa small fur burrows colony|2|74|suricate,meercat,merkat
+Lemur|mam|rainforest,forest|omnivore madagascar small fur longtail stripes climbs endangered|2|70|ring tailed lemur,ringtail lemur,lemer
+Armadillo|mam|grassland,desert,forest|insectivore sam nam small armor burrows nocturnal|2|70|armidillo,armadilo
+Porcupine|mam|forest,desert|herbivore nam africa asia small quills nocturnal climbs|2|72|porcupines,porkypine,porcupin
+Platypus|mam|river,freshwater|carnivore australia small fur beak webbed swims venom nocturnal|2|74|duck billed platypus,duckbill,platipus,platypuss
+Wombat|mam|forest,grassland|herbivore australia medium fur pouch burrows nocturnal|2|62|wombats,wombatt
+Tasmanian Devil|mam|forest|carnivore australia small fur black scavenger nocturnal endangered|2|64|tassie devil,tasmanian devils
+Chinchilla|mam|mountain,home|herbivore sam pet small fur gray|2|62|chinchila,chinchillas
+Ferret|mam|home,grassland|carnivore pet domestic europe small fur longtail|2|66|ferrets,ferrit
+Weasel|mam|forest,grassland|carnivore nam europe asia small fur longtail|2|60|least weasel,weasels,weasle
+Lynx|mam|forest,mountain|carnivore nam europe asia medium fur spots solitary constellation|2|62|eurasian lynx,canada lynx,links
+Cougar|mam|mountain,forest,desert|carnivore nam sam large fur solitary|2|66|puma,mountain lion,catamount,panther,cuguar
+Bobcat|mam|forest,desert|carnivore nam medium fur spots solitary|2|56|bob cat,bobcats
+Coyote|mam|desert,grassland,urban|omnivore nam medium fur pack nocturnal|2|66|prairie wolf,coyotes,kyote
+Jackal|mam|savanna,desert|omnivore africa asia medium fur scavenger|2|55|golden jackal,black backed jackal,jackel
+Warthog|mam|savanna|omnivore africa medium tusks|2|62|wart hog,pumbaa,warthogs
+Gazelle|mam|savanna,desert,grassland|herbivore africa asia medium horns hooves fast herd|2|62|thomsons gazelle,gazel,gazzelle
+Antelope|mam|savanna,grassland,desert|herbivore africa asia medium horns hooves herd fast|2|64|antilope,antelopes
+Wildebeest|mam|savanna|herbivore africa large horns hooves herd migrates|2|58|gnu,wildebeast,wilderbeest
+Elk|mam|forest,mountain,grassland|herbivore nam asia large antlers hooves herd brown|2|60|wapiti,elks
+Yak|mam|mountain,alpine|herbivore asia large fur horns domestic farm herd|2|58|yaks,wild yak
+Alpaca|mam|mountain,farm|herbivore sam domestic farm medium fur herd|2|66|alpacas,alpacca
+Mongoose|mam|savanna,forest,grassland|carnivore africa asia small fur longtail|2|55|mongooses,mongeese,mungoose
+Manatee|mam|river,coast,ocean|herbivore nam sam africa large swims endangered gray|2|62|sea cow,manatees,manitee
+Narwhal|mam|ocean,polar|piscivore arctic huge tusks swims|2|62|narwal,narwhale,unicorn of the sea
+Orca|mam|ocean|carnivore worldwide huge swims fins blackwhite pack|1|78|killer whale,orcas,orka
+Beluga|mam|ocean,polar|piscivore arctic huge swims white sings|2|58|beluga whale,white whale,belooga
+Blue Whale|mam|ocean|filter worldwide huge swims migrates sings endangered blue|1|76|blue whales,bluewhale
+Humpback Whale|mam|ocean|filter worldwide huge swims migrates sings|2|64|humpback,hump back whale
+Sperm Whale|mam|ocean,deepsea|carnivore worldwide huge swims|2|56|cachalot,sperm whales
+Tapir|mam|rainforest,forest|herbivore sam asia large trunk nocturnal endangered|3|42|malayan tapir,tapirs,taper
+Okapi|mam|rainforest|herbivore africa large stripes hooves solitary endangered|3|40|forest giraffe,okapis
+Capybara|mam|wetland,river,grassland|herbivore sam medium fur swims herd webbed|2|64|capybaras,capibara,capybarra
+Aardvark|mam|savanna,grassland|insectivore africa medium burrows nocturnal claws|3|48|ant bear,aardvarks,ardvark
+Anteater|mam|grassland,rainforest|insectivore sam large fur claws longtail solitary|3|50|giant anteater,ant eater,anteaters
+Pangolin|mam|forest,savanna|insectivore africa asia small scales armor nocturnal endangered|3|46|scaly anteater,pangolins,pangalin
+Red Panda|mam|forest,mountain|herbivore asia small fur red longtail climbs endangered|2|66|lesser panda,red pandas,red panada
+Snow Leopard|mam|mountain,alpine|spots carnivore casia large fur solitary endangered gray|4|42|snow leopards,ounce,panthera uncia,snow leperd
+Ocelot|mam|rainforest,forest|carnivore sam nam medium fur spots nocturnal|3|42|ocelots,oscelot
+Serval|mam|savanna,grassland|carnivore africa medium fur spots jumps|3|38|serval cat,servals
+Caracal|mam|desert,savanna|carnivore africa asia medium fur jumps|3|38|desert lynx,caracals
+Dingo|mam|desert,grassland,forest|carnivore australia medium fur pack|3|46|dingos,dingoes
+Wallaby|mam|forest,grassland|herbivore australia medium pouch jumps|3|48|wallabies,walaby
+Quokka|mam|island,forest|herbivore australia small fur pouch|3|44|quokkas,quoka
+Sugar Glider|mam|forest,home|omnivore australia tiny fur glides pouch nocturnal pet|3|46|sugar gliders,sugarglider
+Bandicoot|mam|forest,grassland|omnivore australia small pouch nocturnal|3|36|bandicoots,bandycoot
+Echidna|mam|forest,grassland,desert|insectivore australia small spines nocturnal|3|42|spiny anteater,echidnas,ekidna
+Kinkajou|mam|rainforest|omnivore sam small fur longtail climbs nocturnal|3|28|honey bear,kinkajous
+Coati|mam|forest,rainforest|omnivore sam nam small fur longtail stripes|3|30|coatimundi,coatis
+Marmoset|mam|rainforest|omnivore sam tiny fur longtail climbs|3|36|pygmy marmoset,marmosets
+Tamarin|mam|rainforest|omnivore sam tiny fur longtail climbs endangered|3|30|golden lion tamarin,emperor tamarin
+Gibbon|mam|rainforest|herbivore asia medium fur climbs sings endangered|3|40|gibbons,lar gibbon
+Baboon|mam|savanna|omnivore africa medium fur herd|2|58|baboons,babboon
+Mandrill|mam|rainforest|omnivore africa medium fur colorful|3|46|mandrils,mandrill baboon
+Howler Monkey|mam|rainforest|herbivore sam medium fur longtail climbs|3|38|howler,howler monkeys
+Proboscis Monkey|mam|rainforest,wetland|herbivore asia medium fur swims endangered|3|26|long nosed monkey,proboscis
+Dugong|mam|ocean,coast,reef|herbivore asia australia africa large swims endangered gray|3|28|dugongs,dugon
+Ibex|mam|mountain,alpine|herbivore europe asia africa medium horns hooves climbs|3|36|alpine ibex,ibexes
+Chamois|mam|mountain,alpine|herbivore europe medium horns hooves climbs|3|22|chamoix,gemse
+Markhor|mam|mountain|herbivore casia medium horns hooves climbs|4|14|screw horn goat,markhors
+Musk Ox|mam|tundra|herbivore arctic large fur horns herd|3|36|muskox,musk oxen
+Pronghorn|mam|grassland,desert|herbivore nam medium horns hooves fast herd|3|30|pronghorn antelope,prong horn
+Oryx|mam|desert|herbivore africa large horns hooves herd|3|30|gemsbok,arabian oryx,oryxes
+Impala|mam|savanna|herbivore africa medium horns hooves jumps herd|3|40|impalas,impalla
+Springbok|mam|desert,savanna|herbivore africa medium horns hooves jumps herd|3|28|springbuck,springboks
+Kudu|mam|savanna|herbivore africa large horns hooves stripes|3|26|greater kudu,koodoo
+Eland|mam|savanna,grassland|herbivore africa large horns hooves herd|3|22|common eland,elands
+Bonobo|mam|rainforest|omnivore africa medium fur endangered black|3|40|pygmy chimpanzee,bonobos
+Hyrax|mam|mountain,savanna|herbivore africa small fur|3|24|rock hyrax,dassie,rock rabbit
+Vole|mam|grassland,farm|herbivore europe nam asia tiny fur burrows|3|38|field vole,water vole,voles
+Shrew|mam|forest,grassland|insectivore worldwide tiny fur|3|42|shrews,pygmy shrew
+Lemming|mam|tundra|herbivore arctic tiny fur burrows migrates|3|38|lemmings,leming
+Gerbil|mam|desert,home|herbivore pet africa asia tiny fur burrows|2|56|gerbils
+Chipmunk|mam|forest|herbivore nam asia tiny fur stripes burrows hibernates|1|74|chipmunks,chip munk
+Marmot|mam|mountain,alpine|herbivore nam europe asia small fur burrows hibernates|3|40|marmots,alpine marmot
+Prairie Dog|mam|grassland|herbivore nam small fur burrows colony|2|56|prairie dogs,prairiedog
+Groundhog|mam|grassland,forest|herbivore nam small fur burrows hibernates|2|60|woodchuck,whistle pig,ground hog
+Opossum|mam|forest,urban|omnivore nam small pouch longtail nocturnal climbs|2|58|oppossum,virginia opossum,opposum
+Possum|mam|forest,urban|herbivore australia small fur pouch nocturnal climbs|3|40|brushtail possum,common brushtail
+Mink|mam|river,wetland|carnivore nam europe small fur swims|3|40|american mink,minks
+Stoat|mam|forest,grassland,tundra|carnivore europe nam asia small fur|3|36|ermine,short tailed weasel,stoats
+Wolverine|mam|forest,tundra,mountain|carnivore nam europe asia medium fur claws solitary|2|56|glutton,skunk bear,wolverines
+Marten|mam|forest|carnivore europe nam asia small fur climbs|3|28|pine marten,beech marten,martens
+Fisher|mam|forest|carnivore nam small fur climbs|4|16|fisher cat,pekan
+Civet|mam|rainforest,forest|omnivore africa asia small fur spots nocturnal|3|26|palm civet,african civet,civets
+Genet|mam|forest,savanna|carnivore africa europe small fur spots longtail nocturnal|3|20|common genet,genets
+Binturong|mam|rainforest|omnivore asia medium fur longtail climbs nocturnal|4|16|bearcat,binturongs
+Fossa|mam|rainforest,forest|carnivore madagascar medium fur longtail climbs|3|22|fosa,foosa
+Aye-aye|mam|rainforest|insectivore madagascar small fur nocturnal climbs endangered|4|20|ayeaye,aye aye
+Tarsier|mam|rainforest|insectivore asia tiny fur nocturnal jumps|3|24|tarsiers,philippine tarsier
+Slow Loris|mam|rainforest|omnivore asia small fur venom nocturnal climbs endangered|3|28|loris,slow lorises
+Bushbaby|mam|savanna,forest|omnivore africa tiny fur nocturnal jumps|3|24|galago,bush baby,bushbabies
+Numbat|mam|forest|insectivore australia small stripes endangered|4|14|banded anteater,numbats
+Quoll|mam|forest|carnivore australia small spots nocturnal|4|14|spotted quoll,native cat,quolls
+Bilby|mam|desert|omnivore australia small pouch burrows nocturnal endangered|3|20|greater bilby,bilbies
+Cuscus|mam|rainforest|herbivore australia small fur pouch climbs|4|12|spotted cuscus,cuscuses
+Solenodon|mam|forest|insectivore nam small venom nocturnal endangered|5|6|hispaniolan solenodon,almiqui
+Tenrec|mam|forest|insectivore madagascar small spines nocturnal|4|12|streaked tenrec,tenrecs
+Desman|mam|river|insectivore europe small swims webbed endangered|5|6|pyrenean desman,russian desman
+Saola|mam|forest,mountain|herbivore asia medium horns endangered|5|5|asian unicorn,vu quang ox
+Vaquita|mam|ocean|piscivore nam small swims endangered|4|14|vaquita porpoise,gulf porpoise
+Dhole|mam|forest|carnivore asia medium fur pack endangered red|4|14|asiatic wild dog,red dog,whistling dog
+Maned Wolf|mam|grassland,savanna|omnivore sam medium fur mane solitary|3|24|maned wolves,guara
+Fennec Fox|mam|desert|omnivore africa tiny fur nocturnal burrows|3|46|fennec,fenec fox,desert fox
+Arctic Fox|mam|tundra,polar|carnivore arctic small fur white|2|60|polar fox,snow fox,white fox
+Babirusa|mam|rainforest|omnivore asia medium tusks|4|12|deer pig,babirussa
+Bongo|mam|rainforest|herbivore africa large horns stripes|3|20|bongo antelope,bongos
+Gerenuk|mam|savanna,desert|herbivore africa medium longneck horns|4|12|giraffe gazelle,gerenuks
+Dik-dik|mam|savanna|herbivore africa tiny horns|3|22|dikdik,dik dik
+Takin|mam|mountain,forest|herbivore asia large horns herd|4|10|gnu goat,cattle chamois
+Zorilla|mam|savanna,grassland|carnivore africa small stripes blackwhite nocturnal|5|4|striped polecat,zorille
+Aardwolf|mam|savanna|insectivore africa medium stripes nocturnal|4|12|aardwolves,earth wolf
+Przewalski's Horse|mam|grassland|herbivore asia large hooves mane herd endangered|4|12|takhi,mongolian wild horse,przewalski horse
+Onager|mam|desert|herbivore asia large hooves herd endangered|4|10|asiatic wild ass,persian onager,kulan
+Quagga|mam|grassland|herbivore africa large stripes extinct|5|8|quaggas
+Thylacine|mam|forest|carnivore australia medium stripes pouch extinct|4|16|tasmanian tiger,tasmanian wolf
+Woolly Mammoth|mam|tundra|herbivore europe asia nam huge fur tusks trunk extinct|2|60|mammoth,wooly mammoth,mammut
+Steller's Sea Cow|mam|ocean,coast|herbivore asia huge swims extinct|5|6|stellers sea cow,great northern sea cow
+Pygmy Hippopotamus|mam|rainforest,river|herbivore africa medium swims nocturnal endangered|3|28|pygmy hippo,pigmy hippo
+Flying Squirrel|mam|forest|omnivore nam asia europe tiny fur glides nocturnal|3|42|flying squirrels,southern flying squirrel
+Colugo|mam|rainforest|herbivore asia small glides nocturnal|5|6|flying lemur,cobego
+Naked Mole-rat|mam|underground,desert|herbivore africa tiny burrows colony pink|3|28|naked mole rat,sand puppy
+Jerboa|mam|desert|herbivore africa asia tiny jumps nocturnal longtail|3|22|jerboas,desert rat jerboa
+Mountain Goat|mam|mountain,alpine|herbivore nam medium fur white horns hooves climbs|3|38|rocky mountain goat,mountain goats
+Bighorn Sheep|mam|mountain,desert|herbivore nam medium horns hooves climbs herd|3|40|bighorn,big horn sheep
+Hare|mam|grassland,tundra,forest|herbivore worldwide small fur jumps fast constellation|1|72|jackrabbit,snowshoe hare,brown hare,arctic hare
+Snow Hare|mam|tundra,mountain|herbivore arctic europe small fur white jumps|3|20|mountain hare,blue hare
+Pika|mam|mountain,alpine|herbivore asia nam tiny fur|3|26|pikas,rock rabbit pika,whistling hare
+Mule|mam|farm|herbivore domestic farm worldwide large hooves|2|60|mules,hinny
+Water Deer|mam|wetland,river|herbivore asia small tusks|4|10|chinese water deer,vampire deer
+Muntjac|mam|forest|herbivore asia europe small antlers|3|22|barking deer,muntjac deer
+Moon Bear|mam|forest,mountain|omnivore asia large fur black endangered|3|20|asiatic black bear,himalayan black bear
+Sun Bear|mam|rainforest|omnivore asia medium fur black climbs endangered|3|28|honey bear sun,malayan sun bear
+Sloth Bear|mam|forest,grassland|insectivore asia large fur black|3|20|sloth bears,labiated bear
+Spectacled Bear|mam|mountain,forest|omnivore sam large fur black endangered|3|22|andean bear,paddington bear
+Elephant Seal|mam|ocean,coast|carnivore nam sam antarctica huge swims colony|3|40|elephant seals,southern elephant seal
+Leopard Seal|mam|polar,ocean|carnivore antarctica large spots swims solitary|3|30|leopard seals,sea leopard
+Fur Seal|mam|ocean,coast|piscivore worldwide medium fur swims colony|3|28|fur seals,northern fur seal
+Porpoise|mam|ocean,coast|piscivore worldwide medium swims fins|3|40|harbour porpoise,harbor porpoise,porpoises
+Gray Whale|mam|ocean,coast|filter nam asia huge swims migrates gray|3|38|grey whale,gray whales
+Bowhead Whale|mam|ocean,polar|filter arctic huge swims|4|12|greenland right whale,bowhead
+Pilot Whale|mam|ocean|carnivore worldwide large swims black|3|20|pilot whales,blackfish
+River Dolphin|mam|river|piscivore sam asia medium swims pink endangered|3|26|amazon river dolphin,boto,pink river dolphin
+Hammerhead Bat|mam|rainforest|herbivore africa small wings flies nocturnal|5|4|big lipped bat,hammer headed bat
+Vampire Bat|mam|cave|carnivore sam nam tiny wings flies nocturnal hangs|2|56|vampire bats,common vampire bat
+Flying Fox|mam|rainforest,forest|herbivore asia australia small wings flies hangs|3|38|fruit bat flying fox,megabat
+Mouse Deer|mam|rainforest|herbivore asia africa tiny|4|12|chevrotain,kanchil
+Hedgehog Tenrec|mam|forest|insectivore madagascar tiny spines nocturnal|5|4|lesser hedgehog tenrec
+Ring-tailed Cat|mam|desert,mountain|omnivore nam small fur longtail stripes nocturnal|4|10|ringtail,miners cat,cacomistle
+Kit Fox|mam|desert|carnivore nam small fur nocturnal|4|14|kit foxes
+Bat-eared Fox|mam|savanna|insectivore africa small fur nocturnal|4|14|bat eared fox,big eared fox
+African Wild Dog|mam|savanna|carnivore africa medium fur spots pack endangered|3|42|painted wolf,cape hunting dog,wild dog
+Raccoon Dog|mam|forest|omnivore asia europe small fur nocturnal|4|14|tanuki,mangut
+Patas Monkey|mam|savanna|omnivore africa medium fur fast|5|6|hussar monkey,patas
+Snub-nosed Monkey|mam|mountain,forest|herbivore asia medium fur endangered|4|10|golden snub nosed monkey,snub nosed monkey
+Japanese Macaque|mam|mountain,forest|omnivore asia medium fur|3|36|snow monkey,macaque
+Capuchin|mam|rainforest|omnivore sam small fur longtail climbs|3|44|capuchin monkey,capuchins
+Spider Monkey|mam|rainforest|herbivore sam medium fur longtail climbs endangered|3|42|spider monkeys
+Uakari|mam|rainforest|herbivore sam medium red endangered|5|4|bald uakari,red uakari
+Wild Boar|mam|forest,grassland|omnivore europe asia africa medium tusks fur herd|2|62|boar,boars,wild pig,feral hog
+Clouded Leopard|mam|rainforest|carnivore asia medium fur spots climbs endangered|3|28|clouded leopards,mint leopard
+Pallas's Cat|mam|mountain,grassland|carnivore casia small fur|3|26|manul,pallas cat,pallass cat
+Sand Cat|mam|desert|carnivore africa asia small fur nocturnal|4|14|sand dune cat,sand cats
+Fishing Cat|mam|wetland,river|piscivore asia small fur spots swims|4|12|fishing cats
+Jaguarundi|mam|forest,grassland|carnivore sam nam small fur|4|12|eyra cat,otter cat
+Black-footed Ferret|mam|grassland|carnivore nam small fur endangered|4|14|black footed ferret,american polecat
+Hartebeest|mam|savanna,grassland|herbivore africa large horns hooves herd|4|14|kongoni,red hartebeest
+Duiker|mam|forest,savanna|herbivore africa small horns|4|12|common duiker,bush duiker
+Kangaroo Rat|mam|desert|herbivore nam tiny jumps nocturnal burrows|3|22|kangaroo rats

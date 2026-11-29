@@ -1,0 +1,9 @@
+{
+  "name": "Daily Safari",
+  "short_name": "Safari",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1f17",
+  "theme_color": "#0b1f17",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,93 @@
+# Name | class | habitats | tag tokens | tier | popularity | aliases
+Snake|rep|forest,desert,grassland,rainforest|carnivore worldwide medium scales nolegs zodiac constellation|1|94|snakes,serpent,snaek
+Turtle|rep|freshwater,ocean,river,lake|omnivore worldwide medium shell scales swims|1|93|turtles,turtel,terrapin
+Crocodile|rep|river,wetland,coast|carnivore africa asia australia huge scales swims|1|92|croc,crocodiles,crocodyle,crocodille
+Lizard|rep|desert,forest,grassland|insectivore worldwide small scales longtail constellation|1|86|lizards,lizzard
+Alligator|rep|wetland,river,lake|carnivore nam asia huge scales swims|1|84|gator,alligators,aligator,aligater
+Tortoise|rep|desert,grassland,forest|herbivore worldwide medium shell scales|1|82|tortoises,tortise,tortoize
+Chameleon|rep|rainforest,forest|insectivore africa madagascar small scales changecolor climbs camo constellation|1|80|chameleons,chamelion,cameleon
+Iguana|rep|rainforest,island|herbivore sam nam medium scales spines green pet|1|76|green iguana,iguanas,iguanna
+Gecko|rep|rainforest,desert,home|insectivore worldwide small scales climbs nocturnal pet|1|76|leopard gecko,geckos,geko,tokay gecko
+Cobra|rep|forest,grassland,desert|carnivore africa asia medium scales nolegs venom|1|78|cobras,spitting cobra,kobra
+Python|rep|rainforest,savanna|carnivore africa asia australia large scales nolegs|1|76|pythons,ball python,reticulated python,pyton
+Komodo Dragon|rep|island,grassland|carnivore asia huge scales venom endangered|2|68|komodo,komodo monitor,komodo dragons
+Rattlesnake|rep|desert,grassland|carnivore nam medium scales nolegs venom|2|66|rattler,rattle snake,diamondback,rattlesnakes
+Anaconda|rep|rainforest,river,wetland|carnivore sam huge scales nolegs swims green|2|64|green anaconda,anacondas,anaconder
+Boa Constrictor|rep|rainforest|carnivore sam nam large scales nolegs|2|58|boa,boas,boa constricter
+Viper|rep|forest,desert,grassland|carnivore worldwide small scales nolegs venom|2|58|vipers,pit viper,gaboon viper
+King Cobra|rep|rainforest,forest|carnivore asia huge scales nolegs venom|2|60|hamadryad,king cobras
+Black Mamba|rep|savanna|carnivore africa large scales nolegs venom fast|2|58|mamba,black mambas
+Green Mamba|rep|rainforest|carnivore africa medium scales nolegs venom green climbs|3|24|green mambas,eastern green mamba
+Sea Turtle|rep|ocean,reef,coast|omnivore worldwide large shell swims migrates endangered|1|78|marine turtle,sea turtles
+Green Sea Turtle|rep|ocean,reef|herbivore worldwide large shell swims migrates endangered green|3|40|green turtle,green sea turtles
+Leatherback Turtle|rep|ocean|carnivore worldwide huge swims migrates endangered|3|36|leatherback,leatherback sea turtle
+Loggerhead Turtle|rep|ocean,coast|carnivore worldwide large shell swims migrates endangered|3|28|loggerhead,loggerhead sea turtle
+Hawksbill Turtle|rep|reef,ocean|carnivore worldwide medium shell swims endangered|3|26|hawksbill,hawksbill sea turtle
+Box Turtle|rep|forest,grassland|omnivore nam small shell pet|3|38|eastern box turtle,box turtles
+Snapping Turtle|rep|river,lake,wetland|carnivore nam large shell swims|3|42|snapper turtle,alligator snapping turtle,common snapping turtle
+Galapagos Tortoise|rep|island,grassland|herbivore sam huge shell endangered|2|56|giant tortoise,galápagos tortoise,galapagos giant tortoise
+Gila Monster|rep|desert|carnivore nam medium scales venom spots|3|42|gila monsters,heela monster
+Frilled Lizard|rep|forest,savanna|insectivore australia medium scales|3|38|frill necked lizard,frilled dragon
+Bearded Dragon|rep|desert,home|omnivore australia small scales spines pet|2|60|beardie,bearded dragons,pogona
+Monitor Lizard|rep|savanna,rainforest,desert|carnivore africa asia australia large scales|3|44|monitor,goanna,water monitor,nile monitor
+Basilisk Lizard|rep|rainforest,river|omnivore sam nam small scales crest|3|26|basilisk,jesus christ lizard,jesus lizard
+Horned Lizard|rep|desert|insectivore nam small scales spines camo|3|28|horned toad,horny toad,horned lizards
+Thorny Devil|rep|desert|insectivore australia small scales spines camo|3|24|thorny dragon,moloch,mountain devil
+Tuatara|rep|island,forest|insectivore australia small scales spines nocturnal|4|16|tuataras,tuatera
+Gharial|rep|river|piscivore asia huge scales swims endangered|3|26|gavial,gharials,fish eating crocodile
+Caiman|rep|river,wetland|carnivore sam large scales swims|3|40|spectacled caiman,black caiman,cayman
+Garter Snake|rep|grassland,forest,wetland|carnivore nam small scales nolegs stripes|3|42|garden snake,gartersnake,garter snakes
+Corn Snake|rep|forest,home|carnivore nam small scales nolegs pet orange|3|36|red rat snake,corn snakes
+Copperhead|rep|forest|carnivore nam small scales nolegs venom|3|38|copperhead snake,copperheads
+Cottonmouth|rep|wetland,river|carnivore nam medium scales nolegs venom swims|3|36|water moccasin,cottonmouths
+Adder|rep|grassland,forest|carnivore europe small scales nolegs venom|3|38|common adder,european adder,puff adder
+Taipan|rep|desert,grassland|carnivore australia medium scales nolegs venom|3|28|inland taipan,fierce snake,coastal taipan
+Sea Snake|rep|ocean,reef,coast|carnivore asia australia medium scales nolegs venom swims|3|36|sea snakes,banded sea krait
+Krait|rep|forest,farm|carnivore asia medium scales nolegs venom nocturnal|4|16|common krait,banded krait,kraits
+Boomslang|rep|savanna,forest|carnivore africa medium scales nolegs venom climbs green|4|14|tree snake boomslang
+Skink|rep|forest,desert,grassland|insectivore worldwide small scales|3|36|blue tongued skink,skinks,five lined skink
+Anole|rep|forest,urban|insectivore nam small scales changecolor green|3|26|green anole,carolina anole,anoles
+Slow Worm|rep|grassland,forest|insectivore europe small scales nolegs|4|14|blindworm,slowworm,slow-worm
+Glass Lizard|rep|grassland|insectivore nam europe asia small scales nolegs|5|8|glass snake,legless lizard
+Worm Lizard|rep|underground|insectivore africa sam tiny burrows nolegs|5|4|amphisbaenian,amphisbaena
+Marine Iguana|rep|coast,island|herbivore sam medium scales swims black|3|28|sea iguana,galapagos marine iguana
+Chuckwalla|rep|desert|herbivore nam small scales|4|10|chuckwallas,chuckawalla
+Bushmaster|rep|rainforest|carnivore sam large scales nolegs venom|4|12|lachesis,bushmasters
+Fer-de-lance|rep|rainforest|carnivore sam nam medium scales nolegs venom|4|12|fer de lance,terciopelo
+Mata Mata|rep|river,wetland|carnivore sam medium shell camo|4|12|matamata,mata mata turtle
+Softshell Turtle|rep|river,lake|carnivore asia nam medium swims|4|12|soft shelled turtle,softshell
+Pig-nosed Turtle|rep|river|omnivore australia medium shell swims endangered|4|10|pig nosed turtle,fly river turtle
+Flying Dragon|rep|rainforest|insectivore asia tiny scales glides|4|12|draco lizard,flying lizard
+Saltwater Crocodile|rep|coast,river,wetland|carnivore asia australia huge scales swims|3|44|saltie,estuarine crocodile,salt water crocodile
+Nile Crocodile|rep|river,lake|carnivore africa huge scales swims|3|40|nile crocodiles,nile croc
+Frog|amph|wetland,lake,river,rainforest|insectivore worldwide small swims jumps webbed green|1|95|frogs,froggy,tadpole,frogg
+Toad|amph|wetland,grassland,forest|insectivore worldwide small jumps poison brown|1|82|toads,common toad,toadie
+Salamander|amph|forest,river,wetland|carnivore worldwide small swims regrow|2|66|salamanders,salamandar
+Newt|amph|wetland,lake,forest|carnivore europe nam asia tiny swims regrow|2|58|newts,great crested newt,eft
+Axolotl|amph|lake|carnivore nam small swims regrow endangered pink|2|66|mexican walking fish,axolotls,axolottl,axalotl
+Tree Frog|amph|rainforest,forest|insectivore worldwide tiny climbs green jumps|2|60|red eyed tree frog,treefrog,tree frogs
+Bullfrog|amph|lake,wetland|carnivore nam africa medium swims jumps green|2|58|american bullfrog,bull frog,bullfrogs
+Poison Dart Frog|amph|rainforest|insectivore sam tiny poison colorful blue|2|62|poison arrow frog,dart frog,poison frog
+Cane Toad|amph|grassland,urban,wetland|insectivore australia sam medium poison brown|3|40|cane toads,marine toad,giant toad
+Caecilian|amph|underground,rainforest|carnivore africa asia sam small burrows nolegs|4|12|caecilians,ceacilian
+Hellbender|amph|river|carnivore nam medium swims endangered|4|14|snot otter,allegheny alligator,hellbenders
+Mudpuppy|amph|river,lake|carnivore nam small swims|4|12|waterdog,mudpuppies
+Olm|amph|cave|carnivore europe small swims white|5|8|proteus,human fish,cave salamander
+Glass Frog|amph|rainforest|insectivore sam tiny green climbs|3|22|glassfrog,glass frogs
+Goliath Frog|amph|rainforest,river|carnivore africa medium jumps endangered|4|12|giant slippery frog,goliath frogs
+Fire Salamander|amph|forest|carnivore europe small poison spots yellow black|3|22|fire salamanders,spotted salamander
+Chinese Giant Salamander|amph|river,mountain|carnivore asia large swims endangered|3|20|giant salamander,japanese giant salamander
+Purple Frog|amph|underground,forest|insectivore asia small burrows|5|4|pig nose frog,indian purple frog
+Surinam Toad|amph|river,rainforest|carnivore sam small swims|5|6|pipa pipa,suriname toad,star fingered toad
+Pacman Frog|amph|rainforest,home|carnivore sam small pet green|3|24|horned frog,argentine horned frog
+Tomato Frog|amph|rainforest|insectivore madagascar small red|4|10|tomato frogs
+Wood Frog|amph|forest|insectivore nam small brown hibernates|3|20|wood frogs
+Spring Peeper|amph|forest,wetland|insectivore nam tiny sings|4|12|peeper,spring peepers
+Hairy Frog|amph|rainforest|carnivore africa small claws|5|4|horror frog,wolverine frog
+Darwin's Frog|amph|forest|insectivore sam tiny endangered|5|4|darwins frog,rhinoderma
+Siren|amph|wetland|carnivore nam medium swims|5|6|greater siren,lesser siren
+Spadefoot Toad|amph|desert,grassland|insectivore nam europe small burrows|4|12|spadefoot,spadefoot toads
+Natterjack Toad|amph|coast,grassland|insectivore europe small|4|10|natterjack,running toad
+Midwife Toad|amph|forest,grassland|insectivore europe small|5|6|midwife toads,alytes
+Golden Frog|amph|rainforest,river|insectivore nam small yellow poison endangered|4|10|panamanian golden frog,golden poison frog
+Leopard Frog|amph|wetland,grassland|insectivore nam small spots green|3|22|northern leopard frog,leopard frogs

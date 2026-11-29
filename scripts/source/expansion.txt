@@ -1,0 +1,519 @@
+# Expansion batch (2026-11-28): rainforest, savanna, ocean and more.
+# Name | class | habitats | tag tokens | tier | popularity | aliases
+Squirrel Monkey|mam|rainforest|omnivore sam small fur longtail climbs|3|28|squirrel monkeys
+Gelada|mam|mountain,grassland|herbivore africa medium fur herd|4|11|gelada baboon,bleeding heart monkey
+Siamang|mam|rainforest|herbivore asia medium fur black climbs endangered|5|7|siamangs
+Indri|mam|rainforest|herbivore madagascar medium fur blackwhite climbs endangered|5|6|indris,babakoto
+Sifaka|mam|forest|herbivore madagascar medium fur jumps endangered|4|14|dancing lemur,sifakas
+Agouti|mam|rainforest,forest|herbivore sam small fur|4|11|agoutis
+Paca|mam|rainforest|herbivore sam small fur spots nocturnal|5|6|lowland paca,pacas
+Peccary|mam|rainforest,desert|omnivore nam sam medium herd|4|14|javelina,peccaries
+Margay|mam|rainforest|carnivore sam small fur spots climbs nocturnal|5|8|margays
+Sumatran Rhinoceros|mam|rainforest|herbivore asia large horns endangered|4|11|sumatran rhino,hairy rhino
+Javan Rhinoceros|mam|rainforest|herbivore asia large horns endangered|5|7|javan rhino
+Forest Elephant|mam|rainforest|herbivore africa huge trunk tusks endangered|4|13|african forest elephant
+Klipspringer|mam|mountain|herbivore africa small hooves jumps|5|7|klipspringers
+Sitatunga|mam|wetland|herbivore africa medium horns swims|5|5|marshbuck
+Nyala|mam|forest,savanna|herbivore africa large horns stripes|5|8|nyalas
+Sable Antelope|mam|savanna|herbivore africa large horns black|4|11|sable antelopes
+Waterbuck|mam|savanna,wetland|herbivore africa large horns|4|11|waterbucks
+Topi|mam|savanna|herbivore africa large horns herd|5|6|tsessebe
+Saiga|mam|grassland,desert|herbivore casia asia medium horns herd endangered|4|12|saiga antelope
+Tahr|mam|mountain|herbivore asia medium horns climbs|5|6|himalayan tahr
+Sambar|mam|forest|herbivore asia large antlers|5|8|sambar deer
+Chital|mam|forest,grassland|herbivore asia medium antlers spots herd|4|10|spotted deer,axis deer
+Pudu|mam|forest|herbivore sam tiny antlers|5|9|pudus,southern pudu
+Guanaco|mam|grassland,mountain|herbivore sam large herd|4|12|guanacos
+Vicuna|mam|mountain,grassland|herbivore sam medium fur herd|4|12|vicuña,vicunas
+Viscacha|mam|mountain|herbivore sam small fur colony|5|7|vizcacha,plains viscacha
+Mara|mam|grassland|herbivore sam medium fur jumps|5|7|patagonian mara,patagonian hare
+Degu|mam|grassland|herbivore sam tiny fur pet colony|5|8|degus
+Tamandua|mam|rainforest|insectivore sam small fur claws climbs|5|8|lesser anteater,tamanduas
+Silky Anteater|mam|rainforest|insectivore sam tiny fur climbs nocturnal|5|5|pygmy anteater
+Giant Armadillo|mam|grassland,rainforest|insectivore sam medium armor burrows|5|8|giant armadillos
+Bush Dog|mam|rainforest,grassland|carnivore sam small fur pack|5|7|bush dogs
+Sable|mam|forest|carnivore asia small fur|5|8|sables
+Polecat|mam|forest,farm|carnivore europe small fur|4|12|polecats,european polecat
+Giant Otter|mam|river|piscivore sam large fur swims endangered|4|17|river wolf,giant otters
+Dormouse|mam|forest|omnivore europe tiny fur hibernates nocturnal|3|24|dormice,hazel dormouse
+Springhare|mam|savanna|herbivore africa small fur jumps nocturnal|5|5|springhaas
+Crested Porcupine|mam|forest,grassland|herbivore africa europe medium quills|4|10|african porcupine
+Muskrat|mam|wetland,river|herbivore nam small fur swims|3|22|muskrats
+Nutria|mam|wetland,river|herbivore sam small fur swims|4|12|coypu,nutrias
+Star-nosed Mole|mam|wetland|insectivore nam tiny fur burrows swims|4|14|star nosed mole
+Moonrat|mam|rainforest|insectivore asia small fur nocturnal|5|4|gymnure
+Treeshrew|mam|rainforest|omnivore asia tiny fur climbs|5|6|tree shrew,treeshrews
+Bumblebee Bat|mam|cave|insectivore asia tiny wings flies nocturnal|5|6|kittis hog nosed bat
+Wallaroo|mam|mountain,grassland|herbivore australia medium pouch jumps|5|8|wallaroos,euro
+Tree Kangaroo|mam|rainforest|herbivore australia medium pouch climbs|4|16|tree kangaroos
+Harp Seal|mam|polar,ocean|piscivore arctic medium white fur swims|3|28|harp seals
+Rusty-spotted Cat|mam|forest|carnivore asia tiny fur spots nocturnal|5|5|rusty spotted cat
+Wildcat|mam|forest|carnivore europe africa asia small fur stripes|4|18|wild cat,scottish wildcat
+Asiatic Lion|mam|forest,grassland|carnivore asia large fur mane endangered|4|13|asiatic lions,indian lion
+Gaur|mam|forest|herbivore asia huge horns herd|4|12|indian bison,gaurs
+Banteng|mam|forest|herbivore asia large horns|5|5|bantengs
+Mouflon|mam|mountain|herbivore europe asia medium horns|4|12|mouflons
+Fallow Deer|mam|forest|herbivore europe medium antlers spots herd|4|15|fallow deers
+Hog Deer|mam|grassland|herbivore asia small antlers|5|4|hog deers
+Red River Hog|mam|rainforest|omnivore africa medium orange|5|7|bush pig,red river hogs
+Keel-billed Toucan|bird|rainforest|herbivore sam medium colorful|4|14|rainbow billed toucan
+Toco Toucan|bird|rainforest,savanna|herbivore sam medium colorful|4|13|toco toucans
+Rhinoceros Hornbill|bird|rainforest|omnivore asia large crest|5|8|rhino hornbill
+Cock-of-the-rock|bird|rainforest|herbivore sam medium orange crest|5|8|cock of the rock,andean cock of the rock
+Hyacinth Macaw|bird|rainforest|herbivore sam large blue|4|16|hyacinth macaws
+Marabou Stork|bird|savanna,wetland|scavenger africa large|4|13|marabou,undertaker bird
+Jabiru|bird|wetland|piscivore sam large|5|8|jabirus
+Hammerkop|bird|wetland|piscivore africa medium crest|5|7|hamerkop,hammerhead stork
+Philippine Eagle|bird|rainforest|carnivore asia large crest endangered|4|13|monkey eating eagle
+Bateleur|bird|savanna|carnivore africa large|5|6|bateleur eagle
+King Vulture|bird|rainforest|scavenger sam large colorful|4|11|king vultures
+Harrier|bird|grassland,wetland|carnivore worldwide medium|4|15|harriers,hen harrier
+Goshawk|bird|forest|carnivore europe nam asia medium|4|14|goshawks
+Burrowing Owl|bird|grassland,desert|carnivore nam sam small burrows|4|17|burrowing owls
+Roller|bird|savanna|insectivore africa europe small colorful blue|5|8|lilac breasted roller,rollers
+Manakin|bird|rainforest|herbivore sam tiny|5|7|manakins
+Bee Hummingbird|bird|forest|nectar nam tiny|5|9|zunzuncito
+Swift|bird|urban,mountain|insectivore worldwide small flies fast migrates|3|30|swifts,common swift
+Myna|bird|urban,forest|omnivore asia small mimic|4|15|mynah,myna bird
+Treecreeper|bird|forest|insectivore europe tiny climbs camo|5|8|treecreepers
+Warbler|bird|forest|insectivore worldwide tiny sings migrates|3|28|warblers
+Grosbeak|bird|forest|herbivore nam small|5|8|grosbeaks
+Bunting|bird|grassland,farm|herbivore worldwide small colorful|4|14|buntings,indigo bunting
+Prairie Chicken|bird|grassland|herbivore nam medium|5|8|prairie chickens
+Junglefowl|bird|rainforest,forest|omnivore asia medium colorful|5|9|red junglefowl,jungle fowl
+Shearwater|bird|ocean|piscivore worldwide medium migrates|5|8|shearwaters
+Skua|bird|coast,ocean|carnivore antarctica arctic medium|4|12|skuas,bonxie
+Auk|bird|coast,ocean|piscivore arctic small swims colony|4|12|auks,razorbill,little auk
+Guillemot|bird|coast|piscivore europe arctic small swims colony|5|8|murre,guillemots
+Anhinga|bird|wetland|piscivore nam sam medium swims|5|8|snakebird,darter
+Rail|bird|wetland|omnivore worldwide small camo|5|8|rails,water rail
+Weka|bird|forest|omnivore australia medium cannotfly|5|6|wekas,woodhen
+Stilt|bird|wetland|carnivore worldwide small blackwhite|5|8|stilts,black winged stilt
+Curlew|bird|wetland,coast|carnivore europe worldwide medium migrates|4|13|curlews
+Oystercatcher|bird|coast|carnivore worldwide medium blackwhite|4|14|oystercatchers
+Lapwing|bird|grassland,farm|insectivore europe asia small crest|4|14|lapwings,peewit
+Woodcock|bird|forest|insectivore europe nam medium camo nocturnal|4|14|woodcocks
+Snipe|bird|wetland|insectivore worldwide small camo|4|15|snipes,common snipe
+Tegu|rep|rainforest,grassland|omnivore sam medium scales|5|9|tegus,argentine tegu
+Green Tree Python|rep|rainforest|carnivore australia medium green nolegs climbs|4|15|green python
+Eyelash Viper|rep|rainforest|carnivore sam small venom nolegs colorful climbs|4|13|eyelash pit viper
+Coral Snake|rep|forest,desert|carnivore nam sam small venom nolegs colorful|3|28|coral snakes
+Sidewinder|rep|desert|carnivore nam small venom nolegs|4|17|horned rattlesnake,sidewinders
+Flying Snake|rep|rainforest|carnivore asia small nolegs glides|5|9|paradise tree snake
+Leopard Tortoise|rep|savanna|herbivore africa medium shell spots|5|9|leopard tortoises
+Arowana|fish|river|carnivore sam asia large scales|5|9|arowanas,dragon fish
+Bichir|fish|river|carnivore africa small scales|5|6|dragonfin
+Wels Catfish|fish|river,lake|carnivore europe huge whiskers|5|9|sheatfish,wels
+Goliath Tigerfish|fish|river|piscivore africa large|5|7|tigerfish,goliath tiger fish
+Frogfish|fish|reef|carnivore worldwide small camo|5|9|anglerfish frogfish
+Mandarinfish|fish|reef|carnivore asia tiny colorful|5|9|mandarin dragonet,mandarin fish
+Moorish Idol|fish|reef|omnivore worldwide small stripes|4|12|moorish idols
+Boxfish|fish|reef|omnivore worldwide small yellow spots|4|14|cowfish,trunkfish
+Hatchetfish|fish|deep-sea|carnivore worldwide tiny glow|5|6|marine hatchetfish
+Thresher Shark|fish|ocean|carnivore worldwide large longtail|4|15|thresher,thresher sharks
+Wobbegong|fish|reef|carnivore australia large camo|5|8|carpet shark,wobbegongs
+Eagle Ray|fish|ocean,reef|carnivore worldwide large spots|4|15|spotted eagle ray,eagle rays
+Electric Ray|fish|ocean|carnivore worldwide medium electric|4|14|torpedo ray,numbfish
+Rhinoceros Beetle|ins|forest,rainforest|herbivore worldwide medium horns|3|26|rhino beetle,rhinoceros beetles
+Birdwing Butterfly|ins|rainforest|herbivore asia australia large colorful|5|9|birdwing,queen alexandras birdwing
+Water Boatman|ins|lake|herbivore worldwide tiny swims|5|8|water boatmen
+Cockchafer|ins|farm,forest|herbivore europe small|5|9|maybug,may bug
+Redback Spider|arach|urban,desert|carnivore australia small venom red|4|17|redback,red back spider
+Emperor Scorpion|arach|rainforest|carnivore africa medium black|4|15|emperor scorpions
+Giant Centipede|inv|rainforest|carnivore sam asia medium venom|4|14|amazonian giant centipede
+Giant African Snail|moll|rainforest,farm|herbivore africa medium shell|4|15|giant african land snail,achatina
+Giant Pacific Octopus|moll|ocean,coast|carnivore nam asia huge tentacles|4|16|giant octopus
+Crown-of-thorns Starfish|minv|reef|carnivore asia australia medium spines venom|4|16|crown of thorns starfish
+Mouse Lemur|mam|forest|omnivore madagascar tiny fur nocturnal|5|9|mouse lemurs
+Black-and-white Ruffed Lemur|mam|rainforest|herbivore madagascar medium fur blackwhite|5|6|ruffed lemur
+Colobus Monkey|mam|rainforest|herbivore africa medium fur blackwhite longtail|4|16|colobus,black and white colobus
+Vervet Monkey|mam|savanna|omnivore africa medium fur|4|13|vervet,green monkey
+Barbary Macaque|mam|forest,mountain|omnivore africa europe medium fur|5|9|barbary ape
+Titi Monkey|mam|rainforest|herbivore sam small fur|5|5|titi
+Saki Monkey|mam|rainforest|herbivore sam small fur|5|6|white faced saki
+Night Monkey|mam|rainforest|omnivore sam small fur nocturnal|5|5|owl monkey,douroucouli
+Potto|mam|rainforest|omnivore africa small fur nocturnal|5|5|pottos
+Drill|mam|rainforest|omnivore africa medium fur endangered|5|7|drill monkey
+Hamadryas Baboon|mam|desert,savanna|omnivore africa medium fur|4|12|sacred baboon
+Golden Langur|mam|forest|herbivore asia medium fur|5|5|gees golden langur
+Hanuman Langur|mam|forest|herbivore asia medium fur|5|8|gray langur,langur
+Douc Langur|mam|rainforest|herbivore asia medium fur colorful endangered|5|6|douc,red shanked douc
+Hoolock Gibbon|mam|rainforest|herbivore asia medium fur climbs|5|5|hoolock
+Bornean Orangutan|mam|rainforest|herbivore asia large fur orange endangered|4|14|bornean orangutans
+Eastern Gorilla|mam|rainforest|herbivore africa large fur endangered|5|9|grauers gorilla
+Giant Forest Hog|mam|rainforest|omnivore africa large|5|5|giant forest hogs
+Bushbuck|mam|forest|herbivore africa medium horns spots|5|7|bushbucks
+Lechwe|mam|wetland|herbivore africa medium horns herd|5|5|red lechwe
+Addax|mam|desert|herbivore africa large horns endangered|5|7|white antelope,screwhorn antelope
+Roan Antelope|mam|savanna|herbivore africa large horns|5|7|roan
+Blackbuck|mam|grassland|herbivore asia medium horns|5|9|indian antelope
+Nilgai|mam|grassland|herbivore asia large|5|8|blue bull,nilgais
+Chiru|mam|alpine,grassland|herbivore asia medium horns endangered|5|5|tibetan antelope
+Goral|mam|mountain|herbivore asia medium horns climbs|5|4|gorals
+Serow|mam|mountain,forest|herbivore asia medium horns|5|4|serows
+Argali|mam|mountain|herbivore casia asia large horns|5|7|argalis,mountain sheep
+Barbary Sheep|mam|desert,mountain|herbivore africa medium horns|5|6|aoudad
+Dall Sheep|mam|mountain|herbivore nam medium horns white|5|7|dalls sheep,thinhorn sheep
+Anoa|mam|rainforest|herbivore asia medium horns endangered|5|5|dwarf buffalo
+Pere David's Deer|mam|wetland|herbivore asia large antlers|5|5|milu,pere davids deer
+Barasingha|mam|grassland,wetland|herbivore asia large antlers|5|4|swamp deer
+Musk Deer|mam|mountain,forest|herbivore asia small|5|8|musk deers
+Mule Deer|mam|forest,desert|herbivore nam medium antlers|4|16|mule deers,black tailed deer
+Kiang|mam|alpine|herbivore asia large|5|5|tibetan wild ass
+Grevy's Zebra|mam|savanna|herbivore africa large stripes endangered|4|11|grevys zebra,imperial zebra
+Black Rhinoceros|mam|savanna|herbivore africa huge horns endangered|3|26|black rhino,hook lipped rhino
+White Rhinoceros|mam|savanna|herbivore africa huge horns|3|30|white rhino,square lipped rhino
+Indian Rhinoceros|mam|grassland,wetland|herbivore asia huge horns|4|16|greater one horned rhino,indian rhino
+Woolly Rhinoceros|mam|tundra|herbivore europe asia huge horns fur extinct|4|16|woolly rhino
+Mastodon|mam|forest|herbivore nam huge tusks trunk extinct|3|30|american mastodon,mastodons
+Saber-toothed Cat|mam|grassland|carnivore nam sam large extinct|2|52|sabertooth tiger,smilodon,saber toothed tiger
+Dire Wolf|mam|grassland|carnivore nam large fur extinct pack|3|38|dire wolves
+Giant Ground Sloth|mam|grassland|herbivore sam nam huge extinct|4|15|megatherium,ground sloth
+Glyptodon|mam|grassland|herbivore sam huge armor extinct|4|13|glyptodons
+Irish Elk|mam|grassland|herbivore europe huge antlers extinct|5|9|giant deer,megaloceros
+Cave Bear|mam|cave,mountain|herbivore europe large fur extinct|4|15|cave bears
+Ethiopian Wolf|mam|mountain,alpine|carnivore africa medium fur orange endangered|5|8|simien jackal,abyssinian wolf
+Red Wolf|mam|forest,wetland|carnivore nam medium fur endangered|4|12|red wolves
+Swift Fox|mam|grassland|omnivore nam small fur|5|8|swift foxes
+Gray Fox|mam|forest|omnivore nam small fur gray climbs|4|15|grey fox,tree fox
+Corsac Fox|mam|grassland,desert|omnivore casia asia small fur|5|5|corsac
+Culpeo|mam|mountain,grassland|carnivore sam medium fur|5|5|andean fox
+Island Fox|mam|island|omnivore nam tiny fur|5|7|channel islands fox
+Striped Hyena|mam|desert,savanna|scavenger africa asia medium stripes|4|14|striped hyaena
+Brown Hyena|mam|desert|scavenger africa medium fur|5|7|strandwolf
+Banded Mongoose|mam|savanna|omnivore africa small stripes colony|4|12|banded mongooses
+Yellow Mongoose|mam|grassland|carnivore africa small yellow|5|5|red meerkat
+Linsang|mam|rainforest|carnivore asia small spots nocturnal|5|4|banded linsang
+Otter Civet|mam|wetland|piscivore asia small swims endangered|5|4|otter civets
+Fanaloka|mam|rainforest|carnivore madagascar small spots|5|4|malagasy civet,striped civet
+Ferret Badger|mam|forest|omnivore asia small fur|5|4|ferret badgers
+Hog Badger|mam|forest|omnivore asia medium fur|5|4|hog badgers
+American Badger|mam|grassland|carnivore nam medium fur burrows|4|16|american badgers
+Tayra|mam|rainforest|omnivore sam medium fur climbs|5|5|tolomuco
+Grison|mam|rainforest,grassland|carnivore sam small fur|5|4|grisons
+Sea Mink|mam|coast|carnivore nam small extinct|5|3|sea minks
+Spotted Skunk|mam|forest,desert|omnivore nam small spots|5|8|spotted skunks
+Hog-nosed Skunk|mam|grassland|omnivore nam sam small blackwhite|5|5|hog nosed skunk
+Stink Badger|mam|forest|omnivore asia small blackwhite|5|4|teledu,sunda stink badger
+African Bush Elephant|mam|savanna|herbivore africa huge trunk tusks endangered|4|16|savanna elephant,bush elephant
+Rock Wallaby|mam|mountain|herbivore australia small pouch jumps|5|7|rock wallabies
+Pademelon|mam|forest|herbivore australia small pouch|5|5|pademelons
+Potoroo|mam|forest|herbivore australia tiny pouch|5|4|potoroos
+Bettong|mam|forest,grassland|herbivore australia tiny pouch|5|5|bettongs,rat kangaroo
+Greater Glider|mam|forest|herbivore australia small pouch glides|5|6|greater gliders
+Feathertail Glider|mam|forest|nectar australia tiny pouch glides|5|4|pygmy glider
+Honey Possum|mam|forest|nectar australia tiny pouch|5|4|noolbenger
+Ringtail Possum|mam|forest,urban|herbivore australia small pouch|5|7|ringtail possums
+Marsupial Mole|mam|desert,underground|insectivore australia tiny pouch burrows|5|4|marsupial moles
+Dunnart|mam|desert,grassland|insectivore australia tiny pouch|5|4|dunnarts
+Antechinus|mam|forest|insectivore australia tiny pouch|5|4|antechinuses
+Monito del Monte|mam|forest|insectivore sam tiny pouch|5|3|colocolo opossum
+Water Opossum|mam|river|piscivore sam small pouch swims|5|4|yapok
+Hispaniolan Hutia|mam|forest|herbivore nam small fur|5|3|hutia
+Mountain Beaver|mam|forest|herbivore nam small fur burrows|5|5|aplodontia
+Pocket Gopher|mam|grassland,farm|herbivore nam small burrows|4|12|gopher,pocket gophers
+Gundi|mam|desert,mountain|herbivore africa tiny fur|5|4|comb rat
+Mole Rat|mam|underground|herbivore africa asia small burrows|5|8|blind mole rat
+Spiny Mouse|mam|desert|omnivore africa asia tiny spines regrow|5|5|spiny mice
+Harvest Mouse|mam|grassland,farm|omnivore europe asia tiny fur climbs|4|11|harvest mice
+Deer Mouse|mam|forest,grassland|omnivore nam tiny fur|5|8|deer mice
+Grasshopper Mouse|mam|desert,grassland|carnivore nam tiny fur nocturnal|5|6|grasshopper mice,howling mouse
+Cloud Rat|mam|rainforest|herbivore asia small fur climbs|5|4|cloudrunner
+Bamboo Rat|mam|forest|herbivore asia small burrows|5|5|bamboo rats
+Giant Pouched Rat|mam|savanna,forest|omnivore africa small fur|5|6|gambian pouched rat,hero rat
+Elephant Shrew|mam|savanna,forest|insectivore africa tiny fur|4|13|sengi,elephant shrews
+Golden Mole|mam|desert,underground|insectivore africa tiny burrows|5|5|golden moles
+Long-eared Hedgehog|mam|desert|insectivore asia tiny spines|5|4|long eared hedgehog
+Honduran White Bat|mam|rainforest|herbivore nam tiny wings white flies|5|5|white tent bat
+Horseshoe Bat|mam|cave|insectivore europe asia small wings flies|5|8|horseshoe bats
+Ghost Bat|mam|cave|carnivore australia small wings flies|5|5|false vampire bat
+Fishing Bat|mam|coast|piscivore sam small wings flies|5|5|bulldog bat
+Pallid Bat|mam|desert|insectivore nam small wings flies|5|4|pallid bats
+Right Whale|mam|ocean|filter nam europe huge endangered|4|14|north atlantic right whale,right whales
+Fin Whale|mam|ocean|filter worldwide huge|4|15|finback,fin whales
+Minke Whale|mam|ocean|filter worldwide huge|4|15|minke,minke whales
+Beaked Whale|mam|deep-sea|carnivore worldwide huge|5|8|cuviers beaked whale
+Pygmy Sperm Whale|mam|ocean|carnivore worldwide large|5|5|pygmy sperm whales
+Spinner Dolphin|mam|ocean|piscivore worldwide medium jumps|4|13|spinner dolphins
+Risso's Dolphin|mam|ocean|carnivore worldwide large gray|5|6|grampus,rissos dolphin
+Hector's Dolphin|mam|coast|piscivore australia medium endangered|5|6|hectors dolphin
+Baiji|mam|river|piscivore asia large extinct|5|7|yangtze river dolphin,chinese river dolphin
+Ganges River Dolphin|mam|river|piscivore asia medium endangered|5|6|susu,gangetic dolphin
+Monk Seal|mam|coast,island|piscivore worldwide large endangered|4|13|hawaiian monk seal
+Bearded Seal|mam|polar|carnivore arctic large whiskers|5|8|bearded seals
+Ringed Seal|mam|polar|carnivore arctic medium|5|8|ringed seals
+Weddell Seal|mam|polar|piscivore antarctica large|5|8|weddell seals
+Crabeater Seal|mam|polar|filter antarctica large|5|7|crabeater seals
+Hooded Seal|mam|polar|carnivore arctic large|5|6|hooded seals,bladdernose
+Steller Sea Lion|mam|coast|piscivore nam asia huge colony|4|12|northern sea lion,stellers sea lion
+Mountain Tapir|mam|mountain,forest|herbivore sam large fur endangered|5|5|woolly tapir
+Tufted Puffin|bird|coast|piscivore nam asia small colony|5|8|crested puffin
+Chinstrap Penguin|bird|polar,coast|piscivore antarctica small cannotfly swims|4|14|chinstrap,chinstrap penguins
+Galapagos Penguin|bird|coast,island|piscivore sam small cannotfly swims endangered|4|12|galápagos penguin
+African Penguin|bird|coast|piscivore africa small cannotfly swims endangered|4|14|jackass penguin,cape penguin
+Humboldt Penguin|bird|coast|piscivore sam small cannotfly swims|5|9|humboldt penguins,peruvian penguin
+Yellow-eyed Penguin|bird|coast,forest|piscivore australia small cannotfly swims endangered|5|7|hoiho
+Night Heron|bird|wetland|piscivore worldwide medium nocturnal|5|9|black crowned night heron
+Boat-billed Heron|bird|wetland|piscivore sam medium nocturnal|5|5|boatbill
+Whistling Duck|bird|wetland|herbivore worldwide medium|5|8|tree duck,whistling ducks
+Merganser|bird|river,lake|piscivore nam europe asia medium crest|4|14|goosander,mergansers
+Teal|bird|wetland|herbivore worldwide small|4|16|teals,green winged teal
+Shoveler|bird|wetland|filter worldwide medium|5|8|northern shoveler,shovelers
+Canvasback|bird|lake|herbivore nam medium|5|7|canvasbacks
+Steamer Duck|bird|coast|carnivore sam large cannotfly|5|4|steamer ducks
+Barnacle Goose|bird|coast,tundra|herbivore europe arctic medium|5|8|barnacle geese
+Nene|bird|island,grassland|herbivore nam medium|5|7|hawaiian goose
+Bar-headed Goose|bird|alpine,lake|herbivore asia medium migrates|5|7|bar headed goose
+Trumpeter Swan|bird|lake|herbivore nam large white|4|12|trumpeter swans
+Screamer|bird|wetland|herbivore sam large|5|5|southern screamer,horned screamer
+Magpie Goose|bird|wetland|herbivore australia large blackwhite|5|5|pied goose
+Bald Ibis|bird|mountain,grassland|carnivore africa medium endangered|5|6|northern bald ibis,waldrapp
+Greater Flamingo|bird|wetland,lake|filter africa europe asia large pink|4|14|greater flamingos
+Wood Stork|bird|wetland|piscivore nam sam large|5|8|wood storks
+Saddle-billed Stork|bird|wetland|piscivore africa large colorful|5|6|saddlebill
+Grey Crowned Crane|bird|wetland,grassland|omnivore africa large crest|4|15|crowned crane,grey crowned cranes
+Red-crowned Crane|bird|wetland|omnivore asia large white endangered|4|13|japanese crane,manchurian crane
+Seriema|bird|grassland|carnivore sam medium crest|5|5|red legged seriema
+Sunbittern|bird|rainforest,river|carnivore sam medium|5|5|sunbitterns
+Tinamou|bird|forest,grassland|omnivore sam medium|5|6|tinamous
+Mesite|bird|forest|insectivore madagascar small|5|3|mesites
+Sandgrouse|bird|desert|herbivore africa asia medium camo|5|7|sandgrouses
+Steller's Sea Eagle|bird|coast|piscivore asia huge|4|13|stellers sea eagle
+African Fish Eagle|bird|lake,river|piscivore africa large|4|14|fish eagle
+Crowned Eagle|bird|rainforest|carnivore africa large crest|5|8|african crowned eagle
+Martial Eagle|bird|savanna|carnivore africa large|5|7|martial eagles
+Wedge-tailed Eagle|bird|grassland,forest|carnivore australia large|4|12|wedgie,bunjil
+Gyrfalcon|bird|tundra|carnivore arctic large white|4|12|gyrfalcons,gyr
+Merlin|bird|grassland,tundra|carnivore nam europe asia small|4|14|pigeon hawk,merlins
+Caracara|bird|grassland|scavenger nam sam medium|4|13|crested caracara,caracaras
+Sparrowhawk|bird|forest,urban|carnivore europe asia small|4|15|eurasian sparrowhawk,sparrowhawks
+Snail Kite|bird|wetland|carnivore nam sam medium|5|7|everglade kite
+Egyptian Vulture|bird|desert,mountain|scavenger africa europe asia medium white|5|9|pharaohs chicken
+Eurasian Eagle-owl|bird|mountain,forest|carnivore europe asia large nocturnal|4|15|eagle owl,eagle-owl
+Tawny Owl|bird|forest|carnivore europe asia medium nocturnal|4|15|brown owl,tawny owls
+Elf Owl|bird|desert|insectivore nam tiny nocturnal|5|8|elf owls
+Screech Owl|bird|forest,urban|carnivore nam small nocturnal camo|4|14|eastern screech owl,screech owls
+Spectacled Owl|bird|rainforest|carnivore sam medium nocturnal|5|5|spectacled owls
+Long-eared Owl|bird|forest|carnivore europe nam asia medium nocturnal|5|8|long eared owl
+Blakiston's Fish Owl|bird|forest,river|piscivore asia large nocturnal endangered|5|4|blakistons fish owl
+Pygmy Owl|bird|forest|carnivore nam europe tiny|5|8|pygmy owls
+Laughing Gull|bird|coast|omnivore nam medium|5|8|laughing gulls
+Kittiwake|bird|coast|piscivore arctic small white colony|5|8|kittiwakes
+Black Skimmer|bird|coast|piscivore nam sam medium blackwhite|5|7|skimmer
+Inca Tern|bird|coast|piscivore sam small gray|5|6|inca terns
+Fairy Tern|bird|coast|piscivore australia tiny white|5|5|fairy terns
+Tropicbird|bird|ocean,island|piscivore worldwide medium white longtail|5|8|tropicbirds
+Dalmatian Pelican|bird|lake|piscivore europe asia large white|5|5|dalmatian pelicans
+Panther Chameleon|rep|rainforest|insectivore madagascar small colorful changecolor climbs|4|13|panther chameleons
+Veiled Chameleon|rep|forest,mountain|insectivore asia small green changecolor pet|4|12|yemen chameleon
+Jackson's Chameleon|rep|forest,mountain|insectivore africa small green horns changecolor|5|8|three horned chameleon
+Leaf-tailed Gecko|rep|rainforest|insectivore madagascar small camo nocturnal|4|12|leaf tailed gecko,satanic leaf tailed gecko
+Crested Gecko|rep|rainforest,island|omnivore australia small pet crest climbs|4|14|eyelash gecko,crested geckos
+Day Gecko|rep|rainforest|omnivore madagascar small green|5|8|giant day gecko
+Collared Lizard|rep|desert|carnivore nam small colorful fast|5|8|mountain boomer
+Desert Iguana|rep|desert|herbivore nam small|5|6|desert iguanas
+Rhinoceros Iguana|rep|island,forest|herbivore nam medium horns|5|6|rhino iguana
+Blue Iguana|rep|island|herbivore nam medium blue endangered|5|7|grand cayman blue iguana
+Fence Lizard|rep|forest,grassland|insectivore nam small|5|8|blue belly lizard
+Sand Lizard|rep|grassland|insectivore europe small green|5|7|sand lizards
+Wall Lizard|rep|mountain,urban|insectivore europe small|5|7|common wall lizard
+Perentie|rep|desert|carnivore australia large|5|6|perenties
+Lace Monitor|rep|forest|carnivore australia large climbs|5|6|tree goanna
+Shingleback|rep|desert,grassland|omnivore australia medium|5|7|stumpy tail lizard,sleepy lizard
+Armadillo Lizard|rep|desert|insectivore africa small armor|5|7|armadillo girdled lizard
+Mexican Beaded Lizard|rep|forest,desert|carnivore nam medium venom|5|8|beaded lizard
+American Crocodile|rep|coast,river|carnivore nam sam huge swims|4|15|american crocodiles
+Chinese Alligator|rep|river,wetland|carnivore asia large endangered|5|8|yangtze alligator
+Dwarf Crocodile|rep|rainforest,river|carnivore africa medium|5|6|african dwarf crocodile
+Burmese Python|rep|rainforest,wetland|carnivore asia huge nolegs|3|28|burmese pythons
+Carpet Python|rep|forest|carnivore australia large nolegs climbs|5|8|carpet pythons,diamond python
+Rock Python|rep|savanna|carnivore africa huge nolegs|4|12|african rock python
+Emerald Tree Boa|rep|rainforest|carnivore sam medium green nolegs climbs|4|14|emerald boa
+Rainbow Boa|rep|rainforest|carnivore sam medium nolegs colorful|5|8|rainbow boas
+Rubber Boa|rep|forest|carnivore nam small nolegs|5|5|rubber boas
+Sand Boa|rep|desert|carnivore africa asia small nolegs burrows|5|7|sand boas
+Eastern Diamondback|rep|forest,grassland|carnivore nam large venom nolegs|4|14|eastern diamondback rattlesnake
+Western Diamondback|rep|desert|carnivore nam large venom nolegs|4|14|western diamondback rattlesnake
+Saw-scaled Viper|rep|desert|carnivore africa asia small venom nolegs|5|8|saw scaled viper,carpet viper
+Russell's Viper|rep|grassland,farm|carnivore asia medium venom nolegs|5|8|russells viper,daboia
+Horned Viper|rep|desert|carnivore africa small venom nolegs horns|5|8|desert horned viper
+Egyptian Cobra|rep|desert,savanna|carnivore africa medium venom nolegs|5|9|asp,egyptian asp
+Tiger Snake|rep|wetland|carnivore australia medium venom nolegs stripes|5|9|tiger snakes
+Brown Snake|rep|grassland,farm|carnivore australia medium venom nolegs|4|12|eastern brown snake
+Death Adder|rep|forest,grassland|carnivore australia medium venom nolegs camo|4|12|death adders
+Milk Snake|rep|forest,grassland|carnivore nam medium nolegs colorful|4|14|milk snakes
+King Snake|rep|forest,desert|carnivore nam medium nolegs stripes|3|26|kingsnake,king snakes
+Rat Snake|rep|forest,farm|carnivore nam asia medium nolegs climbs|4|15|rat snakes
+Hognose Snake|rep|grassland|carnivore nam small nolegs|4|14|hognose,puff adder hognose
+Vine Snake|rep|rainforest|carnivore asia sam small green nolegs climbs|5|8|vine snakes,whip snake
+Grass Snake|rep|wetland,grassland|carnivore europe medium nolegs swims|4|14|grass snakes,ringed snake
+Smooth Snake|rep|grassland|carnivore europe small nolegs|5|6|smooth snakes
+Blind Snake|rep|underground|insectivore worldwide tiny nolegs burrows|5|7|worm snake,blind snakes
+Olive Ridley Turtle|rep|ocean|omnivore worldwide medium shell swims|5|8|olive ridley,pacific ridley
+Kemp's Ridley Turtle|rep|ocean|carnivore nam medium shell swims endangered|5|6|kemps ridley
+Painted Turtle|rep|lake,wetland|omnivore nam small shell colorful|4|15|painted turtles
+Red-eared Slider|rep|lake,home|omnivore nam small shell pet|3|30|red eared slider,slider turtle
+Map Turtle|rep|river|omnivore nam small shell|5|6|map turtles
+Musk Turtle|rep|lake,river|omnivore nam tiny shell|5|6|stinkpot
+Long-necked Turtle|rep|river,wetland|carnivore australia small shell longneck|5|7|snake necked turtle
+Aldabra Tortoise|rep|island|herbivore africa huge shell|4|13|aldabra giant tortoise
+African Spurred Tortoise|rep|desert,savanna|herbivore africa large shell|4|12|sulcata tortoise,sulcata
+Gopher Tortoise|rep|grassland,forest|herbivore nam medium shell burrows|5|8|gopher tortoises
+Desert Tortoise|rep|desert|herbivore nam medium shell burrows|4|12|desert tortoises
+Hermann's Tortoise|rep|forest,grassland|herbivore europe small shell pet|5|8|hermanns tortoise
+Radiated Tortoise|rep|forest|herbivore madagascar medium shell endangered|5|7|radiated tortoises
+Pancake Tortoise|rep|savanna,mountain|herbivore africa small shell|5|6|pancake tortoises
+Gray Tree Frog|amph|forest|insectivore nam tiny gray climbs changecolor|5|9|grey treefrog
+White's Tree Frog|amph|forest,urban|insectivore australia small green pet|4|12|dumpy frog,whites tree frog
+Strawberry Poison Frog|amph|rainforest|insectivore nam tiny red poison|5|8|strawberry dart frog
+Golden Toad|amph|rainforest|insectivore nam tiny orange extinct|4|12|monteverde toad
+Mantella|amph|rainforest|insectivore madagascar tiny colorful poison|5|7|golden mantella
+Wallace's Flying Frog|amph|rainforest|insectivore asia small green glides|5|6|flying frog
+African Clawed Frog|amph|lake|carnivore africa small pet|4|12|clawed frog,platanna
+Fire-bellied Toad|amph|wetland|insectivore europe asia tiny colorful poison|4|13|fire bellied toad
+Tiger Salamander|amph|forest,grassland|carnivore nam medium stripes|4|14|tiger salamanders
+Red Eft|amph|forest|insectivore nam tiny orange|5|6|eastern newt
+Amphiuma|amph|wetland|carnivore nam medium|5|5|congo eel,amphiumas
+Rough-skinned Newt|amph|forest,lake|carnivore nam small poison|5|6|roughskin newt
+Marbled Newt|amph|forest,lake|carnivore europe small green|5|5|marbled newts
+Yellow Tang|fish|reef|herbivore worldwide small yellow|4|14|yellow tangs
+Butterflyfish|fish|reef|omnivore worldwide small colorful|4|16|butterfly fish,butterflyfishes
+Damselfish|fish|reef|omnivore worldwide tiny colorful|4|13|damselfishes,blue damsel
+Cardinalfish|fish|reef|carnivore worldwide tiny|5|7|cardinal fish
+Squirrelfish|fish|reef|carnivore worldwide small red nocturnal|5|7|squirrelfishes
+Batfish|fish|reef,ocean|omnivore worldwide medium|5|8|batfishes,red lipped batfish
+Garden Eel|fish|reef|carnivore worldwide small colony|4|13|garden eels
+Ribbon Eel|fish|reef|carnivore asia small blue|5|7|ribbon eels
+Snipe Eel|fish|deep-sea|carnivore worldwide small|5|5|snipe eels
+Lanternfish|fish|deep-sea|carnivore worldwide tiny glow|5|8|lantern fish,myctophid
+Chimaera|fish|deep-sea|carnivore worldwide medium|5|8|ratfish,ghost shark
+Cookiecutter Shark|fish|ocean,deep-sea|carnivore worldwide small glow|4|13|cookie cutter shark
+Lemon Shark|fish|reef,coast|carnivore worldwide large yellow|4|14|lemon sharks
+Blacktip Reef Shark|fish|reef|carnivore asia australia medium|4|14|blacktip shark,blacktip
+Zebra Shark|fish|reef|carnivore asia australia large spots|5|9|leopard shark zebra
+Leopard Shark|fish|coast|carnivore nam medium spots|5|9|leopard sharks
+Angel Shark|fish|ocean|carnivore europe worldwide medium camo|5|9|angelshark,monkfish shark
+Epaulette Shark|fish|reef|carnivore australia small spots|5|7|walking shark
+Port Jackson Shark|fish|coast|carnivore australia medium|5|6|bullhead shark
+Bonefish|fish|coast|carnivore worldwide medium|5|8|bonefishes
+Trevally|fish|reef,ocean|piscivore worldwide large|4|12|giant trevally,jack
+Amberjack|fish|ocean|piscivore worldwide large|5|8|greater amberjack
+Hake|fish|ocean|piscivore worldwide medium|4|13|hakes
+Grayling|fish|river|insectivore europe nam small|5|9|graylings,arctic grayling
+Whitefish|fish|lake|omnivore nam europe medium|5|9|lake whitefish
+Bluegill|fish|lake|omnivore nam small|4|15|bream,bluegills
+Crappie|fish|lake|piscivore nam small|5|9|crappies,papermouth
+Muskellunge|fish|lake,river|piscivore nam large|5|9|muskie,musky
+Zander|fish|lake,river|piscivore europe medium|5|8|pikeperch
+Tench|fish|lake|omnivore europe medium green|5|8|doctor fish
+Barbel|fish|river|omnivore europe medium whiskers|5|8|barbels
+Pleco|fish|river,home|herbivore sam small pet|4|14|plecostomus,suckermouth catfish
+Corydoras|fish|river,home|omnivore sam tiny pet|5|9|cory catfish
+Danio|fish|river,home|omnivore asia tiny stripes pet|4|12|zebrafish,zebra danio
+Molly|fish|river,home|omnivore nam tiny pet|4|13|mollies,sailfin molly
+Platy|fish|river,home|omnivore nam tiny colorful pet|5|9|platies,platyfish
+Swordtail|fish|river,home|omnivore nam tiny pet|5|9|green swordtail
+Gourami|fish|river,home|omnivore asia small colorful pet|4|13|gouramis,dwarf gourami
+Killifish|fish|river|carnivore worldwide tiny colorful|5|8|killifishes
+Rainbowfish|fish|river|omnivore australia tiny colorful|5|8|rainbow fish
+Snakehead|fish|river,wetland|piscivore asia large|4|14|snakeheads,northern snakehead
+Elephantfish|fish|river|carnivore africa small electric|5|7|elephantnose fish
+Knifefish|fish|river|carnivore sam asia small electric|5|8|black ghost knifefish
+Candiru|fish|river|carnivore sam tiny|4|14|vampire fish,toothpick fish
+Payara|fish|river|piscivore sam large|5|6|vampire tetra,dracula fish
+Mudminnow|fish|wetland|carnivore europe nam tiny|5|4|mudminnows
+Blind Cave Fish|fish|cave|omnivore nam tiny white|4|12|mexican tetra,cavefish
+Ice Fish|fish|polar,ocean|piscivore antarctica medium white|5|8|icefish,crocodile icefish
+Toothfish|fish|polar,deep-sea|piscivore antarctica large|5|8|patagonian toothfish,chilean sea bass
+Ladybird Spider|arach|grassland|carnivore europe tiny red|5|5|ladybird spiders
+Tarantula Hawk|ins|desert|nectar nam sam medium venom|4|14|tarantula hawk wasp
+Cicada Killer|ins|grassland|nectar nam medium venom|5|8|cicada killer wasp
+Mud Dauber|ins|urban|carnivore worldwide small builds|5|8|mud daubers,dirt dauber
+Velvet Ant|ins|desert,grassland|nectar worldwide small venom red|4|14|cow killer,velvet ants
+Leafcutter Bee|ins|grassland|nectar worldwide tiny|5|7|leafcutter bees
+Orchid Bee|ins|rainforest|nectar sam tiny colorful|5|6|euglossine bee
+Honeypot Ant|ins|desert|omnivore australia nam tiny colony|4|13|honey ant,honeypot ants
+Weaver Ant|ins|rainforest|carnivore asia australia tiny colony builds|4|13|green ant,weaver ants
+Trap-jaw Ant|ins|rainforest|carnivore worldwide tiny|5|8|trap jaw ant
+Jewel Beetle|ins|forest|herbivore worldwide small colorful|5|8|jewel beetles,metallic wood borer
+Tiger Beetle|ins|grassland,coast|carnivore worldwide tiny fast|4|12|tiger beetles
+Longhorn Beetle|ins|forest|herbivore worldwide small|4|12|longhorn beetles,longicorn
+Titan Beetle|ins|rainforest|herbivore sam large|4|14|titan beetles
+Diving Beetle|ins|lake,wetland|carnivore worldwide small swims|5|9|diving beetles,water beetle
+Whirligig Beetle|ins|lake|carnivore worldwide tiny swims|5|7|whirligig
+Colorado Potato Beetle|ins|farm|herbivore nam europe tiny stripes|5|8|potato bug
+Japanese Beetle|ins|farm,grassland|herbivore nam asia tiny green|4|13|japanese beetles
+Bark Beetle|ins|forest|herbivore worldwide tiny|5|8|bark beetles
+Blister Beetle|ins|grassland|herbivore worldwide small poison|5|8|blister beetles
+Dobsonfly|ins|river|carnivore nam sam medium|5|7|hellgrammite,dobsonflies
+Cave Cricket|ins|cave,home|omnivore worldwide small|5|8|camel cricket,spider cricket
+Leafhopper|ins|farm,grassland|herbivore worldwide tiny|5|8|leafhoppers
+Treehopper|ins|forest,rainforest|herbivore worldwide tiny camo|5|8|thorn bug,treehoppers
+Lanternfly|ins|forest|herbivore asia small colorful|4|12|spotted lanternfly,lantern bug
+Spittlebug|ins|grassland|herbivore worldwide tiny|5|7|froghopper,cuckoo spit insect
+Madagascar Hissing Cockroach|ins|rainforest,home|scavenger madagascar medium pet|4|13|hissing cockroach
+Dead Leaf Mantis|ins|rainforest|carnivore asia small camo|5|7|dead leaf mantises
+Owlet Moth|ins|forest|herbivore worldwide tiny nocturnal|5|5|owlet moths
+Tiger Moth|ins|forest,grassland|herbivore worldwide small colorful nocturnal|4|12|tiger moths,woolly bear
+Death's-head Hawkmoth|ins|farm|herbivore europe africa large nocturnal|4|12|deaths head hawkmoth
+Peppered Moth|ins|forest|herbivore europe small camo|4|14|peppered moths
+Rosy Maple Moth|ins|forest|herbivore nam small pink|5|8|rosy maple moths
+Comet Moth|ins|rainforest|herbivore madagascar large yellow|5|7|madagascan moon moth
+Painted Lady|ins|grassland|herbivore worldwide small orange migrates|4|14|painted lady butterfly,cosmopolitan
+Red Admiral|ins|grassland,urban|herbivore europe nam small|4|14|red admiral butterfly
+Peacock Butterfly|ins|grassland,urban|herbivore europe asia small colorful|4|13|european peacock
+Cabbage White|ins|farm,urban|herbivore worldwide small white|4|14|cabbage butterfly,small white
+Owl Butterfly|ins|rainforest|herbivore sam large|5|8|owl butterflies
+Postman Butterfly|ins|rainforest|herbivore sam small red|5|5|postman
+Blue Butterfly|ins|grassland|herbivore worldwide tiny blue|4|12|common blue,blues butterfly
+Skipper|ins|grassland|nectar worldwide tiny|5|8|skipper butterfly,skippers
+Crane Fly|ins|grassland,home|herbivore worldwide small|3|26|daddy longlegs fly,crane flies
+Hoverfly|ins|grassland,farm|nectar worldwide tiny mimic|4|14|hover fly,flower fly
+Fruit Fly|ins|home,farm|herbivore worldwide tiny|2|52|fruit flies,vinegar fly,drosophila
+Robber Fly|ins|grassland|carnivore worldwide small|5|8|assassin fly,robber flies
+Sand Fly|ins|coast|carnivore worldwide tiny|5|9|sandfly,sandflies
+Black Fly|ins|river|carnivore worldwide tiny|5|9|blackfly,buffalo gnat
+Spitting Spider|arach|home|carnivore worldwide tiny|5|6|spitting spiders
+Golden Orb Weaver|arach|forest,rainforest|carnivore worldwide medium yellow builds|4|13|golden silk orb weaver,banana spider
+Fishing Spider|arach|wetland|carnivore worldwide medium swims|5|8|raft spider,fishing spiders
+Mouse Spider|arach|forest|carnivore australia small venom|5|7|mouse spiders
+Brazilian Wandering Spider|arach|rainforest|carnivore sam medium venom|4|15|wandering spider,banana spider brazil
+Deathstalker|arach|desert|carnivore africa asia small venom yellow|4|13|deathstalker scorpion
+Bark Scorpion|arach|desert|carnivore nam small venom|5|9|arizona bark scorpion
+Chigger|arach|grassland,forest|carnivore worldwide tiny red|4|14|chiggers,harvest mite
+Pill Millipede|inv|forest|scavenger worldwide tiny|5|7|pill millipedes
+Giant African Millipede|inv|rainforest|scavenger africa medium black|4|12|giant millipede
+House Centipede|inv|home|carnivore worldwide small|4|14|house centipedes
+Peanut Worm|minv|ocean,reef|scavenger worldwide small|5|5|sipunculid
+Ribbon Worm|minv|ocean,coast|carnivore worldwide small|5|6|nemertean,ribbon worms
+Feather Duster Worm|minv|reef|filter worldwide tiny colorful|5|8|feather duster,fan worm
+Pompeii Worm|minv|deep-sea|filter worldwide tiny|5|6|pompeii worms
+Hookworm|inv|home|carnivore worldwide tiny|4|13|hookworms
+Sea Fan|minv|reef|filter worldwide small colorful colony|5|8|gorgonian,sea fans
+Fire Coral|minv|reef|carnivore worldwide small venom colony|5|8|fire corals
+Staghorn Coral|minv|reef|filter worldwide medium colony endangered|5|8|staghorn corals
+Sea Butterfly|moll|ocean,polar|filter worldwide tiny|5|6|pteropod,sea butterflies
+Sea Angel|moll|ocean,polar|carnivore worldwide tiny|4|12|sea angels,naked sea butterfly
+Spanish Dancer|moll|reef|carnivore worldwide small red|5|8|spanish dancer nudibranch
+Tusk Shell|moll|ocean|carnivore worldwide tiny shell|5|5|tooth shell,scaphopod
+Razor Clam|moll|coast|filter worldwide small shell burrows|4|13|razor shell,razor clams
+Zebra Mussel|moll|lake,river|filter europe nam tiny shell colony|4|14|zebra mussels
+Pearl Oyster|moll|reef|filter worldwide small shell|5|8|pearl oysters
+Firefly Squid|moll|ocean|carnivore asia tiny glow tentacles|4|13|sparkling enope squid,hotaru ika
+Humboldt Squid|moll|ocean|carnivore sam large tentacles|4|14|jumbo squid,red devil
+Bobtail Squid|moll|coast,ocean|carnivore worldwide tiny glow tentacles|5|8|bobtail squids,dumpling squid
+Flamboyant Cuttlefish|moll|reef|carnivore australia asia small colorful changecolor|4|13|flamboyant cuttlefishes
+Coconut Octopus|moll|reef|carnivore asia small tentacles|4|12|veined octopus
+Glass Octopus|moll|deep-sea|carnivore worldwide small tentacles|5|7|transparent octopus
+Leopard Slug|moll|forest,home|omnivore europe small spots|5|8|great grey slug
+Pea Crab|crus|ocean|filter worldwide tiny|5|5|pea crabs
+Red Crab|crus|island,forest|herbivore australia small red migrates|4|14|christmas island red crab
+Dungeness Crab|crus|coast|carnivore nam medium claws|4|14|dungeness
+Snow Crab|crus|ocean,polar|scavenger arctic medium|4|13|queen crab,snow crabs
+Slipper Lobster|crus|reef|scavenger worldwide small|5|8|bulldozer lobster,shovel nosed lobster
+Squat Lobster|crus|deep-sea,reef|scavenger worldwide tiny|5|7|squat lobsters
+Cleaner Shrimp|crus|reef|scavenger worldwide tiny|4|13|cleaner shrimps
+Harlequin Shrimp|crus|reef|carnivore worldwide tiny colorful|5|8|harlequin shrimps
+Fairy Shrimp|crus|lake|filter worldwide tiny|5|7|fairy shrimps
+Tongue-eating Louse|crus|ocean|carnivore worldwide tiny|4|13|tongue eating louse,cymothoa
+Coconut Rhinoceros Beetle|ins|island,forest|herbivore asia small horns|5|5|coconut beetle

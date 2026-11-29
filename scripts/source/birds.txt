@@ -1,0 +1,148 @@
+# Name | class | habitats | tag tokens | tier | popularity | aliases
+Chicken|bird|farm|omnivore domestic farm worldwide medium zodiac cannotfly|1|98|hen,rooster,chick,cockerel,chiken,chikcen
+Duck|bird|lake,river,wetland,farm|omnivore worldwide medium swims webbed farm migrates|1|96|duckling,ducks,drake
+Owl|bird|forest,grassland|carnivore worldwide medium nocturnal solitary|1|94|owls,owlet,hoot owl
+Eagle|bird|mountain,forest,coast|carnivore worldwide large claws constellation|1|94|eagles,egale
+Penguin|bird|polar,coast,ocean|piscivore antarctica medium swims blackwhite colony cannotfly|1|96|penguins,pengwin,penquin,pinguin
+Parrot|bird|rainforest,home|herbivore pet worldwide medium colorful sings mimic|1|90|parrots,parot,polly
+Pigeon|bird|urban,farm|herbivore worldwide medium gray colony constellation|1|90|dove,rock dove,rock pigeon,pidgeon,pigeons
+Turkey|bird|farm,forest|omnivore nam farm domestic large|1|86|turkeys,gobbler,wild turkey
+Goose|bird|lake,wetland,farm|herbivore worldwide large swims migrates webbed farm|1|86|geese,gander,canada goose,gosling
+Swan|bird|lake,river|herbivore worldwide large swims white webbed constellation longneck|1|84|mute swan,black swan,cygnet,swans
+Flamingo|bird|wetland,lake,coast|filter africa sam large pink longneck colony|1|88|flamingos,flamingoes,flamigo,flamingo bird
+Peacock|bird|forest,farm|omnivore asia large colorful blue crest constellation|1|86|peafowl,peahen,peacocks,pea cock
+Ostrich|bird|savanna,desert|omnivore africa huge cannotfly fast longneck|1|86|ostriches,ostritch,ostrage
+Emu|bird|grassland,desert|omnivore australia huge cannotfly fast|1|74|emus
+Crow|bird|urban,forest,farm|omnivore worldwide medium black constellation|1|84|crows,carrion crow
+Raven|bird|forest,mountain|omnivore nam europe asia medium black constellation|2|70|common raven,ravens,raiven
+Robin|bird|forest,urban|insectivore europe nam small red sings|1|80|robin redbreast,american robin,robins
+Hummingbird|bird|forest,rainforest|nectar nam sam tiny colorful|1|82|humming bird,hummer,hummingbirds,humingbird
+Toucan|bird|rainforest|herbivore sam medium colorful constellation|1|80|toucans,toocan,tucan
+Seagull|bird|coast,urban,ocean|scavenger worldwide medium white colony|1|84|gull,herring gull,sea gull,gulls
+Sparrow|bird|urban,farm,grassland|herbivore worldwide tiny brown sings|1|80|house sparrow,sparrows,sparow
+Woodpecker|bird|forest|insectivore worldwide small|1|80|woodpeckers,wood pecker,woody woodpecker
+Hawk|bird|forest,grassland,desert|carnivore worldwide medium claws|1|82|red tailed hawk,hawks
+Vulture|bird|savanna,desert,mountain|scavenger worldwide large|1|78|vultures,buzzard vulture,griffon vulture,vulcher
+Pelican|bird|coast,lake,wetland|piscivore worldwide large swims webbed|1|78|pelicans,pellican,brown pelican
+Kiwi|bird|forest|insectivore australia small cannotfly nocturnal endangered brown|2|70|kiwi bird,kiwis
+Falcon|bird|mountain,urban,grassland|carnivore worldwide medium fast claws|2|70|peregrine falcon,peregrine,falcons
+Stork|bird|wetland,grassland|carnivore europe africa large migrates longneck|2|64|white stork,storks
+Heron|bird|wetland,river,lake|piscivore worldwide large longneck|2|64|grey heron,great blue heron,herons
+Crane|bird|wetland,grassland|omnivore worldwide large longneck migrates constellation|2|62|whooping crane,sandhill crane,cranes
+Albatross|bird|ocean,island|piscivore worldwide large migrates|2|62|wandering albatross,albatros,albatrosses
+Kingfisher|bird|river,lake|piscivore worldwide small colorful blue|2|60|kingfishers,king fisher
+Canary|bird|home|herbivore pet domestic tiny yellow sings|2|66|canaries,canary bird,canery
+Finch|bird|grassland,forest,home|herbivore worldwide tiny sings colorful|2|60|finches,zebra finch,house finch
+Quail|bird|grassland,farm|herbivore worldwide small farm|2|58|quails,bobwhite
+Pheasant|bird|grassland,farm,forest|omnivore asia europe medium colorful|2|58|pheasants,fezant,pheasent
+Partridge|bird|grassland,farm|herbivore europe asia small|3|44|grey partridge,partridges
+Grouse|bird|forest,tundra|herbivore nam europe medium|3|42|ruffed grouse,red grouse
+Ptarmigan|bird|tundra,alpine|herbivore arctic small white camo|3|26|rock ptarmigan,willow ptarmigan,tarmigan
+Capercaillie|bird|forest|herbivore europe medium|4|12|wood grouse,capercailzie
+Guineafowl|bird|savanna,farm|omnivore africa medium spots farm|3|38|guinea fowl,guinea hen
+Mallard|bird|lake,river,wetland|omnivore worldwide medium swims green|2|58|mallard duck,mallards
+Macaw|bird|rainforest|herbivore sam large colorful red blue endangered|2|66|scarlet macaw,blue and gold macaw,macaws
+Cockatoo|bird|forest,home|herbivore australia medium crest white pet|2|62|sulphur crested cockatoo,cockatoos,cocatoo
+Budgerigar|bird|grassland,home|herbivore australia pet tiny colorful green|2|62|budgie,parakeet,budgies,budgerigars
+Cockatiel|bird|grassland,home|herbivore australia pet small crest gray|2|56|cockatiels,quarrion
+Lovebird|bird|savanna,home|herbivore africa pet tiny colorful green|2|56|lovebirds,love bird
+Blue Jay|bird|forest,urban|omnivore nam small blue crest|2|64|bluejay,blue jays
+Cardinal|bird|forest,urban|herbivore nam small red crest sings|2|62|northern cardinal,red bird,cardinals
+Magpie|bird|urban,forest,farm|omnivore europe asia australia medium blackwhite|2|62|magpies,eurasian magpie
+Bald Eagle|bird|coast,lake,forest|piscivore nam large white claws|1|76|american eagle,bald eagles
+Golden Eagle|bird|mountain|carnivore nam europe asia large brown claws|2|56|golden eagles
+Condor|bird|mountain|scavenger sam nam huge endangered black|2|56|andean condor,california condor,condors
+Roadrunner|bird|desert|carnivore nam medium fast|2|58|greater roadrunner,road runner,chaparral cock
+Cuckoo|bird|forest|insectivore europe asia africa small migrates|2|58|common cuckoo,cuckoos,coocoo
+Barn Owl|bird|farm,grassland|carnivore worldwide medium white nocturnal|2|60|barn owls,church owl
+Snowy Owl|bird|tundra|carnivore arctic medium white|2|62|snow owl,snowy owls,hedwig
+Puffin|bird|coast,ocean,island|piscivore europe nam arctic small colorful colony swims|2|66|atlantic puffin,puffins,sea parrot
+Hornbill|bird|rainforest,savanna|omnivore africa asia large|3|46|great hornbill,hornbills,zazu
+Cassowary|bird|rainforest|herbivore australia huge cannotfly crest colorful|3|46|cassowaries,casowary,cassawary
+Rhea|bird|grassland|omnivore sam large cannotfly|3|26|greater rhea,nandu,rheas
+Secretary Bird|bird|savanna,grassland|carnivore africa large|3|28|secretarybird,secretary birds
+Lyrebird|bird|forest|insectivore australia medium mimic sings|3|30|superb lyrebird,lyre bird
+Bird of Paradise|bird|rainforest|herbivore australia asia medium colorful constellation|3|42|birds of paradise,bird-of-paradise
+Quetzal|bird|rainforest,mountain|herbivore nam sam medium colorful green|3|28|resplendent quetzal,quetzals
+Chickadee|bird|forest,urban|insectivore nam tiny sings|2|54|chickadees,black capped chickadee,blue tit,great tit
+Nightingale|bird|forest|insectivore europe small sings migrates brown|3|46|common nightingale,nightingales,nightengale
+Wren|bird|forest,urban|insectivore worldwide tiny sings brown|2|54|wrens,jenny wren
+Starling|bird|urban,farm|omnivore europe nam small colony sings mimic|2|56|common starling,starlings,murmuration
+Swallow|bird|farm,grassland|insectivore worldwide small migrates fast|2|58|barn swallow,swallows
+Lark|bird|grassland|insectivore europe small sings|3|44|skylark,larks,meadowlark
+Oriole|bird|forest|omnivore nam europe small orange|3|42|baltimore oriole,orioles
+Tanager|bird|forest,rainforest|insectivore nam sam small red colorful|3|26|scarlet tanager,tanagers
+Grebe|bird|lake,wetland|piscivore worldwide medium swims crest|3|26|great crested grebe,grebes,dabchick
+Loon|bird|lake,coast|piscivore nam arctic medium swims|3|40|common loon,great northern diver,loons
+Cormorant|bird|coast,lake|piscivore worldwide medium swims black|3|42|shag,cormorants,cormorrant
+Gannet|bird|ocean,coast|piscivore europe nam medium white colony|3|28|northern gannet,gannets
+Blue-footed Booby|bird|coast,island|piscivore sam medium blue colony|3|42|booby,boobies,blue footed booby
+Frigatebird|bird|ocean,island|piscivore worldwide large red|3|28|frigate bird,man o war bird
+Petrel|bird|ocean|piscivore worldwide medium|4|16|storm petrel,petrels,giant petrel
+Tern|bird|coast,ocean|piscivore worldwide small migrates white|3|40|arctic tern,terns,sea swallow
+Sandpiper|bird|coast,wetland|insectivore worldwide small migrates|3|38|sandpipers,dunlin
+Plover|bird|coast,grassland|insectivore worldwide small|3|28|ringed plover,killdeer,plovers
+Avocet|bird|wetland,coast|insectivore europe nam medium blackwhite|4|16|pied avocet,avocets
+Ibis|bird|wetland|carnivore worldwide medium|3|40|scarlet ibis,sacred ibis,ibises
+Spoonbill|bird|wetland|carnivore worldwide medium pink|3|38|roseate spoonbill,spoonbills
+Egret|bird|wetland,river|piscivore worldwide medium white longneck|2|54|great egret,cattle egret,egrets
+Bittern|bird|wetland|piscivore europe asia nam medium camo|4|14|eurasian bittern,bitterns
+Coot|bird|lake,wetland|omnivore worldwide small black swims|3|30|eurasian coot,american coot,coots
+Moorhen|bird|lake,wetland|omnivore worldwide small black swims|3|24|common moorhen,gallinule,moorhens
+Jacana|bird|wetland|insectivore africa asia sam small|4|12|lily trotter,jesus bird,jacanas
+Bustard|bird|grassland|omnivore africa europe asia large|4|14|great bustard,kori bustard,bustards
+Kookaburra|bird|forest|carnivore australia medium|2|56|laughing kookaburra,kookaburras,kookaburah
+Lorikeet|bird|forest,rainforest|nectar australia small colorful|3|40|rainbow lorikeet,lorikeets,lory
+Hoopoe|bird|grassland,savanna|insectivore europe africa asia small crest|3|26|eurasian hoopoe,hoopoes
+Bee-eater|bird|grassland,savanna|insectivore europe africa asia small colorful migrates|3|24|bee eater,european bee eater
+Nuthatch|bird|forest|insectivore europe nam asia tiny climbs|3|28|nuthatches,eurasian nuthatch
+Dipper|bird|river|insectivore europe nam small swims|4|12|white throated dipper,water ouzel
+Wagtail|bird|river,grassland,urban|insectivore europe asia africa small|3|26|pied wagtail,wagtails
+Kestrel|bird|grassland,farm|carnivore worldwide small claws|3|40|american kestrel,common kestrel,windhover
+Osprey|bird|coast,lake,river|piscivore worldwide large claws migrates|3|44|fish hawk,sea hawk,ospreys
+Harpy Eagle|bird|rainforest|carnivore sam large claws endangered|3|30|harpy eagles,american harpy eagle
+Kite|bird|grassland,forest|carnivore worldwide medium|3|36|red kite,black kite,kites
+Buzzard|bird|grassland,forest,farm|carnivore europe asia africa medium|3|44|common buzzard,buzzards
+Emperor Penguin|bird|polar,ocean|piscivore antarctica large swims blackwhite colony cannotfly|2|66|emperor penguins
+King Penguin|bird|polar,coast,island|piscivore antarctica large swims colony cannotfly|3|44|king penguins
+Gentoo Penguin|bird|polar,coast|piscivore antarctica medium swims colony cannotfly|3|26|gentoo,gentoos
+Adelie Penguin|bird|polar,coast|piscivore antarctica medium swims colony cannotfly|3|24|adelie,adélie penguin
+Rockhopper Penguin|bird|coast,island|piscivore antarctica sam small swims crest colony cannotfly|3|24|rockhopper,rock hopper penguin
+Macaroni Penguin|bird|coast,island|piscivore antarctica medium swims crest colony cannotfly|4|14|macaroni penguins
+Little Penguin|bird|coast|piscivore australia tiny swims blue colony cannotfly|4|16|fairy penguin,little blue penguin
+Kakapo|bird|forest,island|herbivore australia medium green cannotfly nocturnal endangered|4|16|owl parrot,kakapos,kākāpō
+Kea|bird|mountain,alpine|omnivore australia medium green|3|20|keas,mountain parrot
+Takahe|bird|grassland,alpine|herbivore australia medium blue cannotfly endangered|5|6|takahē,notornis
+Hoatzin|bird|rainforest,wetland|herbivore sam medium crest|5|8|stinkbird,canje pheasant,hoatzins
+Shoebill|bird|wetland|piscivore africa large gray|3|30|shoebill stork,whalehead,shoe bill
+Dodo|bird|forest,island|herbivore madagascar large cannotfly extinct|2|66|dodos,dodo bird,raphus
+Great Auk|bird|coast,ocean|piscivore europe nam large swims cannotfly extinct|5|6|garefowl,great auks
+Passenger Pigeon|bird|forest|herbivore nam medium extinct|4|12|wild pigeon passenger,passenger pigeons
+Moa|bird|forest,grassland|herbivore australia huge cannotfly extinct|4|12|giant moa,moas
+Elephant Bird|bird|forest|herbivore madagascar huge cannotfly extinct|5|8|aepyornis,elephant birds
+Mockingbird|bird|forest,urban|omnivore nam small mimic sings gray|3|44|northern mockingbird,mocking bird
+Goldfinch|bird|grassland,forest|herbivore europe nam tiny yellow sings|3|36|american goldfinch,goldfinches
+Bluebird|bird|grassland,forest|insectivore nam small blue|3|38|eastern bluebird,bluebirds
+Blackbird|bird|urban,forest,farm|omnivore europe nam small black sings|2|56|common blackbird,red winged blackbird,blackbirds
+Thrush|bird|forest|omnivore worldwide small sings brown|3|36|song thrush,thrushes,mistle thrush
+Jay|bird|forest|omnivore europe asia small colorful|3|40|eurasian jay,jays
+Jackdaw|bird|urban,farm|omnivore europe small black colony|3|36|jackdaws,daw
+Rook|bird|farm|omnivore europe asia medium black colony|3|28|rooks,rookery bird
+Weaver Bird|bird|savanna|herbivore africa tiny yellow colony builds|3|26|weaver,weaverbird,village weaver
+Oxpecker|bird|savanna|insectivore africa small|4|14|red billed oxpecker,tickbird
+Tawny Frogmouth|bird|forest|insectivore australia medium nocturnal camo|4|14|frogmouth,tawny frogmouths
+Potoo|bird|rainforest|insectivore sam medium nocturnal camo|5|8|common potoo,great potoo,poor me one
+Nightjar|bird|forest,grassland|insectivore worldwide small nocturnal camo|4|14|whip poor will,nighthawk,goatsucker
+Sunbird|bird|forest,savanna|nectar africa asia tiny colorful|4|12|sunbirds,malachite sunbird
+Bowerbird|bird|forest,rainforest|omnivore australia small builds|4|16|satin bowerbird,bower bird
+Turaco|bird|forest|herbivore africa medium colorful|4|12|turacos,lourie,go away bird
+Trogon|bird|rainforest|omnivore sam africa asia small colorful|4|12|trogons,elegant trogon
+Spoon-billed Sandpiper|bird|coast,wetland|insectivore asia tiny migrates endangered|5|4|spoon billed sandpiper,spoonbill sandpiper
+Kagu|bird|forest,island|carnivore australia medium gray endangered|5|4|cagou,kagus
+Mandarin Duck|bird|lake,forest|omnivore asia small colorful swims|3|38|mandarin ducks,mandarin
+Wood Duck|bird|wetland,forest|omnivore nam small colorful swims|3|26|carolina duck,wood ducks
+Eider|bird|coast,ocean|omnivore arctic europe nam medium swims|4|14|common eider,eider duck
+Pintail|bird|wetland,lake|herbivore worldwide medium swims migrates|4|12|northern pintail,pintail duck
+Snow Goose|bird|tundra,wetland|herbivore nam arctic large white migrates|3|24|snow geese,blue goose
+Turkey Vulture|bird|grassland,forest|scavenger nam sam large black|3|36|turkey buzzard,turkey vultures
+Bearded Vulture|bird|mountain|scavenger europe africa asia large|4|16|lammergeier,ossifrage,bearded vultures

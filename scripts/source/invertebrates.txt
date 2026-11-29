@@ -1,0 +1,194 @@
+# Name | class | habitats | tag tokens | tier | popularity | aliases
+Bee|ins|grassland,forest,farm|nectar worldwide tiny wings flies stripes yellow colony venom builds|1|94|honeybee,honey bee,bees,worker bee,queen bee
+Ant|ins|forest,grassland,urban,home|omnivore worldwide tiny colony builds|1|92|ants,carpenter ant,red ant
+Butterfly|ins|grassland,forest,rainforest|nectar worldwide tiny wings flies colorful migrates|1|94|butterflies,buterfly,butterfy,caterpillar
+Fly|ins|home,urban,farm|scavenger worldwide tiny wings flies constellation|1|88|housefly,house fly,flies,blowfly,bluebottle
+Mosquito|ins|wetland,urban,rainforest|carnivore worldwide tiny wings flies|1|86|mosquitoes,mosquitos,skeeter,mozzie,mosquitto
+Ladybug|ins|grassland,farm,forest|insectivore worldwide tiny wings flies spots red|1|84|ladybird,lady bug,ladybirds,ladybeetle,lady beetle
+Grasshopper|ins|grassland,farm|herbivore worldwide tiny wings jumps green|1|80|grasshoppers,grass hopper,grashopper
+Dragonfly|ins|wetland,lake,river|carnivore worldwide tiny wings flies colorful|1|80|dragon fly,dragonflies,darner
+Beetle|ins|forest,grassland,desert|omnivore worldwide tiny wings armor|1|80|beetles,beatle
+Moth|ins|forest,home,grassland|herbivore worldwide tiny wings flies nocturnal|1|78|moths,clothes moth
+Wasp|ins|forest,urban,grassland|carnivore worldwide tiny wings flies stripes yellow venom colony builds|1|80|wasps,yellow jacket,paper wasp,waps
+Cricket|ins|grassland,home|omnivore worldwide tiny jumps sings nocturnal|1|76|crickets,house cricket
+Cockroach|ins|home,urban|scavenger worldwide tiny wings nocturnal|1|78|roach,roaches,cockroaches,cockroch
+Bumblebee|ins|grassland,farm|nectar europe nam asia tiny wings flies fur stripes yellow colony|1|74|bumble bee,humblebee,bumblebees
+Termite|ins|savanna,forest,home|herbivore worldwide tiny colony builds|2|62|termites,white ant
+Firefly|ins|forest,grassland,wetland|carnivore worldwide tiny wings flies glow nocturnal|2|66|lightning bug,fireflies,firefley
+Praying Mantis|ins|grassland,forest|insectivore worldwide small camo|2|66|mantis,mantid,preying mantis,praying mantid
+Flea|ins|home,farm|carnivore worldwide tiny jumps|2|60|fleas,cat flea
+Hornet|ins|forest,urban|carnivore europe asia nam tiny wings flies venom colony stripes|2|60|hornets,asian giant hornet,murder hornet
+Monarch Butterfly|ins|grassland,forest|nectar nam tiny wings flies migrates orange|2|60|monarch,monarchs
+Stick Insect|ins|forest,rainforest|herbivore worldwide small camo|3|44|walking stick,stick bug,phasmid
+Cicada|ins|forest|herbivore worldwide tiny wings sings|2|56|cicadas,locust cicada,periodical cicada
+Locust|ins|grassland,desert,farm|herbivore africa asia tiny wings flies migrates colony|2|56|desert locust,locusts,lokust
+Aphid|ins|farm,forest|herbivore worldwide tiny green colony|3|42|greenfly,aphids,plant louse
+Louse|ins|home|carnivore worldwide tiny|3|40|head louse,lice,louses
+Earwig|ins|home,forest|omnivore worldwide tiny nocturnal|3|42|earwigs,ear wig,pincher bug
+Weevil|ins|farm,forest|herbivore worldwide tiny|3|36|boll weevil,weevils
+Stag Beetle|ins|forest|herbivore europe asia tiny armor horns|3|40|stag beetles
+Dung Beetle|ins|savanna,farm,grassland|scavenger worldwide tiny|3|42|scarab,dung beetles,tumblebug
+Silverfish|ins|home|scavenger worldwide tiny nocturnal|3|36|silver fish,fishmoth
+Mayfly|ins|river,lake|herbivore worldwide tiny wings flies|3|28|mayflies,shadfly,may fly
+Damselfly|ins|wetland,river|carnivore worldwide tiny wings flies colorful|3|26|damselflies,damsel fly
+Lacewing|ins|forest,grassland|insectivore worldwide tiny wings flies green|3|22|green lacewing,lacewings
+Water Strider|ins|lake,river|carnivore worldwide tiny|3|24|pond skater,water skater,jesus bug
+Leaf Insect|ins|rainforest|herbivore asia australia small camo green|3|24|walking leaf,leaf bug
+Orchid Mantis|ins|rainforest|insectivore asia tiny camo pink|3|22|flower mantis,orchid mantises
+Hercules Beetle|ins|rainforest|herbivore sam small horns armor|3|28|hercules beetles
+Atlas Moth|ins|rainforest|herbivore asia small wings flies|3|24|atlas moths
+Luna Moth|ins|forest|herbivore nam small wings flies green nocturnal|3|26|luna moths,american moon moth
+Goliath Beetle|ins|rainforest|herbivore africa small armor|4|14|goliath beetles
+Bullet Ant|ins|rainforest|carnivore sam tiny venom colony|4|16|bullet ants,conga ant,lesser giant hunting ant
+Army Ant|ins|rainforest|carnivore sam africa tiny colony|3|28|army ants,driver ant,safari ant
+Leafcutter Ant|ins|rainforest|herbivore sam tiny colony builds|3|36|leaf cutter ant,leafcutter ants,parasol ant
+Fire Ant|ins|grassland,farm,urban|omnivore sam nam tiny colony venom red|3|42|fire ants,red imported fire ant
+Carpenter Bee|ins|forest,urban|nectar worldwide tiny wings flies black|3|22|carpenter bees
+Horsefly|ins|farm,wetland|carnivore worldwide tiny wings flies|3|38|horse fly,horseflies,gadfly,clegg
+Gnat|ins|wetland,home|herbivore worldwide tiny wings flies|3|42|gnats,fungus gnat
+Midge|ins|wetland,lake|herbivore worldwide tiny wings flies|3|28|midges,no see um,biting midge
+Tsetse Fly|ins|savanna|carnivore africa tiny wings flies|3|26|tsetse,tsetse flies
+Botfly|ins|farm,rainforest|carnivore worldwide tiny wings flies|4|14|bot fly,botflies,warble fly
+Click Beetle|ins|forest,grassland|herbivore worldwide tiny jumps|4|12|click beetles,snapping beetle,wireworm
+Bombardier Beetle|ins|forest,grassland|carnivore worldwide tiny|4|14|bombardier beetles
+Katydid|ins|forest,grassland|herbivore worldwide tiny green camo sings|3|24|bush cricket,katydids,long horned grasshopper
+Mole Cricket|ins|grassland,underground|omnivore worldwide tiny burrows|4|12|mole crickets
+Antlion|ins|desert,forest|carnivore worldwide tiny burrows|4|14|ant lion,doodlebug,antlions
+Caddisfly|ins|river,lake|omnivore worldwide tiny builds|4|10|caddis fly,sedge fly,caddisflies
+Scorpionfly|ins|forest|scavenger worldwide tiny|5|4|scorpion fly,scorpionflies
+Stonefly|ins|river|herbivore worldwide tiny|5|6|stoneflies,stone fly
+Giant Water Bug|ins|lake,wetland|carnivore worldwide small swims|4|10|toe biter,electric light bug,giant water bugs
+Assassin Bug|ins|forest,grassland|carnivore worldwide tiny|4|14|kissing bug,assassin bugs,wheel bug
+Stink Bug|ins|farm,home|herbivore worldwide tiny|3|40|stinkbug,shield bug,stink bugs
+Cochineal|ins|desert|herbivore nam sam tiny red|5|6|cochineal insect,cochineal bug
+Thrips|ins|farm|herbivore worldwide tiny|5|6|thunderfly,thunderbug
+Silk Moth|ins|farm,forest|herbivore asia tiny domestic|3|38|silkworm,silkworms,silk worm
+Weta|ins|forest,cave|herbivore australia small|4|12|wētā,giant weta,tree weta
+Hawk Moth|ins|forest,grassland|nectar worldwide small wings flies fast|3|22|hawkmoth,sphinx moth,hummingbird moth
+Swallowtail|ins|forest,grassland|nectar worldwide tiny wings flies colorful|3|36|swallowtail butterfly,tiger swallowtail
+Blue Morpho|ins|rainforest|herbivore sam small wings flies blue|3|28|morpho,morpho butterfly
+Glasswing Butterfly|ins|rainforest|nectar sam nam tiny wings flies|4|14|glasswing,glass winged butterfly
+Bed Bug|ins|home|carnivore worldwide tiny nocturnal|3|42|bedbug,bedbugs,bed bugs
+Spider|arach|home,forest,grassland,urban|carnivore worldwide tiny eightlegs builds|1|92|spiders,spidder,house spider,spyder
+Scorpion|arach|desert,rainforest|carnivore worldwide small eightlegs venom claws nocturnal constellation|1|80|scorpions,scorpian,scorpien
+Tarantula|arach|desert,rainforest|carnivore worldwide small eightlegs fur venom pet nocturnal|2|68|tarantulas,tarantla,tarantual
+Black Widow|arach|desert,urban,forest|carnivore worldwide tiny eightlegs venom black red|2|64|black widow spider,black widows
+Tick|arach|forest,grassland|carnivore worldwide tiny eightlegs|2|60|ticks,deer tick
+Mite|arach|home,forest|omnivore worldwide tiny eightlegs|3|42|dust mite,mites,spider mite
+Harvestman|arach|forest,grassland|omnivore worldwide tiny eightlegs|3|38|daddy longlegs,daddy long legs,harvestmen
+Wolf Spider|arach|grassland,forest|carnivore worldwide tiny eightlegs burrows|3|36|wolf spiders
+Jumping Spider|arach|forest,grassland,urban|carnivore worldwide tiny eightlegs jumps|3|40|jumping spiders,jumper spider
+Brown Recluse|arach|home,desert|carnivore nam tiny eightlegs venom brown|3|42|recluse spider,fiddleback spider,violin spider
+Trapdoor Spider|arach|forest,grassland|carnivore worldwide tiny eightlegs burrows|3|24|trap door spider,trapdoor spiders
+Orb Weaver|arach|forest,grassland|carnivore worldwide tiny eightlegs builds|3|22|orb weaver spider,garden spider,orb-weaver
+Funnel-web Spider|arach|forest|carnivore australia tiny eightlegs venom|3|26|funnel web,sydney funnel web,funnelweb
+Huntsman Spider|arach|forest,home|carnivore australia asia small eightlegs|3|26|huntsman,giant crab spider
+Camel Spider|arach|desert|carnivore africa asia small eightlegs nocturnal fast|3|28|solifuge,sun spider,wind scorpion
+Whip Scorpion|arach|desert,rainforest|carnivore worldwide small eightlegs nocturnal|4|12|vinegaroon,whipscorpion
+Peacock Spider|arach|forest,grassland|carnivore australia tiny eightlegs colorful jumps|3|24|peacock spiders,maratus
+Goliath Birdeater|arach|rainforest|carnivore sam small eightlegs fur venom|3|26|goliath tarantula,goliath bird eater
+Diving Bell Spider|arach|lake,wetland|carnivore europe asia tiny eightlegs swims|5|6|water spider,diving bell spiders
+Pseudoscorpion|arach|forest,home|carnivore worldwide tiny eightlegs claws|5|6|false scorpion,book scorpion
+Velvet Mite|arach|desert,forest|carnivore worldwide tiny eightlegs red|5|6|red velvet mite,rain bug
+Bolas Spider|arach|forest|carnivore worldwide tiny eightlegs|5|4|bolas spiders
+Crab Spider|arach|grassland,forest|carnivore worldwide tiny eightlegs camo|4|14|flower spider,crab spiders
+Snail|moll|forest,farm,freshwater,home|herbivore worldwide tiny shell|1|90|snails,garden snail,snale
+Octopus|moll|ocean,reef|carnivore worldwide medium tentacles ink changecolor camo|1|88|octopuses,octopi,octupus,octopuss,octapus
+Squid|moll|ocean|carnivore worldwide medium tentacles ink|1|80|squids,calamari,sqiud
+Slug|moll|forest,farm|herbivore worldwide tiny|2|62|slugs,garden slug
+Clam|moll|ocean,coast|filter worldwide small shell|2|60|clams,quahog
+Oyster|moll|ocean,coast,reef|filter worldwide small shell|2|58|oysters,oister
+Mussel|moll|coast,ocean,river|filter worldwide tiny shell|2|54|mussels,blue mussel,muscle
+Scallop|moll|ocean|filter worldwide small shell|2|52|scallops,scollop
+Giant Squid|moll|deepsea|carnivore worldwide huge tentacles|2|56|kraken,giant squids,architeuthis
+Nautilus|moll|ocean,reef|carnivore asia australia small shell tentacles|3|42|chambered nautilus,nautiluses
+Conch|moll|reef,coast|herbivore nam small shell|3|38|queen conch,conchs,conk
+Nudibranch|moll|reef,ocean|carnivore worldwide tiny colorful|3|28|sea slug,nudibranchs,sea bunny
+Whelk|moll|coast,ocean|carnivore europe nam small shell|3|24|whelks,common whelk
+Cockle|moll|coast|filter europe tiny shell|3|22|cockles,common cockle
+Abalone|moll|coast,reef|herbivore worldwide small shell|3|26|abalones,paua,ormer
+Limpet|moll|coast|herbivore worldwide tiny shell|3|26|limpets,common limpet
+Periwinkle|moll|coast|herbivore europe nam tiny shell|3|20|winkle,periwinkles,common periwinkle
+Chiton|moll|coast|herbivore worldwide tiny shell armor|4|10|chitons,sea cradle
+Blue-ringed Octopus|moll|reef,coast|carnivore australia asia tiny tentacles venom|3|30|blue ringed octopus,blue-ringed octopuses
+Colossal Squid|moll|deepsea,polar|carnivore antarctica huge tentacles|3|24|colossal squids
+Dumbo Octopus|moll|deepsea|carnivore worldwide small tentacles|3|26|dumbo,umbrella octopus
+Vampire Squid|moll|deepsea|scavenger worldwide small glow tentacles|4|16|vampyroteuthis,vampire squids
+Giant Clam|moll|reef|filter asia australia huge shell colorful|3|36|giant clams,tridacna
+Geoduck|moll|coast|filter nam medium shell|4|10|gooey duck,geoducks
+Shipworm|moll|ocean|herbivore worldwide tiny|5|4|teredo,shipworms,termite of the sea
+Sea Hare|moll|coast,reef|herbivore worldwide small ink|4|10|aplysia,sea hares
+Argonaut|moll|ocean|carnivore worldwide small shell tentacles|5|4|paper nautilus,argonauts
+Banana Slug|moll|forest|herbivore nam small yellow|3|22|banana slugs
+Cone Snail|moll|reef|carnivore worldwide tiny shell venom|4|14|cone shell,cone snails
+Mimic Octopus|moll|reef,coast|carnivore asia small tentacles mimic changecolor|4|14|mimic octopuses
+Blue Dragon|moll|ocean|carnivore worldwide tiny blue venom|4|14|glaucus,blue sea slug,sea swallow slug
+Apple Snail|moll|freshwater,home|herbivore sam tiny shell pet|4|10|mystery snail,apple snails
+Crab|crus|coast,ocean,reef|omnivore worldwide small shell claws constellation|1|86|crabs,crabb,krab
+Lobster|crus|ocean,coast|omnivore worldwide medium shell claws|1|82|lobsters,maine lobster,lobstar
+Shrimp|crus|ocean,reef,river|omnivore worldwide tiny shell|1|82|shrimps,shrmp,shirmp
+Krill|crus|ocean,polar|filter worldwide tiny colony glow|2|58|antarctic krill,krills
+Hermit Crab|crus|coast,reef,home|scavenger worldwide tiny shell claws pet|2|62|hermit crabs,hermitcrab
+Crayfish|crus|river,lake,wetland|omnivore worldwide tiny shell claws|2|58|crawfish,crawdad,crayfishes,freshwater lobster
+Barnacle|crus|coast,ocean|filter worldwide tiny shell|2|54|barnacles,barnicle
+Prawn|crus|ocean,river|omnivore worldwide tiny shell|2|56|prawns,king prawn,tiger prawn
+King Crab|crus|ocean,polar|scavenger arctic medium shell claws|3|40|red king crab,alaskan king crab,king crabs
+Mantis Shrimp|crus|reef|carnivore worldwide tiny colorful claws|3|44|stomatopod,mantis shrimps,peacock mantis shrimp
+Coconut Crab|crus|island,coast|omnivore asia australia medium shell claws climbs|3|28|robber crab,palm thief,coconut crabs
+Fiddler Crab|crus|coast,wetland|scavenger worldwide tiny claws|3|26|fiddler crabs,calling crab
+Spider Crab|crus|ocean,deepsea|scavenger worldwide large claws|3|24|japanese spider crab,spider crabs
+Woodlouse|crus|forest,home|scavenger worldwide tiny shell|3|40|pill bug,roly poly,pillbug,sowbug,woodlice
+Amphipod|crus|ocean,freshwater|scavenger worldwide tiny|4|10|sand hopper,beach flea,scud,sand flea
+Copepod|crus|ocean,freshwater|filter worldwide tiny|5|6|copepods
+Giant Isopod|crus|deepsea|scavenger worldwide medium shell|3|26|giant isopods,bathynomus
+Pistol Shrimp|crus|reef|carnivore worldwide tiny claws|3|24|snapping shrimp,pistol shrimps
+Yeti Crab|crus|deepsea|filter worldwide tiny fur|5|6|kiwa,yeti crabs
+Triops|crus|desert,freshwater|omnivore worldwide tiny shell|4|12|tadpole shrimp,shield shrimp
+Brine Shrimp|crus|lake|filter worldwide tiny|3|24|sea monkey,sea monkeys,artemia
+Water Flea|crus|lake,freshwater|filter worldwide tiny|4|10|daphnia,water fleas
+Spiny Lobster|crus|reef,ocean|omnivore worldwide medium shell migrates|3|24|rock lobster,crayfish spiny,langouste
+Langoustine|crus|ocean|scavenger europe small shell claws|4|12|norway lobster,scampi,dublin bay prawn
+Blue Crab|crus|coast,ocean|omnivore nam small shell claws blue|3|26|atlantic blue crab,blue crabs
+Ghost Crab|crus|coast|scavenger worldwide tiny claws nocturnal|3|22|sand crab,ghost crabs
+Decorator Crab|crus|reef,ocean|omnivore worldwide tiny camo claws|4|12|decorator crabs
+Horseshoe Crab|minv|coast,ocean|carnivore nam asia medium shell|3|42|horseshoe crabs,horse shoe crab,limulus
+Jellyfish|minv|ocean|carnivore worldwide small tentacles venom|1|84|jelly fish,jellyfishes,jelly,jellyfsh
+Starfish|minv|ocean,reef,coast|carnivore worldwide small regrow colorful|1|82|sea star,starfishes,star fish
+Sea Urchin|minv|reef,ocean,coast|herbivore worldwide tiny spines|2|60|urchin,sea urchins,uni
+Coral|minv|reef|filter worldwide tiny colony colorful|2|58|corals,brain coral,coral polyp
+Sea Anemone|minv|reef,coast|carnivore worldwide tiny tentacles colorful|2|58|anemone,anemones,sea anenome,anenome
+Sand Dollar|minv|coast,ocean|filter worldwide tiny|2|52|sand dollars,sea biscuit
+Sea Cucumber|minv|ocean,reef,deepsea|scavenger worldwide small|3|44|sea cucumbers,sea slug cucumber,trepang
+Sea Sponge|minv|reef,ocean|filter worldwide small colorful|2|54|sponge,sponges,spongebob
+Portuguese Man o' War|minv|ocean|carnivore worldwide medium tentacles venom blue|3|40|man o war,man of war,bluebottle jellyfish,portuguese man of war
+Box Jellyfish|minv|ocean,coast|carnivore australia asia small tentacles venom|3|42|sea wasp,box jelly,box jellyfishes
+Sea Pen|minv|ocean,deepsea|filter worldwide small glow colony|4|10|sea pens,sea feather
+Comb Jelly|minv|ocean|carnivore worldwide tiny glow|4|14|ctenophore,sea gooseberry,comb jellies
+Brittle Star|minv|ocean,deepsea,reef|scavenger worldwide tiny regrow|3|22|brittle stars,serpent star
+Sea Lily|minv|deepsea,reef|filter worldwide small|5|6|crinoid,feather star,sea lilies
+Sea Squirt|minv|coast,reef|filter worldwide tiny|4|14|tunicate,sea squirts,ascidian
+Lion's Mane Jellyfish|minv|ocean,polar|carnivore arctic huge tentacles venom|3|28|lions mane jellyfish,giant jellyfish,lions mane
+Immortal Jellyfish|minv|ocean|carnivore worldwide tiny tentacles|3|26|turritopsis,immortal jelly
+Moon Jellyfish|minv|ocean,coast|carnivore worldwide small tentacles|3|26|moon jelly,common jellyfish,saucer jelly
+Salp|minv|ocean|filter worldwide tiny colony|5|6|salps,salpa
+Siphonophore|minv|deepsea,ocean|carnivore worldwide huge colony glow|5|6|siphonophores,praya
+Christmas Tree Worm|minv|reef|filter worldwide tiny colorful|4|14|christmas tree worms,spirobranchus
+Bobbit Worm|minv|reef,ocean|carnivore worldwide medium|4|14|sand striker,bobbit worms
+Giant Tube Worm|minv|deepsea|filter worldwide medium red|4|14|tube worm,riftia,tubeworm
+Bristle Worm|minv|ocean,coast|scavenger worldwide tiny|4|12|polychaete,fireworm,ragworm
+Sea Spider|minv|ocean,deepsea,polar|carnivore worldwide tiny|5|6|pycnogonid,sea spiders
+Lancelet|minv|coast|filter worldwide tiny|5|4|amphioxus,lancelets
+Earthworm|inv|underground,farm,forest|scavenger worldwide tiny burrows nolegs pink|1|88|worm,worms,earth worm,nightcrawler,erthworm
+Centipede|inv|forest,home,desert|carnivore worldwide tiny venom nocturnal|2|64|centipedes,centepede,centipeed
+Millipede|inv|forest|scavenger worldwide tiny|2|60|millipedes,milipede,millepede
+Leech|inv|wetland,river,lake|carnivore worldwide tiny swims|3|46|leeches,medicinal leech,leach
+Tardigrade|inv|forest,ocean,polar,mountain|herbivore worldwide tiny|3|30|water bear,moss piglet,tardigrades,tardigrad
+Flatworm|inv|freshwater,ocean|carnivore worldwide tiny regrow|4|14|flatworms,flat worm
+Planarian|inv|freshwater|carnivore worldwide tiny regrow|4|12|planaria,planarians
+Velvet Worm|inv|rainforest,forest|carnivore australia sam africa tiny nocturnal|5|6|onychophoran,peripatus,velvet worms
+Nematode|inv|underground,ocean|omnivore worldwide tiny|4|14|roundworm,roundworms,nematodes,eelworm
+Tapeworm|inv|home|carnivore worldwide tiny|3|28|tapeworms,tape worm,cestode
+Lugworm|inv|coast|scavenger europe tiny burrows|5|6|lugworms,sandworm,lobworm
+Rotifer|inv|freshwater|filter worldwide tiny|5|4|rotifers,wheel animal
+Hydra|inv|freshwater,lake|carnivore worldwide tiny tentacles regrow|4|14|freshwater hydra,hydras
+Glow Worm|inv|cave,rainforest|carnivore australia tiny glow|3|24|glowworm,new zealand glow worm,arachnocampa

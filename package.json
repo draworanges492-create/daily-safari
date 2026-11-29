@@ -1,0 +1,35 @@
+{
+  "name": "animal-kingdom-rank",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run data && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "data": "tsx scripts/generate-animals.ts && tsx scripts/import-sources.ts && tsx scripts/split-variants.ts && tsx scripts/derive-tags.ts && tsx scripts/assign-tiers.ts && tsx scripts/generate-prompts.ts && tsx scripts/build-index.ts && tsx scripts/validate-data.ts",
+    "data:animals": "tsx scripts/generate-animals.ts",
+    "data:prompts": "tsx scripts/generate-prompts.ts",
+    "data:index": "tsx scripts/build-index.ts",
+    "data:validate": "tsx scripts/validate-data.ts",
+    "data:import": "tsx scripts/import-sources.ts",
+    "data:suggest-tiers": "tsx scripts/suggest-tiers.ts",
+    "data:tiers": "tsx scripts/generate-animals.ts && tsx scripts/import-sources.ts && tsx scripts/split-variants.ts && tsx scripts/assign-tiers.ts --show",
+    "data:variants": "tsx scripts/generate-animals.ts && tsx scripts/import-sources.ts && tsx scripts/fetch-variants.ts",
+    "data:pageviews": "tsx scripts/fetch-pageviews.ts",
+    "data:wikidata": "tsx scripts/fetch-wikidata.ts && tsx scripts/rank-wikidata.ts && tsx scripts/fetch-subspecies.ts",
+    "data:enrich": "tsx scripts/fetch-enrich.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  }
+}

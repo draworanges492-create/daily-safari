@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "file": "project-supplement.json",
+      "name": "Animal Kingdom Rank editorial supplement",
+      "license": "CC0-1.0",
+      "adapter": "native",
+      "enabled": true
+    },
+    {
+      "file": "wikidata-species.json",
+      "name": "Wikidata: IUCN-assessed species with an English name and English Wikipedia article",
+      "license": "CC0-1.0",
+      "url": "https://www.wikidata.org/",
+      "adapter": "native",
+      "enabled": true,
+      "sourceTag": "wikidata",
+      "scientificNameAlias": false,
+      "titleCase": true,
+      "inferFromName": true
+    },
+    {
+      "file": "wikidata-subspecies.json",
+      "name": "Wikidata: named subspecies (with an English Wikipedia article) of the imported species",
+      "license": "CC0-1.0",
+      "url": "https://www.wikidata.org/",
+      "adapter": "native",
+      "enabled": true,
+      "sourceTag": "wikidata",
+      "scientificNameAlias": false,
+      "titleCase": true,
+      "inferFromName": true
+    }
+  ]
+}
