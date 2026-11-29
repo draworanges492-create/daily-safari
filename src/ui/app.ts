@@ -1,3 +1,4 @@
+import { track } from '../analytics';
 import { AudioEngine } from '../audio/audio';
 import { FREE_UNLIMITED, PAYWALL } from '../game/config';
 import { gameData, type GameData } from '../game/data';
@@ -60,7 +61,10 @@ function usable(data: GameData, s: GameState | null): s is GameState {
 function checkUnlockReturn(): void {
   const match = /[#&]unlocked=([^&]+)/.exec(window.location.hash);
   if (!match) return;
-  if (decodeURIComponent(match[1]) === PAYWALL.unlockCode) saveUnlimited({ ...getUnlimited(), unlocked: true });
+  if (decodeURIComponent(match[1]) === PAYWALL.unlockCode) {
+    saveUnlimited({ ...getUnlimited(), unlocked: true });
+    track('unlimited-unlocked');
+  }
   history.replaceState(null, '', window.location.pathname + window.location.search);
 }
 
@@ -113,18 +117,26 @@ export function startApp(root: HTMLElement): void {
     },
     playToday() {
       const today = safariDate();
-      open(savedGame(`safari:${today}`) ?? createSafari(data, today, 'daily'));
+      const saved = savedGame(`safari:${today}`);
+      if (!saved) track('safari-start-daily');
+      open(saved ?? createSafari(data, today, 'daily'));
     },
     playArchive(date) {
-      open(savedGame(`safari:${date}`) ?? createSafari(data, date, 'archive'));
+      const saved = savedGame(`safari:${date}`);
+      if (!saved) track('safari-start-archive');
+      open(saved ?? createSafari(data, date, 'archive'));
     },
     playUnlimited() {
       const u = getUnlimited();
       // An unlimited safari that isn't finished yet is resumed, not counted again.
       const resume = app.game?.config.mode === 'unlimited' && app.game.phase !== 'final' ? app.game : null;
       if (resume) return open(resume);
-      if (!u.unlocked && u.played >= FREE_UNLIMITED) return app.go('paywall');
+      if (!u.unlocked && u.played >= FREE_UNLIMITED) {
+        track('paywall-shown');
+        return app.go('paywall');
+      }
       saveUnlimited({ ...u, played: u.played + 1 });
+      track('safari-start-unlimited');
       const nonce = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
       open(createUnlimited(data, safariDate(), nonce));
     },

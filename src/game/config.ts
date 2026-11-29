@@ -72,6 +72,13 @@ export const FREE_UNLIMITED = 3;
  * bypassed by a determined player. See the README ("Unlimited and the
  * paywall") for a server-verified option.
  */
+/**
+ * GoatCounter site code (the "xyz" in xyz.goatcounter.com). Empty = no analytics.
+ */
+export const ANALYTICS = {
+  goatcounter: '',
+};
+
 export const PAYWALL = {
   price: 'CHF 2',
   checkoutUrl: '',

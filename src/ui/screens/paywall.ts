@@ -1,3 +1,4 @@
+import { track } from '../../analytics';
 import { FREE_UNLIMITED, PAYWALL, SAFARI_ROUNDS } from '../../game/config';
 import { UI_ICONS } from '../../theme/icons';
 import type { App, Screen } from '../app';
@@ -32,7 +33,7 @@ export function paywallScreen(app: App): Screen {
       ),
       h('p', { class: 'price' }, PAYWALL.price, h('span', { class: 'muted' }, ' one-time')),
       ready
-        ? h('a', { class: 'btn primary', href: PAYWALL.checkoutUrl, autofocus: true, rel: 'noopener' }, `Unlock for ${PAYWALL.price}`)
+        ? h('a', { class: 'btn primary', href: PAYWALL.checkoutUrl, autofocus: true, rel: 'noopener', onclick: () => track('paywall-checkout') }, `Unlock for ${PAYWALL.price}`)
         : h('button', { class: 'btn primary', type: 'button', disabled: true }, 'Payments coming soon'),
       h('p', { class: 'muted small' }, 'Today’s safari and the archive stay free.'),
       h(

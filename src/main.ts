@@ -1,7 +1,9 @@
 import './theme/theme.css';
+import { startAnalytics } from './analytics';
 import { startApp } from './ui/app';
 
 startApp(document.getElementById('app')!);
+startAnalytics();
 
 // Offline support: the service worker (generated at build time with the list
 // of hashed assets) precaches everything so the game runs without a network.

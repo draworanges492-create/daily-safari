@@ -1,4 +1,5 @@
 import type { TierNumber } from '../../data/types';
+import { track } from '../../analytics';
 import { SITE_URL, TIERS, tierDef } from '../../game/config';
 import { normalize } from '../../validation/normalize';
 import {
@@ -258,6 +259,7 @@ function finalScreen(app: App, state: GameState): Screen {
     first = true;
   }
   if (first) {
+    track(`safari-finish-${mode}`);
     addToJournal(answers.map((a) => a.animalId));
     app.audio.play('fanfare');
   }
@@ -272,12 +274,15 @@ function finalScreen(app: App, state: GameState): Screen {
     if (canShare) {
       try {
         await navigator.share({ text });
+        track('result-shared');
         return;
       } catch (err) {
         if ((err as Error).name === 'AbortError') return;
       }
     }
-    shareBtn.textContent = (await copyText(text)) ? 'Copied' : 'Couldn’t copy';
+    const copied = await copyText(text);
+    if (copied) track('result-copied');
+    shareBtn.textContent = copied ? 'Copied' : 'Couldn’t copy';
   });
   const countdown = h('span', null, countdownTo());
   const timer = window.setInterval(() => (countdown.textContent = countdownTo()), 1000);

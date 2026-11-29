@@ -64,6 +64,16 @@ To take payments without running a server, create a **Stripe Payment Link** for 
 
 **Limitations of the serverless unlock:** the unlock is stored in the browser, so it doesn't follow the player to another device, it's lost if they clear site data, and anyone who learns the return link can unlock for free. For real protection you need a small server: verify the payment with the provider (e.g. a Stripe webhook or a Checkout Session lookup), issue a signed licence key, and have the game check that key. The game code only needs `checkUnlockReturn()` swapped for that check.
 
+## Analytics
+
+Visitor counts use [GoatCounter](https://www.goatcounter.com) (no cookies, no
+personal data). Set `ANALYTICS.goatcounter` in `src/game/config.ts` to your
+site code (the `xyz` in `xyz.goatcounter.com`); empty turns it off. Nothing is
+counted on localhost. Besides page views it counts these events
+(`src/analytics.ts`): `safari-start-*` / `safari-finish-*` (daily, archive,
+unlimited), `result-shared`, `result-copied`, `paywall-shown`,
+`paywall-checkout`, `unlimited-unlocked`.
+
 ## Tiers
 
 Rarity is decided **per prompt**, so every prompt has the same balance. When a stop is scored, `src/game/tiers.ts` ranks that prompt's valid answers from most to least known (popularity, below) and slices them into a pyramid:
