@@ -94,3 +94,6 @@ export const MIN_PLAYABLE_POOL = 8;
 export const TIMER_WARNING_SECONDS = 5;
 
 
+
+/** Public address of the game, added to shared results so others can find it. */
+export const SITE_URL = 'https://draworanges492-create.github.io/daily-safari/';

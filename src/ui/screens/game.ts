@@ -1,5 +1,5 @@
 import type { TierNumber } from '../../data/types';
-import { TIERS, tierDef } from '../../game/config';
+import { SITE_URL, TIERS, tierDef } from '../../game/config';
 import { normalize } from '../../validation/normalize';
 import {
   allAnswers,
@@ -135,7 +135,23 @@ const TIER_EMOJI = ['🟫', '🟩', '🟦', '🟥', '🟨'];
 export function shareText(state: GameState): string {
   const stops = state.rounds.map((r) => (r.answers[0] ? TIER_EMOJI[r.answers[0].tier - 1] : '⬛')).join('');
   const title = state.config.mode === 'unlimited' ? 'Daily Safari · Unlimited' : `Daily Safari ${state.config.date}`;
-  return `${title}\n${totalScore(state)} pts\n${stops}`;
+  return `${title}\n${totalScore(state)} pts\n${stops}\n${SITE_URL}`;
+}
+
+/** Copies text, falling back to a hidden text area where the clipboard API is blocked. */
+async function copyText(text: string): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const area = h('textarea', { 'aria-hidden': 'true', style: 'position:fixed;opacity:0' }) as HTMLTextAreaElement;
+    area.value = text;
+    document.body.append(area);
+    area.select();
+    const ok = document.execCommand('copy');
+    area.remove();
+    return ok;
+  }
 }
 
 /** One stop on the final log; open it to browse every answer by tier. */
@@ -248,14 +264,20 @@ function finalScreen(app: App, state: GameState): Screen {
   const stats = getSafariStats();
   const unlimited = getUnlimited();
 
-  const shareBtn = h('button', { class: 'btn ghost', type: 'button' }, 'Copy result') as HTMLButtonElement;
+  // Phones get the system share sheet (WhatsApp, Messages…); elsewhere the result is copied.
+  const canShare = typeof navigator.share === 'function' && window.matchMedia('(pointer: coarse)').matches;
+  const shareBtn = h('button', { class: 'btn ghost', type: 'button' }, canShare ? 'Share result' : 'Copy result') as HTMLButtonElement;
   shareBtn.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(shareText(state));
-      shareBtn.textContent = 'Copied';
-    } catch {
-      shareBtn.textContent = 'Couldn’t copy';
+    const text = shareText(state);
+    if (canShare) {
+      try {
+        await navigator.share({ text });
+        return;
+      } catch (err) {
+        if ((err as Error).name === 'AbortError') return;
+      }
     }
+    shareBtn.textContent = (await copyText(text)) ? 'Copied' : 'Couldn’t copy';
   });
   const countdown = h('span', null, countdownTo());
   const timer = window.setInterval(() => (countdown.textContent = countdownTo()), 1000);

@@ -129,26 +129,36 @@ export function startApp(root: HTMLElement): void {
       open(createUnlimited(data, safariDate(), nonce));
     },
     soundToggle() {
-      const btn = h('button', { class: 'icon-btn', type: 'button' }) as HTMLButtonElement;
+      const btn = h('button', { class: 'sound-btn', type: 'button', title: 'Mute or unmute (M)' }) as HTMLButtonElement;
       soundButtons.add(btn);
       paintSound(btn);
-      btn.addEventListener('click', () => {
-        audio.unlock();
-        audio.setEnabled(!audio.isEnabled);
-        setSoundEnabled(audio.isEnabled);
-        soundButtons.forEach(paintSound);
-        audio.play('click');
-      });
+      btn.addEventListener('click', toggleSound);
       return btn;
     },
   };
+
+  function toggleSound() {
+    audio.unlock();
+    audio.setEnabled(!audio.isEnabled);
+    setSoundEnabled(audio.isEnabled);
+    soundButtons.forEach(paintSound);
+    audio.play('click');
+  }
+
+  // M mutes or unmutes anywhere, except while typing an answer.
+  window.addEventListener('keydown', (e) => {
+    if (e.key.toLowerCase() !== 'm' || e.metaKey || e.ctrlKey || e.altKey) return;
+    if ((e.target as HTMLElement | null)?.closest('input, textarea, [contenteditable]')) return;
+    toggleSound();
+  });
 
   function paintSound(btn: HTMLButtonElement) {
     if (!btn.isConnected && current) soundButtons.delete(btn);
     const on = audio.isEnabled;
     clear(btn);
-    btn.append(svg(on ? UI_ICONS.soundOn : UI_ICONS.soundOff));
-    btn.setAttribute('aria-label', on ? 'Sound on — tap to mute' : 'Sound off — tap to unmute');
+    btn.append(svg(on ? UI_ICONS.soundOn : UI_ICONS.soundOff), h('span', null, on ? 'Sound on' : 'Muted'));
+    btn.classList.toggle('muted', !on);
+    btn.setAttribute('aria-label', on ? 'Sound on — tap to mute' : 'Muted — tap to turn sound on');
     btn.setAttribute('aria-pressed', String(on));
   }
 

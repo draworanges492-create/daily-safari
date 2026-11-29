@@ -127,7 +127,15 @@ h2 { font-size: 1.6rem; margin: 8px 0; }
 }
 .icon-btn:hover { color: var(--text); border-color: var(--line-strong); }
 .icon-btn .svg { width: 18px; height: 18px; }
-.btn:focus-visible, .icon-btn:focus-visible, .chip-btn:focus-visible, input:focus-visible, summary:focus-visible {
+.sound-btn {
+  appearance: none; border: 1px solid var(--line-strong); background: var(--panel); border-radius: 999px;
+  min-height: 40px; padding: 0 14px 0 12px; display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+  color: var(--text); font: inherit; font-size: 0.85rem; font-weight: 600; white-space: nowrap;
+}
+.sound-btn:hover { border-color: var(--text-soft); }
+.sound-btn.muted { color: var(--text-soft); }
+.sound-btn .svg { width: 18px; height: 18px; }
+.btn:focus-visible, .icon-btn:focus-visible, .sound-btn:focus-visible, .chip-btn:focus-visible, input:focus-visible, summary:focus-visible {
   outline: 2px solid var(--accent); outline-offset: 3px;
 }
 
