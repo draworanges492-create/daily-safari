@@ -287,6 +287,8 @@ details > summary { cursor: pointer; }
   .firefly { opacity: 0.5; }
 }
 
+[hidden] { display: none !important; }
+
 /* ------------------------------------------------------------------ modes, archive, paywall */
 .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width: 360px; margin: 14px auto 0; }
 .mode {
@@ -298,6 +300,14 @@ details > summary { cursor: pointer; }
 .mode:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .mode-title { font-family: var(--serif); font-size: 1.1rem; font-weight: 600; }
 .mode-note { font-size: 0.78rem; color: var(--text-soft); }
+.mode.wide { grid-column: 1 / -1; }
+.stats.tiers5 { grid-template-columns: repeat(5, 1fr); margin: 12px auto 18px; max-width: 520px; }
+.stats.tiers5 dt { font-size: 0.56rem; letter-spacing: 0.03em; overflow-wrap: anywhere; }
+.journal-wrap { padding-left: 0; }
+.legend-line { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 0.92rem; color: var(--text-soft); display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.legend-line strong { color: var(--text); font-family: var(--serif); font-size: 1.05rem; }
+.report-btn { font-size: 0.8rem; padding: 4px 10px; }
+.report-done { font-size: 0.8rem; color: var(--text-dim); }
 .archive-head { margin-bottom: 10px; }
 .archive-head .muted { max-width: 44ch; margin: 6px auto 0; font-size: 0.92rem; }
 .archive { list-style: none; margin: 0; padding: 0; }

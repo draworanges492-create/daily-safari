@@ -74,6 +74,12 @@ counted on localhost. Besides page views it counts these events
 unlimited), `result-shared`, `result-copied`, `paywall-shown`,
 `paywall-checkout`, `unlimited-unlocked`.
 
+**Player reports.** When an answer is rejected, players can tap "It does fit"
+or "It's a real animal". These arrive as events too:
+`report-fits/<prompt id>/<animal id>` (an animal they think fits the prompt) and
+`report-missing/<typed name>` (a name not in the list; plain words only). Check
+them in the dashboard now and then and fix the most-reported ones in the data.
+
 ## Tiers
 
 Rarity is decided **per prompt**, so every prompt has the same balance. When a stop is scored, `src/game/tiers.ts` ranks that prompt's valid answers from most to least known (popularity, below) and slices them into a pyramid:

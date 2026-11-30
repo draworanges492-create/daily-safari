@@ -19,9 +19,10 @@ import { clear, h, svg } from './dom';
 import { archiveScreen } from './screens/archive';
 import { gameScreen } from './screens/game';
 import { homeScreen } from './screens/home';
+import { journalScreen } from './screens/journal';
 import { paywallScreen } from './screens/paywall';
 
-export type Route = 'home' | 'game' | 'archive' | 'paywall';
+export type Route = 'home' | 'game' | 'archive' | 'paywall' | 'journal';
 
 export interface Screen {
   el: HTMLElement;
@@ -187,7 +188,9 @@ export function startApp(root: HTMLElement): void {
           ? archiveScreen(app)
           : route === 'paywall'
             ? paywallScreen(app)
-            : homeScreen(app);
+            : route === 'journal'
+              ? journalScreen(app)
+              : homeScreen(app);
     current.el.classList.add('screen');
     root.append(current.el);
     audio.setMood(playing ? 'round' : 'menu');

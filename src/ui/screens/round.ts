@@ -1,4 +1,5 @@
 import type { Animal } from '../../data/types';
+import { track } from '../../analytics';
 import { TIMER_WARNING_SECONDS } from '../../game/config';
 import {
   chooseOption,
@@ -17,6 +18,9 @@ import { tierBadge } from '../components';
 import { h } from '../dom';
 
 const MAX_SUGGESTIONS = 5;
+
+/** Only plain words are sent as reports: no numbers, links or long text. */
+const reportable = (normalized: string) => /^[a-z][a-z' -]{2,39}$/.test(normalized);
 
 /**
  * Autocomplete only draws on the player's Field Journal (animals this device
@@ -121,6 +125,21 @@ export function roundScreen(app: App, onStopOver: () => void): Screen {
     return h('span', { class: `msg ${kind}` }, ...content);
   }
 
+  /**
+   * Lets players flag an answer they think should count. Reports arrive as
+   * GoatCounter events ("report-fits/<prompt>/<animal>", "report-missing/<name>"),
+   * so the most disputed answers can be fixed in the data.
+   */
+  function reportButton(label: string, event: string): HTMLElement {
+    const btn = h('button', { class: 'chip-btn report-btn', type: 'button' }, label) as HTMLButtonElement;
+    btn.addEventListener('click', () => {
+      track(event);
+      btn.replaceWith(h('span', { class: 'report-done' }, 'Thanks, we’ll take a look.'));
+      input.focus();
+    });
+    return btn;
+  }
+
   function showFeedback(f: Feedback) {
     const name = (id: string) => data.byId.get(id)!.name;
     switch (f.type) {
@@ -128,7 +147,10 @@ export function roundScreen(app: App, onStopOver: () => void): Screen {
         app.audio.play('accept', f.answer.tier);
         break;
       case 'wrong-prompt':
-        feedback.replaceChildren(msg('warn', `${name(f.animalId)} doesn’t fit this prompt. Try another.`));
+        feedback.replaceChildren(
+          msg('warn', `${name(f.animalId)} doesn’t fit this prompt. Try another.`),
+          reportButton('It does fit', `report-fits/${prompt.id}/${f.animalId}`),
+        );
         app.audio.play('wrong');
         break;
       case 'generic':
@@ -138,7 +160,10 @@ export function roundScreen(app: App, onStopOver: () => void): Screen {
         app.audio.play('duplicate');
         break;
       case 'unknown':
-        feedback.replaceChildren(msg('bad', 'Not in our animal list. Logged for review. Try again.'));
+        feedback.replaceChildren(
+          msg('bad', 'Not in our animal list. Try again.'),
+          ...(reportable(f.normalized) ? [reportButton('It’s a real animal', `report-missing/${f.normalized.replace(/ /g, '-')}`)] : []),
+        );
         app.audio.play('unknown');
         break;
       case 'ambiguous': {

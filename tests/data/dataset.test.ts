@@ -107,6 +107,15 @@ describe('prompt bank', () => {
     expect(pool).not.toContain('narwhal');
     expect(pool).not.toContain('snow-leopard');
   });
+  it('"name hides another animal" accepts animals hidden inside a word', () => {
+    const names = (c: string) => new Set(promptPool({ tags: [`class:${c}`, 'name:contains-animal'] }, animals).map((a) => a.name));
+    const birds = names('bird');
+    for (const n of ['Kingfisher', 'Oystercatcher', 'Turkey Vulture', 'Pigeon']) expect(birds, n).toContain(n);
+    const mammals = names('mammal');
+    for (const n of ['Bobcat', 'Elephant']) expect(mammals, n).toContain(n);
+    expect(names('fish')).toContain('Catfish');
+    expect(mammals).not.toContain('Lion');
+  });
   it('every prompt has answers most players know (no all-obscure prompts)', () => {
     for (const p of prompts) {
       const pool = promptPool(p, animals);

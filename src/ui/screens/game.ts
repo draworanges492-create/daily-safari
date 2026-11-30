@@ -99,6 +99,22 @@ function answerLine(app: App, r: Round): HTMLElement {
   return h('div', { class: 'answer-line none' }, h('span', { class: 'nm' }, 'No answer'), h('span', { class: 'pts' }, '0'));
 }
 
+/** The stop's Legendary answer, so every stop teaches you an animal. */
+function legendLine(app: App, r: Round): HTMLElement {
+  const legends = [...app.data.legendary(r.promptId)].map((id) => app.data.byId.get(id)!);
+  const yours = r.answers[0]?.animalId;
+  if (yours && legends.some((a) => a.id === yours)) {
+    return h('p', { class: 'legend-line' }, tierBadge(5), h('strong', null, 'You found the Legendary answer!'));
+  }
+  return h(
+    'p',
+    { class: 'legend-line' },
+    'Legendary answer:',
+    h('strong', null, legends.map((a) => a.name).join(' or ')),
+    h('span', null, `+${tierDef(5).points}`),
+  );
+}
+
 /** Straight after a stop: just what you locked in, then on to the next one. */
 function stopResult(app: App, state: GameState): Screen {
   const round = currentRound(state);
@@ -117,6 +133,7 @@ function stopResult(app: App, state: GameState): Screen {
       { class: 'panel' },
       h('p', { class: 'label' }, app.data.promptById.get(round.promptId)!.text),
       answerLine(app, round),
+      legendLine(app, round),
     ),
     h('p', { class: 'muted center' }, `Total ${totalScore(state)} pts`),
     h('div', { class: 'actions' }, h('button', { class: 'btn primary', type: 'button', autofocus: true, onclick: next }, isLast ? 'Finish safari' : 'Next stop')),

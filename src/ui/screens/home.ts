@@ -1,6 +1,6 @@
 import { FREE_UNLIMITED, SAFARI_ROUNDS, SAFARI_SECONDS, TIERS } from '../../game/config';
 import { safariDate, safariNumber, totalScore } from '../../game/engine';
-import { getSafariStats, getUnlimited } from '../../game/storage';
+import { getJournal, getSafariStats, getUnlimited } from '../../game/storage';
 import type { App, Screen } from '../app';
 import { countdownTo, prettyDate, tierBadge } from '../components';
 import { h } from '../dom';
@@ -58,6 +58,9 @@ export function homeScreen(app: App): Screen {
   const freeLeft = Math.max(0, FREE_UNLIMITED - unlimited.played);
   const unlimitedNote = unlimited.unlocked ? 'Unlocked' : freeLeft > 0 ? `${freeLeft} of ${FREE_UNLIMITED} free left` : 'Unlock to keep playing';
 
+  const logged = getJournal().size;
+  const journalNote = logged ? `${logged} animal${logged === 1 ? '' : 's'} logged` : 'Every animal you find';
+
   const el = h(
     'main',
     { class: 'home' },
@@ -85,6 +88,12 @@ export function homeScreen(app: App): Screen {
         { class: 'mode', type: 'button', onclick: click(app.playUnlimited) },
         h('span', { class: 'mode-title' }, 'Unlimited'),
         h('span', { class: 'mode-note' }, unlimitedNote),
+      ),
+      h(
+        'button',
+        { class: 'mode wide', type: 'button', onclick: click(() => app.go('journal')) },
+        h('span', { class: 'mode-title' }, 'Field Journal'),
+        h('span', { class: 'mode-note' }, journalNote),
       ),
     ),
     stats.played > 0 &&

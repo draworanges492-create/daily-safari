@@ -10,24 +10,66 @@ const HABITAT_INCLUDES: Record<string, string[]> = {
 
 const COLOR_WORDS =['black', 'white', 'red', 'blue', 'green', 'golden', 'yellow', 'gray', 'grey', 'brown', 'pink', 'purple', 'orange', 'silver'];
 
-/** Words in an animal's name that are also the name of another animal. */
-function containsOtherAnimal(animal: Animal, nameSet: Set<string>): boolean {
-  const words = normalize(animal.name).split(' ');
-  if (words.length < 2) return false;
-  return words.some((w) => nameSet.has(w) && w !== normalize(animal.name));
+/** Hidden inside a word only counts for animals most players know. */
+const HIDDEN_POPULARITY = 85;
+/** Group words players count as animals though they aren't one animal in the list. */
+const ALSO_HIDDEN = ['fish'];
+/** Everyday words that happen to contain an animal ("wesTERN", "CROWned", "giANT"). */
+const NOT_HIDING = new Set(['western', 'eastern', 'northern', 'southern', 'crowned', 'giant', 'elegant', 'brilliant', 'aberrant', 'tyrant']);
+
+interface NameSets {
+  /** Every one-word animal name or alias: a separate word must be one of these. */
+  words: Set<string>;
+  /** Well-known one-word names that may also be hidden inside a word. */
+  hidden: Set<string>;
 }
 
-let cachedNameSet: { source: readonly Animal[]; set: Set<string> } | null = null;
-function nameSetFor(all: readonly Animal[]): Set<string> {
-  if (cachedNameSet?.source !== all) {
-    const set = new Set<string>();
-    for (const a of all) {
-      set.add(normalize(a.name));
-      for (const al of a.aliases) if (!al.includes(' ')) set.add(normalize(al));
+/** Is a well-known animal hidden in this one word? Four letters or more anywhere
+ *  ("kingFISHer"), three at either end with a real word left over ("ANTbird", "bobCAT"). */
+function hidesAnimal(word: string, own: Set<string>, hidden: Set<string>): boolean {
+  if (NOT_HIDING.has(word)) return false;
+  for (let i = 0; i < word.length; i++) {
+    for (let j = i + 3; j <= word.length; j++) {
+      const part = word.slice(i, j);
+      if (part === word || own.has(part) || !hidden.has(part)) continue;
+      const atEdge = (i === 0 && word.length - j >= 3) || (j === word.length && i >= 3);
+      if (part.length >= 4 || atEdge) return true;
     }
-    cachedNameSet = { source: all, set };
   }
-  return cachedNameSet.set;
+  return false;
+}
+
+/**
+ * Another animal in the name: a separate word ("Turkey Vulture") or a
+ * well-known animal hidden inside a word ("Kingfisher", "Antbird", "Frogmouth").
+ * People's names ("Bates's Swift") don't count.
+ */
+function containsOtherAnimal(animal: Animal, sets: NameSets): boolean {
+  const name = normalize(animal.name);
+  const words = name.split(' ');
+  if (words.length > 1 && words.some((w) => sets.words.has(w) && w !== name)) return true;
+  const own = new Set([name, ...animal.aliases.map(normalize)]);
+  return animal.name
+    .split(/[\s-]+/)
+    .filter((w) => !/['’]/.test(w))
+    .map(normalize)
+    .some((w) => hidesAnimal(w, own, sets.hidden));
+}
+
+let cachedNameSet: { source: readonly Animal[]; sets: NameSets } | null = null;
+function nameSetFor(all: readonly Animal[]): NameSets {
+  if (cachedNameSet?.source !== all) {
+    const words = new Set<string>();
+    const hidden = new Set<string>(ALSO_HIDDEN);
+    for (const a of all) {
+      const name = normalize(a.name);
+      words.add(name);
+      for (const al of a.aliases) if (!al.includes(' ')) words.add(normalize(al));
+      if (a.popularity >= HIDDEN_POPULARITY && name.length >= 3 && !name.includes(' ')) hidden.add(name);
+    }
+    cachedNameSet = { source: all, sets: { words, hidden } };
+  }
+  return cachedNameSet.sets;
 }
 
 /**
