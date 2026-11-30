@@ -27,6 +27,18 @@ const animals = readJson<Animal[]>(join(DATA_DIR, 'animals.json'));
 export const MIN_PROMPT_POOL = 25;
 /** "Name a kind of shark" pools are naturally smaller. */
 export const MIN_KIND_POOL = 20;
+/**
+ * Knowable prompts: every prompt needs a few answers most players know
+ * (popularity is a percentile; 90+ is roughly the 750 best-known animals) and
+ * a wider set that curious players know (80+, about 1,750 animals). Without
+ * this, "a pigeon whose name has three or more words" passes on pool size
+ * alone, though almost nobody can name one.
+ */
+export const FAMOUS_POPULARITY = 90;
+export const MIN_FAMOUS = 3;
+export const KNOWN_POPULARITY = 80;
+export const MIN_KNOWN = 8;
+
 /** Share of a continent prompt's pool that must be explicitly tagged with it. */
 const MIN_EXPLICIT_REGION_SHARE = 0.5;
 
@@ -127,7 +139,7 @@ for (const n of [3, 4, 5, 6, 7]) add('letters', `name:letters-${n}`, [`name:lett
 add('letters', 'name:double-letter', ['name:double-letter'], { prep: 'whose name has a double letter' });
 add('letters', 'name:same-ends', ['name:same-ends'], { prep: 'whose name starts and ends with the same letter' });
 for (const l of 'zxqjkvw') add('letters', `name:contains-${l}`, [`name:contains-${l}`], { prep: `whose name contains the letter ${l.toUpperCase()}` });
-add('letters', 'name:three-words', ['name:three-words'], { prep: 'whose name has three or more words' });
+// No "three or more words": such names are almost all obscure species.
 add('letters', 'name:one-word', ['name:one-word'], { prep: 'whose name is a single word' });
 add('wordplay', 'name:has-color', ['name:has-color'], { prep: 'whose name contains a colour' });
 add('wordplay', 'name:contains-animal', ['name:contains-animal'], { prep: 'whose name hides another animal' });
@@ -155,10 +167,21 @@ for (const { tag, phrase } of Object.values(IUCN)) {
 }
 const enrichFile = join(ROOT, 'data-sources', 'wikidata-enrich.json');
 const placeLabels: Record<string, string> = existsSync(enrichFile) ? JSON.parse(readFileSync(enrichFile, 'utf8')).places : {};
+const PLACE_NAMES: Record<string, string> = {
+  "People's Republic of China": 'China',
+  'United States of America': 'United States',
+  'Republic of the Congo': 'Republic of the Congo',
+  'Kingdom of the Netherlands': 'Netherlands',
+  'Federated States of Micronesia': 'Micronesia',
+  'Republic of Ireland': 'Ireland',
+  'Taiwan, Province of China': 'Taiwan',
+};
 const endemicCounts = new Map<string, number>();
 for (const a of animals) for (const t of a.tags) if (t.startsWith('endemic:')) endemicCounts.set(t, (endemicCounts.get(t) ?? 0) + 1);
 for (const [tag, n] of endemicCounts) {
-  const label = placeLabels[tag.slice('endemic:'.length)];
+  const raw = placeLabels[tag.slice('endemic:'.length)];
+  // Wikidata uses official names; prompts use the everyday ones.
+  const label = PLACE_NAMES[raw] ?? raw;
   if (!label || n < 10) continue;
   const the = /^(United|Philippines|Bahamas|Netherlands|Democratic|Republic|Comoros|Seychelles|Maldives|Solomon|Marshall|Gambia|Galápagos|Galapagos|Canary|Azores)/.test(label) ? 'the ' : '';
   add('endemic', tag, [tag], { prep: `found only in ${the}${label}` });
@@ -226,15 +249,20 @@ export function promptText(parts: Component[]): string {
   return text;
 }
 
-function grade(poolSize: number): { difficulty: 1 | 2 | 3; minPool: number } {
-  if (poolSize >= 200) return { difficulty: 1, minPool: 150 };
-  if (poolSize >= 80) return { difficulty: 2, minPool: 60 };
-  return { difficulty: 3, minPool: MIN_KIND_POOL };
+const famousIn = (pool: Animal[]) => pool.filter((a) => a.popularity >= FAMOUS_POPULARITY).length;
+
+/** Difficulty follows how many answers most players know, not the pool size. */
+function grade(pool: Animal[]): { difficulty: 1 | 2 | 3; minPool: number } {
+  const famous = famousIn(pool);
+  const minPool = pool.length >= 200 ? 150 : pool.length >= 80 ? 60 : MIN_KIND_POOL;
+  return { difficulty: famous >= 12 ? 1 : famous >= 6 ? 2 : 3, minPool };
 }
 
-/** Big enough, and the real per-prompt ranking gives a proper pyramid (3+ Trailside and Undergrowth). */
+/** Big enough, knowable, and the real per-prompt ranking gives a proper pyramid (3+ Trailside and Undergrowth). */
 function deepEnough(pool: Animal[], family: string): boolean {
   if (pool.length < (family === 'kind' ? MIN_KIND_POOL : MIN_PROMPT_POOL)) return false;
+  if (famousIn(pool) < MIN_FAMOUS) return false;
+  if (pool.filter((a) => a.popularity >= KNOWN_POPULARITY).length < MIN_KNOWN) return false;
   const tiers = [...rankTiers(pool).values()];
   return tiers.filter((t) => t === 1).length >= 3 && tiers.filter((t) => t === 2).length >= 3;
 }
@@ -295,7 +323,7 @@ function consider(parts: Component[], family: string): void {
     return;
   }
   seen.add(signature);
-  const { difficulty, minPool } = grade(pool.length);
+  const { difficulty, minPool } = grade(pool);
   prompts.push({
     id: slugify(parts.map((c) => c.key).join('-').replace(/[!|]/g, '-')),
     text: promptText(parts),

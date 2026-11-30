@@ -1,0 +1,81 @@
+/**
+ * Habitats added by hand to animals people really see there, on top of the
+ * hand-tagged lists and what Wikipedia text gives (data-sources/
+ * wikipedia-habitats.json). Names are matched without case or punctuation;
+ * names that aren't in the dataset are reported by derive-tags.
+ */
+export const HABITAT_EXTRA: Record<string, string[]> = {
+  // Animals that live in or regularly visit cities and towns, somewhere in the world.
+  urban: [
+    // mammals
+    'Badger', 'European Badger', 'Honey Badger', 'Red Fox', 'Fox', 'Urban Fox', 'Raccoon', 'Raccoon Dog', 'Hedgehog', 'European Hedgehog',
+    'Grey Squirrel', 'Eastern Gray Squirrel', 'Red Squirrel', 'Fox Squirrel', 'Indian Palm Squirrel', 'Chipmunk', 'Eastern Chipmunk',
+    'Groundhog', 'Woodchuck', 'Opossum', 'Virginia Opossum', 'Common Brushtail Possum', 'Common Ringtail Possum', 'Coyote', 'Bobcat',
+    'Leopard', 'Indian Leopard', 'Golden Jackal', 'Jackal', 'Wild Boar', 'Boar', 'Deer', 'White-tailed Deer', 'Roe Deer', 'Sika Deer',
+    'Mule Deer', 'Rhesus Macaque', 'Macaque', 'Long-tailed Macaque', 'Bonnet Macaque', 'Barbary Macaque', 'Japanese Macaque',
+    'Gray Langur', 'Northern Plains Gray Langur', 'Hanuman Langur', 'Vervet Monkey', 'Chacma Baboon', 'Baboon', 'Stone Marten',
+    'Beech Marten', 'Pine Marten', 'Skunk', 'Striped Skunk', 'Weasel', 'Least Weasel', 'Stoat', 'Polecat', 'Ferret', 'Mink',
+    'American Mink', 'Otter', 'Smooth-coated Otter', 'Eurasian Otter', 'Beaver', 'Eurasian Beaver', 'North American Beaver',
+    'Mole', 'European Mole', 'Shrew', 'Common Shrew', 'House Shrew', 'Asian House Shrew', 'Vole', 'Field Vole', 'Bank Vole',
+    'Wood Mouse', 'Deer Mouse', 'Gerbil', 'Rabbit', 'European Rabbit', 'Eastern Cottontail', 'Cottontail', 'Hare', 'European Hare',
+    'Kangaroo', 'Eastern Grey Kangaroo', 'Wallaby', 'Flying Fox', 'Grey-headed Flying Fox', 'Fruit Bat', 'Pipistrelle',
+    'Common Pipistrelle', 'Big Brown Bat', 'Little Brown Bat', 'Mexican Free-tailed Bat', 'Brazilian Free-tailed Bat',
+    'Indian Flying Fox', 'Mongoose', 'Indian Grey Mongoose', 'Small Indian Mongoose', 'Common Palm Civet', 'Asian Palm Civet',
+    'Black Bear', 'American Black Bear', 'Moose', 'Elk', 'Cow', 'Cattle', 'Goat', 'Horse', 'Donkey', 'Camel',
+    // birds
+    'Pigeon', 'Rock Dove', 'Feral Pigeon', 'Wood Pigeon', 'Common Wood Pigeon', 'Collared Dove', 'Eurasian Collared Dove',
+    'Mourning Dove', 'Spotted Dove', 'Laughing Dove', 'House Sparrow', 'Tree Sparrow', 'Eurasian Tree Sparrow', 'Sparrow',
+    'Starling', 'Common Starling', 'European Starling', 'Common Myna', 'Myna', 'Crow', 'House Crow', 'American Crow', 'Carrion Crow',
+    'Hooded Crow', 'Large-billed Crow', 'Raven', 'Common Raven', 'Rook', 'Jackdaw', 'Western Jackdaw', 'Magpie', 'Eurasian Magpie',
+    'Australian Magpie', 'Jay', 'Eurasian Jay', 'Blue Jay', 'Gull', 'Seagull', 'Herring Gull', 'European Herring Gull',
+    'Black-headed Gull', 'Ring-billed Gull', 'Lesser Black-backed Gull', 'Great Black-backed Gull', 'Silver Gull', 'Laughing Gull',
+    'Mallard', 'Duck', 'Mute Swan', 'Swan', 'Black Swan', 'Canada Goose', 'Goose', 'Egyptian Goose', 'Greylag Goose', 'Coot',
+    'Eurasian Coot', 'American Coot', 'Moorhen', 'Common Moorhen', 'Grey Heron', 'Heron', 'Great Blue Heron', 'Black-crowned Night Heron',
+    'Cattle Egret', 'Little Egret', 'Great Egret', 'Egret', 'Cormorant', 'Great Cormorant', 'Double-crested Cormorant',
+    'Australian White Ibis', 'Ibis', 'Sacred Ibis', 'White Stork', 'Stork', 'Marabou Stork', 'Black Kite', 'Red Kite', 'Kite',
+    'Kestrel', 'Common Kestrel', 'American Kestrel', 'Peregrine Falcon', 'Falcon', 'Sparrowhawk', 'Eurasian Sparrowhawk',
+    "Cooper's Hawk", 'Red-tailed Hawk', 'Hawk', 'Buzzard', 'Common Buzzard', 'Bald Eagle', 'Osprey', 'Vulture', 'Black Vulture',
+    'Turkey Vulture', 'Hooded Vulture', 'Tawny Owl', 'Barn Owl', 'Owl', 'Little Owl', 'Great Horned Owl', 'Eastern Screech Owl',
+    'Spotted Owlet', 'Burrowing Owl', 'Robin', 'European Robin', 'American Robin', 'Blackbird', 'Common Blackbird', 'Eurasian Blackbird',
+    'Red-winged Blackbird', 'Song Thrush', 'Thrush', 'Blue Tit', 'Eurasian Blue Tit', 'Great Tit', 'Coal Tit', 'Tit', 'Chickadee',
+    'Black-capped Chickadee', 'Carolina Chickadee', 'Tufted Titmouse', 'Finch', 'Chaffinch', 'Common Chaffinch', 'Goldfinch',
+    'European Goldfinch', 'American Goldfinch', 'Greenfinch', 'European Greenfinch', 'House Finch', 'Bullfinch', 'Wren',
+    'Eurasian Wren', 'House Wren', 'Dunnock', 'Swift', 'Common Swift', 'Chimney Swift', 'House Swift', 'Swallow', 'Barn Swallow',
+    'House Martin', 'Common House Martin', 'Purple Martin', 'Wagtail', 'Pied Wagtail', 'White Wagtail', 'Grey Wagtail',
+    'Black Redstart', 'Redstart', 'Northern Mockingbird', 'Mockingbird', 'Northern Cardinal', 'Cardinal', 'Grackle', 'Common Grackle',
+    'Great-tailed Grackle', 'Cowbird', 'Brown-headed Cowbird', 'Hummingbird', 'Anna\'s Hummingbird', 'Ruby-throated Hummingbird',
+    'Woodpecker', 'Great Spotted Woodpecker', 'Downy Woodpecker', 'Green Woodpecker', 'Parakeet', 'Rose-ringed Parakeet',
+    'Monk Parakeet', 'Budgerigar', 'Rainbow Lorikeet', 'Lorikeet', 'Sulphur-crested Cockatoo', 'Cockatoo', 'Galah', 'Cockatiel',
+    'Kookaburra', 'Laughing Kookaburra', 'Noisy Miner', 'Magpie-lark', 'Willie Wagtail', 'Red-vented Bulbul', 'Bulbul',
+    'Red-whiskered Bulbul', 'Oriental Magpie-robin', 'Common Tailorbird', 'Hoopoe', 'Eurasian Hoopoe', 'Waxwing', 'Bohemian Waxwing',
+    'Cedar Waxwing', 'Nuthatch', 'Eurasian Nuthatch', 'Treecreeper', 'Goldcrest', 'Blackcap', 'Chiffchaff', 'Pelican',
+    'Brown Pelican', 'Kingfisher', 'Common Kingfisher', 'Peafowl', 'Indian Peafowl', 'Peacock', 'Chicken', 'Rooster', 'Junglefowl',
+    'Red Junglefowl', 'Turkey', 'Wild Turkey', 'Pheasant', 'Common Pheasant', 'Killdeer', 'Lapwing', 'Oystercatcher',
+    // reptiles and amphibians
+    'Gecko', 'House Gecko', 'Common House Gecko', 'Mediterranean House Gecko', 'Tokay Gecko', 'Green Iguana', 'Iguana', 'Anole',
+    'Green Anole', 'Brown Anole', 'Wall Lizard', 'Common Wall Lizard', 'Monitor Lizard', 'Asian Water Monitor', 'Water Monitor',
+    'Bengal Monitor', 'Lace Monitor', 'Blue-tongued Skink', 'Skink', 'Rat Snake', 'Garter Snake', 'Common Garter Snake',
+    'Grass Snake', 'Cobra', 'Indian Cobra', 'Spectacled Cobra', 'Rat Snake', 'Oriental Rat Snake', 'Python', 'Burmese Python',
+    'Carpet Python', 'Brown Snake', 'Eastern Brown Snake', 'American Alligator', 'Alligator', 'Red-eared Slider', 'Turtle',
+    'Common Toad', 'Toad', 'Cane Toad', 'American Toad', 'Asian Common Toad', 'Frog', 'Common Frog', 'Green Tree Frog',
+    'Australian Green Tree Frog', 'Coqui', 'Smooth Newt', 'Newt', 'Great Crested Newt',
+    // fish
+    'Goldfish', 'Koi', 'Carp', 'Common Carp', 'Guppy', 'Mosquitofish', 'Pike', 'Northern Pike', 'Perch', 'European Perch',
+    'Roach', 'Common Roach', 'Stickleback', 'Three-spined Stickleback', 'Eel', 'European Eel', 'Catfish', 'Tilapia', 'Bluegill',
+    // invertebrates
+    'Ant', 'Black Garden Ant', 'Pharaoh Ant', 'Argentine Ant', 'Carpenter Ant', 'Fire Ant', 'Honey Bee', 'Western Honey Bee',
+    'Bee', 'Bumblebee', 'Buff-tailed Bumblebee', 'Carpenter Bee', 'Wasp', 'Common Wasp', 'German Wasp', 'Yellowjacket',
+    'Paper Wasp', 'Hornet', 'European Hornet', 'Asian Hornet', 'Fly', 'Housefly', 'House Fly', 'Fruit Fly', 'Blowfly',
+    'Bluebottle', 'Mosquito', 'Common House Mosquito', 'Asian Tiger Mosquito', 'Yellow Fever Mosquito', 'Cockroach',
+    'American Cockroach', 'German Cockroach', 'Oriental Cockroach', 'Termite', 'Bed Bug', 'Bedbug', 'Flea', 'Cat Flea',
+    'Head Louse', 'Louse', 'Silverfish', 'Earwig', 'Common Earwig', 'Ladybird', 'Ladybug', 'Seven-spot Ladybird',
+    'Harlequin Ladybird', 'Stag Beetle', 'Beetle', 'June Bug', 'Japanese Beetle', 'Firefly', 'Moth', 'Clothes Moth',
+    'Hawk Moth', 'Butterfly', 'Cabbage White', 'Small White', 'Large White', 'Red Admiral', 'Peacock Butterfly',
+    'Painted Lady', 'Monarch Butterfly', 'Monarch', 'Small Tortoiseshell', 'Comma', 'Dragonfly', 'Damselfly', 'Cricket',
+    'House Cricket', 'Grasshopper', 'Praying Mantis', 'Mantis', 'Aphid', 'Cicada', 'Spider', 'House Spider', 'Giant House Spider',
+    'Garden Spider', 'European Garden Spider', 'Cross Spider', 'Daddy Long-legs', 'Cellar Spider', 'Jumping Spider',
+    'Zebra Spider', 'Black Widow', 'Redback Spider', 'Huntsman Spider', 'Wolf Spider', 'Orb-weaver', 'Woodlouse', 'Pill Bug',
+    'Centipede', 'House Centipede', 'Millipede', 'Earthworm', 'Worm', 'Slug', 'Leopard Slug', 'Snail', 'Garden Snail',
+    'Brown Garden Snail', 'Giant African Snail', 'Tick', 'Mite', 'Dust Mite', 'Scorpion',
+  ],
+};

@@ -101,6 +101,22 @@ describe('prompt bank', () => {
     expect(pool).toContain('kiwi');
     expect(pool).not.toContain('eagle');
   });
+  it('city prompts accept animals people really see in towns', () => {
+    const pool = promptPool({ tags: ['habitat:urban'] }, animals).map((a) => a.id);
+    for (const id of ['badger', 'european-badger', 'fox', 'pigeon', 'hedgehog', 'raccoon', 'sparrow']) expect(pool).toContain(id);
+    expect(pool).not.toContain('narwhal');
+    expect(pool).not.toContain('snow-leopard');
+  });
+  it('every prompt has answers most players know (no all-obscure prompts)', () => {
+    for (const p of prompts) {
+      const pool = promptPool(p, animals);
+      const famous = pool.filter((a) => a.popularity >= 90).length;
+      const known = pool.filter((a) => a.popularity >= 80).length;
+      expect(famous, p.text).toBeGreaterThanOrEqual(3);
+      expect(known, p.text).toBeGreaterThanOrEqual(8);
+      expect(p.tags, p.text).not.toContain('name:three-words');
+    }
+  });
 });
 
 describe('legendary answers', () => {

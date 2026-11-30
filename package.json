@@ -19,6 +19,7 @@
     "data:pageviews": "tsx scripts/fetch-pageviews.ts",
     "data:wikidata": "tsx scripts/fetch-wikidata.ts && tsx scripts/rank-wikidata.ts && tsx scripts/fetch-subspecies.ts",
     "data:enrich": "tsx scripts/fetch-enrich.ts",
+    "data:habitats": "tsx scripts/fetch-habitats.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
