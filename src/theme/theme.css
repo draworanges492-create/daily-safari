@@ -317,3 +317,10 @@ details > summary { cursor: pointer; }
 .paywall .price .muted { font-family: var(--sans); font-size: 0.9rem; }
 .paywall a.btn { text-decoration: none; }
 .paywall .btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+
+/* ------------------------------------------------------------------ how to play */
+.how-to { width: 100%; max-width: 440px; margin: 18px auto 0; text-align: left; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.how-to summary { cursor: pointer; padding: 12px 16px; font-weight: 600; font-size: 0.92rem; color: var(--text); }
+.how-to ol { margin: 0; padding: 0 16px 14px 34px; color: var(--text-soft); font-size: 0.9rem; line-height: 1.5; }
+.how-to li + li { margin-top: 6px; }
+.arc-num { color: var(--text-dim); font-variant-numeric: tabular-nums; margin-right: 10px; }

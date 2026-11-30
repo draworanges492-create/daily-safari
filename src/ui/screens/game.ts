@@ -12,6 +12,7 @@ import {
   totalScore,
   type GameState,
   type Round,
+  safariNumber,
 } from '../../game/engine';
 import { FREE_UNLIMITED } from '../../game/config';
 import { addToJournal, getSafariStats, getUnlimited, recordArchive, recordSafari, saveUnlimited, type SafariResult } from '../../game/storage';
@@ -126,8 +127,8 @@ function stopResult(app: App, state: GameState): Screen {
 /** Short title for the mode: "Daily Safari", "Archive · Mon 23 Nov", "Unlimited". */
 function modeTitle(state: GameState): string {
   if (state.config.mode === 'unlimited') return 'Unlimited';
-  if (state.config.mode === 'archive') return `Archive · ${prettyDate(state.config.date)}`;
-  return 'Daily Safari';
+  if (state.config.mode === 'archive') return `Archive · #${safariNumber(state.config.date)}`;
+  return `Daily Safari #${safariNumber(state.config.date)}`;
 }
 
 const TIER_EMOJI = ['🟫', '🟩', '🟦', '🟥', '🟨'];
@@ -135,7 +136,7 @@ const TIER_EMOJI = ['🟫', '🟩', '🟦', '🟥', '🟨'];
 /** Spoiler-free text to share: score plus the tier found at each stop. */
 export function shareText(state: GameState): string {
   const stops = state.rounds.map((r) => (r.answers[0] ? TIER_EMOJI[r.answers[0].tier - 1] : '⬛')).join('');
-  const title = state.config.mode === 'unlimited' ? 'Daily Safari · Unlimited' : `Daily Safari ${state.config.date}`;
+  const title = state.config.mode === 'unlimited' ? 'Daily Safari · Unlimited' : `Daily Safari #${safariNumber(state.config.date)}`;
   return `${title}\n${totalScore(state)} pts\n${stops}\n${SITE_URL}`;
 }
 
@@ -290,7 +291,7 @@ function finalScreen(app: App, state: GameState): Screen {
   const el = h(
     'main',
     null,
-    topbar(app, mode === 'unlimited' ? 'Unlimited' : prettyDate(state.config.date)),
+    topbar(app, mode === 'unlimited' ? 'Unlimited' : `#${safariNumber(state.config.date)} · ${prettyDate(state.config.date)}`),
     h(
       'section',
       { class: 'score-head center' },

@@ -1,9 +1,29 @@
 import { FREE_UNLIMITED, SAFARI_ROUNDS, SAFARI_SECONDS, TIERS } from '../../game/config';
-import { safariDate, totalScore } from '../../game/engine';
+import { safariDate, safariNumber, totalScore } from '../../game/engine';
 import { getSafariStats, getUnlimited } from '../../game/storage';
 import type { App, Screen } from '../app';
 import { countdownTo, prettyDate, tierBadge } from '../components';
 import { h } from '../dom';
+
+/** Three-line rules, open for first-time players and folded away after that. */
+function howToPlay(open: boolean): HTMLElement {
+  const top = TIERS.at(-1)!;
+  const low = TIERS[0];
+  const el = h(
+    'details',
+    { class: 'how-to' },
+    h('summary', null, 'How to play'),
+    h(
+      'ol',
+      null,
+      h('li', null, 'Each stop shows a prompt, like “a marsupial found only in Australia”. Type an animal that fits.'),
+      h('li', null, 'Wrong guess? Just try another. The first animal that fits locks in as your answer.'),
+      h('li', null, `Rarer answers score more: from ${low.name} (${low.points} pts) up to ${top.name} (${top.points} pts), the single most obscure answer.`),
+    ),
+  ) as HTMLDetailsElement;
+  el.open = open;
+  return el;
+}
 
 export function homeScreen(app: App): Screen {
   const today = safariDate();
@@ -42,7 +62,7 @@ export function homeScreen(app: App): Screen {
     'main',
     { class: 'home' },
     h('div', { class: 'topbar' }, h('span'), app.soundToggle()),
-    h('p', { class: 'label' }, prettyDate(today)),
+    h('p', { class: 'label' }, `#${safariNumber(today)} · ${prettyDate(today)}`),
     h('h1', null, 'Daily Safari'),
     h(
       'p',
@@ -50,6 +70,7 @@ export function homeScreen(app: App): Screen {
       `${SAFARI_ROUNDS} prompts · ${SAFARI_SECONDS} seconds · one animal each. The more obscure your answer, the more it scores.`,
     ),
     h('div', { class: 'menu' }, todayAction),
+    howToPlay(stats.played === 0 && !inProgress && !done),
     h(
       'div',
       { class: 'modes' },

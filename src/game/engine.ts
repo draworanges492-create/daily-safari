@@ -4,7 +4,7 @@
  */
 import type { Animal, TierNumber } from '../data/types';
 import type { Resolution } from '../validation/resolver';
-import { MIN_PLAYABLE_POOL, SAFARI_DIFFICULTY, SAFARI_SECONDS, tierDef } from './config';
+import { ARCHIVE_START, MIN_PLAYABLE_POOL, SAFARI_DIFFICULTY, SAFARI_SECONDS, tierDef } from './config';
 import type { GameData } from './data';
 import { mulberry32, seedFromString, shuffle } from './rng';
 
@@ -66,6 +66,12 @@ export type Feedback =
 // ---------------------------------------------------------------- creation
 
 /** Local date as YYYY-MM-DD — the safari changes at local midnight. */
+/** Running number of a day's safari: #1 is ARCHIVE_START. */
+export function safariNumber(date: string): number {
+  const day = (d: string) => Date.UTC(Number(d.slice(0, 4)), Number(d.slice(5, 7)) - 1, Number(d.slice(8, 10))) / 864e5;
+  return Math.round(day(date) - day(ARCHIVE_START)) + 1;
+}
+
 export function safariDate(now = new Date()): string {
   const p = (n: number) => String(n).padStart(2, '0');
   return `${now.getFullYear()}-${p(now.getMonth() + 1)}-${p(now.getDate())}`;

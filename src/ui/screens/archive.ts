@@ -1,5 +1,5 @@
 import { ARCHIVE_START } from '../../game/config';
-import { safariDate, totalScore } from '../../game/engine';
+import { safariDate, safariNumber, totalScore } from '../../game/engine';
 import { getSafariResult, previousDate } from '../../game/storage';
 import { UI_ICONS } from '../../theme/icons';
 import type { App, Screen } from '../app';
@@ -33,7 +33,7 @@ export function archiveScreen(app: App): Screen {
       h(
         'button',
         { type: 'button', class: result ? 'done' : '', onclick: () => { app.audio.play('click'); app.playArchive(date); } },
-        h('span', { class: 'arc-date' }, shortDate(date)),
+        h('span', { class: 'arc-date' }, h('span', { class: 'arc-num' }, `#${safariNumber(date)}`), shortDate(date)),
         status,
       ),
     );

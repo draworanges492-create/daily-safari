@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { SAFARI_ROUNDS, TIERS, tierDef } from '../../src/game/config';
 import {
+  safariNumber,
   chooseOption,
   createSafari,
   createUnlimited,
@@ -40,6 +41,16 @@ function safariWithPrompt(tags: string[]): GameState {
   s.rounds[0].promptId = prompt.id;
   return startRound(s, 1_000);
 }
+
+describe('safari number', () => {
+  it('counts days from the first archive day, across month and year ends', () => {
+    expect(safariNumber('2026-11-01')).toBe(1);
+    expect(safariNumber('2026-11-30')).toBe(30);
+    expect(safariNumber('2026-12-01')).toBe(31);
+    expect(safariNumber('2027-01-01')).toBe(62);
+    expect(safariNumber('2027-03-29')).toBe(149);
+  });
+});
 
 describe('daily safari creation', () => {
   it('deals 7 distinct playable prompts', () => {
