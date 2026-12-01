@@ -334,3 +334,21 @@ details > summary { cursor: pointer; }
 .how-to ol { margin: 0; padding: 0 16px 14px 34px; color: var(--text-soft); font-size: 0.9rem; line-height: 1.5; }
 .how-to li + li { margin-top: 6px; }
 .arc-num { color: var(--text-dim); font-variant-numeric: tabular-nums; margin-right: 10px; }
+
+/* ------------------------------------------------------------------ rarity, week, install */
+.rarity-line { margin: 6px 0 0; font-size: 0.86rem; color: var(--text-soft); }
+.rarest-find { margin-top: 10px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; }
+.rarest-find strong { font-family: var(--serif); font-size: 1.15rem; }
+.week { max-width: 400px; margin: 28px auto 0; }
+.week > .label { text-align: center; margin-bottom: 8px; }
+.week-bars { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; height: 110px; }
+.week-day { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; }
+.week-score { font-size: 0.7rem; color: var(--text-soft); font-variant-numeric: tabular-nums; min-height: 1em; }
+.week-track { flex: 1; width: 100%; max-width: 26px; display: flex; align-items: flex-end; border-bottom: 1px solid var(--line); }
+.week-bar { width: 100%; border-radius: 4px 4px 0 0; background: var(--accent); opacity: 0.75; }
+.week-day.today .week-bar { opacity: 1; }
+.week-label { font-size: 0.68rem; color: var(--text-dim); text-transform: uppercase; }
+.week-day.today .week-label { color: var(--text); font-weight: 600; }
+.install { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 12px; margin: 22px auto 0; max-width: 400px; text-align: center; }
+.install:empty { display: none; }
+.install p { width: 100%; margin: 0; }

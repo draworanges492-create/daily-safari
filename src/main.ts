@@ -1,7 +1,9 @@
 import './theme/theme.css';
 import { startAnalytics } from './analytics';
+import { watchInstall } from './install';
 import { startApp } from './ui/app';
 
+watchInstall();
 startApp(document.getElementById('app')!);
 startAnalytics();
 

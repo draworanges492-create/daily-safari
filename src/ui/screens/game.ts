@@ -99,6 +99,21 @@ function answerLine(app: App, r: Round): HTMLElement {
   return h('div', { class: 'answer-line none' }, h('span', { class: 'nm' }, 'No answer'), h('span', { class: 'pts' }, '0'));
 }
 
+/** How obscure your answer was among everything that fit. */
+function rarityLine(app: App, r: Round): HTMLElement | null {
+  const a = r.answers[0];
+  if (!a) return null;
+  const pool = [...app.data.pool(r.promptId)].map((id) => app.data.byId.get(id)!.popularity);
+  const mine = app.data.byId.get(a.animalId)!.popularity;
+  const pct = Math.round((100 * pool.filter((p) => p > mine).length) / pool.length);
+  const total = pool.length.toLocaleString();
+  return h(
+    'p',
+    { class: 'rarity-line' },
+    pct < 1 ? `One of the best-known of ${total} possible answers` : `More obscure than ${pct}% of the ${total} possible answers`,
+  );
+}
+
 /** The stop's Legendary answer, so every stop teaches you an animal. */
 function legendLine(app: App, r: Round): HTMLElement {
   const legends = [...app.data.legendary(r.promptId)].map((id) => app.data.byId.get(id)!);
@@ -133,6 +148,7 @@ function stopResult(app: App, state: GameState): Screen {
       { class: 'panel' },
       h('p', { class: 'label' }, app.data.promptById.get(round.promptId)!.text),
       answerLine(app, round),
+      rarityLine(app, round),
       legendLine(app, round),
     ),
     h('p', { class: 'muted center' }, `Total ${totalScore(state)} pts`),
@@ -316,6 +332,14 @@ function finalScreen(app: App, state: GameState): Screen {
       h('p', { class: 'big-score' }, total),
       newBest && h('p', { class: 'pb' }, 'New best'),
       h('p', { class: 'muted' }, `${answers.length} of ${state.rounds.length} stops scored`),
+      best &&
+        h(
+          'p',
+          { class: 'rarest-find' },
+          h('span', { class: 'label' }, 'Rarest find'),
+          h('strong', null, app.data.byId.get(best.animalId)!.name),
+          tierBadge(best.tier),
+        ),
     ),
     h('div', { class: 'section-title' }, h('span', { class: 'label' }, 'Field log'), h('span', { class: 'label dim' }, 'Tap a stop for every answer')),
     h('ol', { class: 'log' }, state.rounds.map((_, i) => logEntry(app, state, i))),
