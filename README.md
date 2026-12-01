@@ -86,6 +86,10 @@ no diet get one from what their article says they feed on (`scripts/diet-text.ts
 `wikipedia-diets.json` from the text cached by `data:habitats`. Introduced and
 invasive ranges are ignored, and pure sea animals stay off land continents.
 "Eats other animals" also accepts fish- and insect-eaters.
+Behaviours an article states outright ("mainly nocturnal", "a strong swimmer",
+"is migratory", "hibernates") are added too (`scripts/trait-text.ts`, written to
+`wikipedia-traits.json` by the same command); negated sentences ("does not
+hibernate", "non-venomous") and sentences about other animals are skipped.
 
 **Extra names.** `scripts/source/aliases.ts` adds names players type for
 animals already in the list (dog and cat breeds, "black panther", "joey"), and

@@ -134,6 +134,18 @@ describe('prompt bank', () => {
     }
     expect(r.resolve('flycatcher').kind).toBe('exact');
   });
+  it('behaviours from Wikipedia widen behaviour prompts; near-miss names no longer jump to the wrong animal', async () => {
+    expect(promptPool({ tags: ['class:mammal', 'behavior:nocturnal'] }, animals).length).toBeGreaterThan(900);
+    const migrates = promptPool({ tags: ['class:bird', 'behavior:migrates'] }, animals).map((a) => a.id);
+    for (const id of ['barn-swallow', 'arctic-tern', 'osprey']) expect(migrates, id).toContain(id);
+    for (const id of ['kiwi', 'peacock']) expect(migrates, id).not.toContain(id);
+    const { gameData } = await import('../../src/game/data');
+    const d = gameData();
+    for (const [typed, name] of [['catbird', 'Catbird'], ['thrasher', 'Thrasher'], ['maggot', 'Fly'], ['zebu', 'Cattle'], ['killer bee', 'Honey Bee']]) {
+      const res = d.resolver.resolve(typed);
+      expect(res.kind === 'exact' || res.kind === 'corrected' ? d.byId.get(res.animalId)?.name : res.kind, typed).toBe(name);
+    }
+  });
   it('every prompt has answers most players know (no all-obscure prompts)', () => {
     for (const p of prompts) {
       const pool = promptPool(p, animals);

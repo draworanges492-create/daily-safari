@@ -1,6 +1,6 @@
 {
- "animals": 13591,
- "terms": 20557,
+ "animals": 13604,
+ "terms": 20639,
  "phoneticGroups": {
   "ADR": [
    "adder",
@@ -176,6 +176,10 @@
   "BRWNKDRL": [
    "bar-winged-oriole",
    "bar-winged-rail"
+  ],
+  "MKT": [
+   "barbary-macaque",
+   "fly"
   ],
   "BRDRL": [
    "bare-eyed-rail",
@@ -528,6 +532,10 @@
    "cat",
    "tube-eye"
   ],
+  "TRT": [
+   "cat",
+   "trout"
+  ],
   "KTL": [
    "cattle",
    "long-eared-owl"
@@ -554,6 +562,10 @@
    "dog",
    "sea-otter"
   ],
+  "DRK": [
+   "cattle",
+   "duck"
+  ],
   "PR": [
    "chatham-pigeon",
    "payara",
@@ -567,6 +579,20 @@
   "XK": [
    "chicken",
    "cormorant"
+  ],
+  "KK": [
+   "chicken",
+   "common-wood-pigeon",
+   "cuckoo",
+   "fairy-tern",
+   "kagu",
+   "kaka",
+   "potoo"
+  ],
+  "PLT": [
+   "chicken",
+   "orange-river-white-eye",
+   "platy"
   ],
   "XNSKRT": [
    "chinese-egret",
@@ -616,6 +642,10 @@
    "cobra",
    "ethiopian-wolf"
   ],
+  "TTS": [
+   "coconut-crab",
+   "tit"
+  ],
   "KD": [
    "cod",
    "goat",
@@ -644,14 +674,6 @@
   "XL": [
    "common-rudd",
    "south-american-gray-fox"
-  ],
-  "KK": [
-   "common-wood-pigeon",
-   "cuckoo",
-   "fairy-tern",
-   "kagu",
-   "kaka",
-   "potoo"
   ],
   "KNK": [
    "conch",
@@ -1139,6 +1161,10 @@
    "horse",
    "peacock"
   ],
+  "APLS": [
+   "horse",
+   "sea-hare"
+  ],
   "SSPDR": [
    "house-spider",
    "sea-spider"
@@ -1310,9 +1336,21 @@
    "marozi",
    "moray-eel"
   ],
+  "MRTN": [
+   "marten",
+   "martin"
+  ],
+  "MRTNS": [
+   "marten",
+   "martin"
+  ],
   "MSKDK": [
    "masked-duck",
    "musk-duck"
+  ],
+  "MTMT": [
+   "mata-mata",
+   "motmot"
   ],
   "MNK": [
    "mink",
@@ -1397,10 +1435,6 @@
   "PRTS": [
    "olm",
    "parrot"
-  ],
-  "PLT": [
-   "orange-river-white-eye",
-   "platy"
   ],
   "ARKS": [
    "orca",
@@ -1660,9 +1694,17 @@
    "tegu",
    "tick"
   ],
+  "0RXR": [
+   "thrasher",
+   "thresher-shark"
+  ],
   "TJRXRK": [
    "tiger-shark",
    "tiger-shrike"
+  ],
+  "TT": [
+   "tit",
+   "titi-monkey"
   ],
   "TRTS": [
    "tortoise",
@@ -1895,6 +1937,11 @@
    1
   ],
   [
+   "king-jird",
+   "kingbird",
+   1
+  ],
+  [
    "kite",
    "mite",
    1
@@ -1926,7 +1973,17 @@
   ],
   [
    "marlin",
+   "martin",
+   1
+  ],
+  [
+   "marlin",
    "merlin",
+   1
+  ],
+  [
+   "marten",
+   "martin",
    1
   ],
   [

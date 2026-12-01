@@ -221,6 +221,8 @@ const BY_GROUP: Record<string, string[]> = {
 };
 const dietFile = join(ROOT, 'data-sources', 'wikipedia-diets.json');
 const minedDiets: Record<string, string[]> = existsSync(dietFile) ? JSON.parse(readFileSync(dietFile, 'utf8')) : {};
+const traitFile = join(ROOT, 'data-sources', 'wikipedia-traits.json');
+const minedTraits: Record<string, string[]> = existsSync(traitFile) ? JSON.parse(readFileSync(traitFile, 'utf8')) : {};
 let bodyTagged = 0;
 for (const a of animals) {
   const before = a.tags.length;
@@ -249,6 +251,11 @@ for (const a of animals) {
   if (tags.has('trait:cannot-fly')) tags.delete('behavior:flies');
   // Still no diet: what its Wikipedia article says it eats.
   if (![...tags].some((t) => t.startsWith('diet:'))) (minedDiets[a.id] ?? []).forEach((d) => tags.add(`diet:${d}`));
+  // Behaviours its article states outright ("mainly nocturnal", "a good swimmer").
+  for (const t of minedTraits[a.id] ?? []) {
+    if (t === 'behavior:solitary' && (tags.has('behavior:colony') || tags.has('behavior:herd') || tags.has('behavior:pack'))) continue;
+    tags.add(t);
+  }
   a.tags = [...tags];
   if (a.tags.length > before) bodyTagged++;
 }

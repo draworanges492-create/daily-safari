@@ -18,3 +18,17 @@ Pipit|bird|grassland|insectivore worldwide tiny brown|4|22|pipits
 Kinglet|bird|forest|insectivore nam europe tiny|4|20|kinglets
 Rosella|bird|forest,urban|herbivore australia small colorful|4|26|rosellas
 Mealworm|ins|farm,home|herbivore worldwide tiny|3|32|mealworms,mealworm beetle
+Fruit Bat|mam|forest,rainforest|herbivore africa asia australia nocturnal flies hangs|2|60|fruit bats
+Snake Eagle|bird|grassland,forest|carnivore africa asia europe large|3|42|snake eagles,serpent eagle,serpent eagles
+Mud Crab|crus|coast,wetland|carnivore asia australia africa medium shell claws|3|40|mud crabs,mangrove crab
+Motmot|bird|rainforest,forest|omnivore sam colorful small|4|30|motmots
+Titmouse|bird|forest,urban|omnivore nam tiny gray|3|36|titmice,tufted titmouse
+Tit|bird|forest,urban|omnivore europe asia africa tiny|3|38|tits
+Phoebe|bird|forest,urban|insectivore nam sam small|4|28|phoebes
+Catbird|bird|forest,urban|omnivore nam australia small gray|3|34|catbirds
+Thrasher|bird|desert,forest|omnivore nam small brown|4|28|thrashers
+Kingbird|bird|grassland,farm|insectivore nam sam small|4|26|kingbirds
+Martin|bird|urban,farm,river|insectivore worldwide tiny flies|3|36|martins
+June Bug|ins|forest,farm,urban|herbivore nam europe small flies|3|45|june bugs,june beetle,june beetles
+Wax Worm|ins|home,farm|herbivore worldwide tiny|4|24|wax worms,waxworm,waxworms,wax moth,greater wax moth
+Spongy Moth|ins|forest|herbivore europe asia nam small flies|3|40|gypsy moth,gypsy moths,spongy moths
