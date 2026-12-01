@@ -1,4 +1,5 @@
 import { ANIMAL_CLASSES, type Animal, type AnimalClass, type TierNumber } from '../../data/types';
+import { ACHIEVEMENTS, getAchievements, getLegendaryCount } from '../../game/achievements';
 import { tierDef } from '../../game/config';
 import { getJournal } from '../../game/storage';
 import { UI_ICONS } from '../../theme/icons';
@@ -70,6 +71,30 @@ export function journalScreen(app: App): Screen {
     h('div', null, h('dt', null, tierDef(t).name), h('dd', null, found.filter((a) => a.tier === t).length)),
   );
 
+  const earned = getAchievements();
+  const achievements = h(
+    'section',
+    { class: 'achievements', 'aria-label': 'Achievements' },
+    h(
+      'div',
+      { class: 'section-title' },
+      h('span', { class: 'label' }, 'Achievements'),
+      h('span', { class: 'label dim' }, `${ACHIEVEMENTS.filter((a) => earned[a.id]).length} of ${ACHIEVEMENTS.length} · ${getLegendaryCount()} Legendary found`),
+    ),
+    h(
+      'ul',
+      { class: 'ach-grid' },
+      ACHIEVEMENTS.map((a) =>
+        h(
+          'li',
+          { class: earned[a.id] ? 'got' : 'locked', title: earned[a.id] ? `Earned ${earned[a.id]}` : 'Not earned yet' },
+          h('strong', null, a.name),
+          h('span', null, a.description),
+        ),
+      ),
+    ),
+  );
+
   const el = h(
     'main',
     null,
@@ -95,9 +120,10 @@ export function journalScreen(app: App): Screen {
           'div',
           null,
           h('dl', { class: 'stats tiers5' }, byTier),
+          achievements,
           h('div', { class: 'missed-wrap journal-wrap' }, chips, search, list, h('div', { class: 'row spread' }, status, more)),
         )
-      : h('p', { class: 'muted center' }, 'Play a safari and every animal you name lands here.'),
+      : h('div', null, h('p', { class: 'muted center' }, 'Play a safari and every animal you name lands here.'), achievements),
   );
   return { el };
 }

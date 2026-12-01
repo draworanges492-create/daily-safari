@@ -74,6 +74,12 @@ counted on localhost. Besides page views it counts these events
 unlimited), `result-shared`, `result-copied`, `paywall-shown`,
 `paywall-checkout`, `unlimited-unlocked`.
 
+**Legendary facts.** After each stop the Legendary answer comes with a short
+Wikipedia blurb and a link (CC BY-SA). `npm run data:facts` writes
+`src/data/facts.json` from the article text cached by `npm run data:habitats`;
+re-run it when animals or prompts change, and commit the result (the build
+server has no cache).
+
 **Player reports.** When an answer is rejected, players can tap "It does fit"
 or "It's a real animal". These arrive as events too:
 `report-fits/<prompt id>/<animal id>` (an animal they think fits the prompt) and

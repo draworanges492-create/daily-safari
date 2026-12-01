@@ -15,12 +15,14 @@ import {
   safariNumber,
 } from '../../game/engine';
 import { FREE_UNLIMITED } from '../../game/config';
-import { addToJournal, getSafariStats, getUnlimited, recordArchive, recordSafari, saveUnlimited, type SafariResult } from '../../game/storage';
+import { checkAchievements, type Achievement } from '../../game/achievements';
+import { addToJournal, getJournal, getSafariStats, getUnlimited, recordArchive, recordSafari, saveUnlimited, type SafariResult } from '../../game/storage';
 import { UI_ICONS } from '../../theme/icons';
 import type { App, Screen } from '../app';
 import { countdownTo, prettyDate, tierBadge } from '../components';
 import { h, svg } from '../dom';
 import { roundScreen } from './round';
+import { factFor, wikipediaUrl } from '../../game/facts';
 
 export function gameScreen(app: App): Screen {
   const state = app.game!;
@@ -114,20 +116,27 @@ function rarityLine(app: App, r: Round): HTMLElement | null {
   );
 }
 
-/** The stop's Legendary answer, so every stop teaches you an animal. */
+/** The stop's Legendary answer, with a line about it, so every stop teaches you an animal. */
 function legendLine(app: App, r: Round): HTMLElement {
   const legends = [...app.data.legendary(r.promptId)].map((id) => app.data.byId.get(id)!);
   const yours = r.answers[0]?.animalId;
-  if (yours && legends.some((a) => a.id === yours)) {
-    return h('p', { class: 'legend-line' }, tierBadge(5), h('strong', null, 'You found the Legendary answer!'));
-  }
-  return h(
-    'p',
-    { class: 'legend-line' },
-    'Legendary answer:',
-    h('strong', null, legends.map((a) => a.name).join(' or ')),
-    h('span', null, `+${tierDef(5).points}`),
-  );
+  const line = yours && legends.some((a) => a.id === yours)
+    ? h('p', { class: 'legend-line' }, tierBadge(5), h('strong', null, 'You found the Legendary answer!'))
+    : h('p', { class: 'legend-line' }, 'Legendary answer:', h('strong', null, legends.map((a) => a.name).join(' or ')), h('span', null, `+${tierDef(5).points}`));
+  const wrap = h('div', null, line);
+  void factFor(legends[0].id).then((fact) => {
+    if (!fact) return;
+    wrap.append(
+      h(
+        'p',
+        { class: 'fact' },
+        fact.text,
+        ' ',
+        h('a', { href: wikipediaUrl(fact.title), target: '_blank', rel: 'noopener', class: 'fact-src' }, 'Wikipedia'),
+      ),
+    );
+  });
+  return wrap;
 }
 
 /** Straight after a stop: just what you locked in, then on to the next one. */
@@ -292,9 +301,20 @@ function finalScreen(app: App, state: GameState): Screen {
     app.setGame({ ...state, recorded: true }, { rerender: false });
     first = true;
   }
+  let unlocked: Achievement[] = [];
   if (first) {
     track(`safari-finish-${mode}`);
     addToJournal(answers.map((a) => a.animalId));
+    unlocked = checkAchievements(
+      {
+        stopTiers: state.rounds.map((r) => r.answers[0]?.tier ?? null),
+        score: total,
+        streak: mode === 'daily' ? getSafariStats().streak : 0,
+        journal: getJournal().size,
+      },
+      state.config.date,
+    );
+    unlocked.forEach((a) => track(`achievement-${a.id}`));
     app.audio.play('fanfare');
   }
   const stats = getSafariStats();
@@ -341,6 +361,14 @@ function finalScreen(app: App, state: GameState): Screen {
           tierBadge(best.tier),
         ),
     ),
+    unlocked.length > 0 &&
+      h(
+        'section',
+        { class: 'unlocked', role: 'status' },
+        h('p', { class: 'label' }, unlocked.length === 1 ? 'Achievement unlocked' : `${unlocked.length} achievements unlocked`),
+        h('ul', null, unlocked.map((a) => h('li', null, h('strong', null, a.name), h('span', null, a.description)))),
+        h('button', { class: 'btn ghost small', type: 'button', onclick: () => app.go('journal') }, 'See all achievements'),
+      ),
     h('div', { class: 'section-title' }, h('span', { class: 'label' }, 'Field log'), h('span', { class: 'label dim' }, 'Tap a stop for every answer')),
     h('ol', { class: 'log' }, state.rounds.map((_, i) => logEntry(app, state, i))),
     h('div', { class: 'section-title' }, h('span', { class: 'label' }, 'Logbook')),

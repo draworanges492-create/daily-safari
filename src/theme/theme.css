@@ -352,3 +352,21 @@ details > summary { cursor: pointer; }
 .install { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 12px; margin: 22px auto 0; max-width: 400px; text-align: center; }
 .install:empty { display: none; }
 .install p { width: 100%; margin: 0; }
+.fact { margin: 8px 0 0; font-size: 0.84rem; line-height: 1.45; color: var(--text-soft); animation: fade 0.25s ease-out; }
+.fact-src { color: var(--text-dim); font-size: 0.78rem; white-space: nowrap; }
+.fact-src:hover { color: var(--text); }
+
+/* ------------------------------------------------------------------ achievements */
+.unlocked { margin: 18px auto 6px; max-width: 460px; padding: 14px 16px; border-radius: var(--radius); border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); background: color-mix(in srgb, var(--accent) 10%, var(--panel)); text-align: center; animation: fade 0.3s ease-out; }
+.unlocked ul { list-style: none; padding: 0; margin: 8px 0 12px; display: grid; gap: 6px; }
+.unlocked li { display: flex; flex-direction: column; }
+.unlocked strong { font-family: var(--serif); font-size: 1.1rem; color: var(--accent); }
+.unlocked li span { font-size: 0.84rem; color: var(--text-soft); }
+.achievements { margin: 6px 0 22px; }
+.ach-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.ach-grid li { padding: 10px 12px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--panel); display: flex; flex-direction: column; gap: 2px; }
+.ach-grid strong { font-family: var(--serif); font-size: 0.98rem; }
+.ach-grid span { font-size: 0.76rem; color: var(--text-soft); line-height: 1.35; }
+.ach-grid li.got { border-color: color-mix(in srgb, var(--accent) 60%, transparent); }
+.ach-grid li.got strong { color: var(--accent); }
+.ach-grid li.locked { opacity: 0.5; }
