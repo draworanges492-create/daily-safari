@@ -7,9 +7,9 @@
  */
 
 /** Sentences that say where an animal lives. */
-const WHERE = /\b(habitats?|inhabits?|inhabiting|found (in|on|along|throughout|across|near)|lives? (in|on|along|near)|living in|occurs? (in|on|along)|occurring in|common (in|on)|frequents?|dwell|nests? (in|on)|breeds? (in|on)|roosts? (in|on)|resident (in|of)|adapted to|thrives? in|visits?|seen in)\b/;
+export const WHERE = /\b(habitats?|inhabits?|inhabiting|found (in|on|along|throughout|across|near)|lives? (in|on|along|near)|living in|occurs? (in|on|along)|occurring in|common (in|on)|frequents?|dwell|nests? (in|on)|breeds? (in|on)|roosts? (in|on)|resident (in|of)|adapted to|thrives? in|visits?|seen in)\b/;
 /** Sentences about threats or other species. */
-const SKIP = /\b(threat\w*|habitat (loss|destruction|degradation)|loss of|destruction|deforestation|logging|conversion|development|encroach\w*|fragmentation|declin\w*|extinct\w*|fossils?|introduced (to|into)|invasive|zoos?|captiv\w*|aquari\w*|museum|named after|film|song|novel)\b/;
+export const SKIP = /\b(threat\w*|habitat (loss|destruction|degradation)|loss of|destruction|deforestation|logging|conversion|development|encroach\w*|fragmentation|declin\w*|extinct\w*|fossils?|introduced (to|into)|invasive|zoos?|captiv\w*|aquari\w*|museum|named after|film|song|novel)\b/;
 
 const HABITAT_WORDS: [RegExp, string[]][] = [
   [/\b(tropical|subtropical) (or tropical )?(moist|wet) (lowland |montane )?forests?|\brain ?forests?|\bjungles?\b|\bcloud forests?/, ['rainforest', 'forest']],

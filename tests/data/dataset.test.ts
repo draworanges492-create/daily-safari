@@ -39,10 +39,10 @@ describe('prompt bank', () => {
   });
   it('mixes many kinds of concrete questions', () => {
     const families = new Set((prompts as { family: string }[]).map((p) => p.family));
-    for (const f of ['place', 'ocean', 'continent', 'weight', 'letters', 'kind']) expect(families).toContain(f);
+    for (const f of ['place', 'ocean', 'continent', 'weight', 'letters', 'group']) expect(families).toContain(f);
     const texts = prompts.map((p) => p.text);
     expect(texts).toContain('Name an animal found in the Indian Ocean');
-    expect(texts).toContain('Name a kind of shark');
+    expect(texts).toContain('Name a shark');
     // No vague relative sizes: only concrete weight classes.
     expect(prompts.some((p) => p.tags.some((t) => ['size:small', 'size:large', 'size:huge'].includes(t)))).toBe(false);
   });
@@ -116,14 +116,25 @@ describe('prompt bank', () => {
     expect(names('fish')).toContain('Catfish');
     expect(mammals).not.toContain('Lion');
   });
+  it('broad prompts have hundreds of answers, not a handful', () => {
+    const size = (...tags: string[]) => promptPool({ tags }, animals).length;
+    expect(size('class:mammal', 'region:north-america')).toBeGreaterThan(400);
+    expect(size('class:bird', 'region:africa')).toBeGreaterThan(800);
+    expect(size('class:mammal', 'feature:hooves')).toBeGreaterThan(300);
+    expect(size('region:south-america')).toBeGreaterThan(2000);
+  });
   it('every prompt has answers most players know (no all-obscure prompts)', () => {
     for (const p of prompts) {
       const pool = promptPool(p, animals);
       const famous = pool.filter((a) => a.popularity >= 90).length;
       const known = pool.filter((a) => a.popularity >= 80).length;
       expect(famous, p.text).toBeGreaterThanOrEqual(3);
-      expect(known, p.text).toBeGreaterThanOrEqual(8);
+      expect(known, p.text).toBeGreaterThanOrEqual(15);
+      expect(pool.length, p.text).toBeGreaterThanOrEqual(30);
       expect(p.tags, p.text).not.toContain('name:three-words');
+      // Never two narrow filters stacked ("found only in India" + "ends in R").
+      const narrow = p.tags.filter((t) => /^(endemic|status|letter|name):/.test(t) && !t.startsWith('name:kind-'));
+      expect(narrow.length, p.text).toBeLessThanOrEqual(1);
     }
   });
 });

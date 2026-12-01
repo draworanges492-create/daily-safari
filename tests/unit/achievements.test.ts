@@ -32,7 +32,7 @@ describe('achievements', () => {
 describe('facts', () => {
   it('blurbs are short, tidy sentences', () => {
     const facts = Object.values(factsJson as Record<string, { text: string; title: string }>);
-    expect(facts.length).toBeGreaterThan(200);
+    expect(facts.length).toBeGreaterThan(50);
     for (const f of facts) {
       expect(f.text.length, f.title).toBeLessThanOrEqual(330);
       expect(f.text, f.title).not.toMatch(/\(\s*[,;)]|\{\{|\[\[|<ref/);

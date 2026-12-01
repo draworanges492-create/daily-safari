@@ -20,6 +20,7 @@ import { normalize } from '../src/validation/normalize';
 import { DATA_DIR, writeJsonLines } from './lib';
 import { GROUPS, IUCN } from './source/groups';
 import { HABITAT_EXTRA } from './source/habitat-extra';
+import { regionOfPlace } from './region-text';
 import { NOT_HEAVY, OVER_1T, OVER_70KG } from './source/mass';
 import { existsSync } from 'node:fs';
 import { ROOT } from './lib';
@@ -125,11 +126,38 @@ if (existsSync(minedFile)) {
   for (const [id, habitats] of Object.entries(mined)) {
     const a = byId.get(id);
     // "home" stays hand-tagged (pets); the text can't tell a pet from a pest.
-    if (a) habitats.filter((h) => h !== 'home' && (!SEA_HABITATS.has(h) || livesInSea(a))).forEach((h) => addHabitat(a, h));
+    // "Farm" from text means fields nearby, so it's kept off big wild animals
+    // and wild cats: nobody "might see a tiger on a farm".
+    const wildBig = (listed(a!, over70) || listed(a!, over1t) || a!.tags.includes('group:cat')) && !a!.tags.some((t) => t === 'trait:domestic' || t === 'trait:farm' || t === 'trait:pet');
+    if (a) habitats.filter((h) => h !== 'home' && (!SEA_HABITATS.has(h) || livesInSea(a)) && !(h === 'farm' && wildBig)).forEach((h) => addHabitat(a, h));
   }
 }
 const byName = new Map<string, Animal[]>();
 for (const a of animals) for (const n of [a.name, ...a.aliases]) byName.set(normalize(n), [...(byName.get(normalize(n)) ?? []), a]);
+// ---------------------------------------------------------------- continents for untagged animals
+// 9,900 imported animals had no continent, so "a mammal native to North
+// America" rejected them all. Their Wikipedia articles (and the place they're
+// endemic to) say where they live. Hand-tagged continents are never changed,
+// and pure sea animals stay off land continents.
+const regionFile = join(ROOT, 'data-sources', 'wikipedia-regions.json');
+const minedRegions: Record<string, string[]> = existsSync(regionFile) ? JSON.parse(readFileSync(regionFile, 'utf8')) : {};
+const placeNames: Record<string, string> = existsSync(enrichFile) ? (JSON.parse(readFileSync(enrichFile, 'utf8')).places ?? {}) : {};
+const pureSea = (a: Animal) => a.habitats.some((h) => SEA_HABITATS.has(h)) && !a.habitats.some((h) => ['river', 'lake', 'freshwater', 'wetland'].includes(h));
+let regioned = 0;
+for (const a of animals) {
+  if (a.tags.some((t) => t.startsWith('region:')) || pureSea(a)) continue;
+  const fromEndemic = a.tags.filter((t) => t.startsWith('endemic:')).map((t) => regionOfPlace(placeNames[t.slice(8)] ?? '')).filter((r): r is string => !!r);
+  const regions = new Set([...fromEndemic, ...(minedRegions[a.id] ?? [])]);
+  // A subspecies without its own article lives where its parent does.
+  if (!regions.size && a.parentId) {
+    const parent = byId.get(a.parentId);
+    (parent?.tags ?? []).filter((t) => t.startsWith('region:')).forEach((t) => regions.add(t.slice(7)));
+  }
+  for (const r of regions) a.tags.push(`region:${r}`);
+  if (regions.size) regioned++;
+}
+console.log(`derive-tags: continents added to ${regioned} animals from Wikipedia text and endemic places`);
+
 const missingExtra: string[] = [];
 for (const [habitat, names] of Object.entries(HABITAT_EXTRA)) {
   for (const name of names) {
@@ -139,6 +167,58 @@ for (const [habitat, names] of Object.entries(HABITAT_EXTRA)) {
   }
 }
 if (missingExtra.length) console.warn(`derive-tags: ${missingExtra.length} habitat-extra names not in the dataset (fine): ${missingExtra.slice(0, 12).join(', ')}…`);
+
+// ---------------------------------------------------------------- body, behaviour and diet by class and group
+// Hand tags cover the famous animals; bulk-imported species had none, so "a
+// mammal with fur" missed thousands of real answers. These follow from what
+// kind of animal it is (every bird has feathers, every bovid hooves).
+const NO_FUR = /\b(hippopotamus|rhinoceros|elephant|naked mole|armadillo|pangolin|walrus|manatee|dugong)\b/;
+const FLIGHTLESS = /\b(kiwi|kakapo|ostrich|emu|rhea|cassowary|steamer duck|takahe|weka|flightless|dodo)\b/;
+const SCALELESS_FISH = /\b(eel|lamprey|hagfish|catfish|shark|ray|skate|chimaera|ratfish)\b/;
+const BY_GROUP: Record<string, string[]> = {
+  owl: ['diet:carnivore', 'behavior:nocturnal'], raptor: ['diet:carnivore'], heron: ['diet:piscivore'], kingfisher: ['diet:piscivore'],
+  hummingbird: ['diet:nectar'], sunbird: ['diet:nectar'], penguin: ['trait:cannot-fly', 'behavior:swims', 'diet:piscivore'], ratite: ['trait:cannot-fly'],
+  seabird: ['behavior:swims'], waterfowl: ['behavior:swims', 'feature:webbed-feet'],
+  bat: ['behavior:flies', 'feature:wings', 'behavior:nocturnal'], cat: ['diet:carnivore', 'feature:claws', 'feature:whiskers'],
+  canid: ['diet:carnivore'], cetacean: ['behavior:swims', 'feature:fins'], pinniped: ['behavior:swims', 'feature:whiskers', 'diet:piscivore'],
+  deer: ['diet:herbivore', 'feature:hooves', 'feature:antlers'], bovid: ['diet:herbivore', 'feature:hooves', 'feature:horns'], pig: ['feature:hooves'],
+  lagomorph: ['diet:herbivore', 'behavior:jumps'], squirrel: ['behavior:climbs'], marsupial: ['feature:pouch'], 'great-ape': ['behavior:climbs'],
+  snake: ['feature:no-legs', 'diet:carnivore'], viper: ['feature:venom', 'feature:no-legs', 'diet:carnivore'], elapid: ['feature:venom', 'feature:no-legs', 'diet:carnivore'],
+  crocodilian: ['diet:carnivore', 'behavior:swims'], turtle: ['feature:shell'], frog: ['behavior:jumps'], shark: ['diet:carnivore'],
+  spider: ['diet:carnivore'], scorpion: ['feature:venom', 'diet:carnivore'], cephalopod: ['feature:tentacles', 'feature:ink', 'behavior:swims'],
+  bivalve: ['feature:shell', 'diet:filter-feeder'], crab: ['feature:shell', 'feature:claws'], 'decapod-lobster': ['feature:shell', 'feature:claws'],
+  jellyfish: ['feature:tentacles'], lepidoptera: ['feature:wings', 'behavior:flies'], odonata: ['feature:wings', 'behavior:flies', 'diet:carnivore'],
+};
+let bodyTagged = 0;
+for (const a of animals) {
+  const before = a.tags.length;
+  const tags = new Set(a.tags);
+  const name = normalize(a.name);
+  const has = (g: string) => tags.has(`group:${g}`);
+  if (a.class === 'mammal' && !has('cetacean') && !NO_FUR.test(name)) tags.add('feature:fur');
+  if (a.class === 'bird') {
+    ['feature:feathers', 'feature:wings', 'feature:beak'].forEach((t) => tags.add(t));
+    const grounded = tags.has('trait:cannot-fly') || has('penguin') || has('ratite') || FLIGHTLESS.test(name);
+    if (!grounded) tags.add('behavior:flies');
+  }
+  if (a.class === 'fish') {
+    tags.add('feature:fins');
+    tags.add('behavior:swims');
+    if (!SCALELESS_FISH.test(name) && !has('shark') && !has('ray') && !has('eel') && !has('catfish')) tags.add('feature:scales');
+  }
+  if (a.class === 'reptile' && !has('turtle')) tags.add('feature:scales');
+  if (a.class === 'arachnid') tags.add('feature:eight-legs');
+  if (a.class === 'amphibian') tags.add('behavior:swims');
+  for (const [g, add] of Object.entries(BY_GROUP)) if (has(g)) add.forEach((t) => tags.add(t));
+  // A group's diet only fills a gap; it never overrides a hand-tagged one.
+  const diets = [...tags].filter((t) => t.startsWith('diet:'));
+  const handDiets = a.tags.filter((t) => t.startsWith('diet:'));
+  if (handDiets.length) for (const d of diets) if (!handDiets.includes(d)) tags.delete(d);
+  if (tags.has('trait:cannot-fly')) tags.delete('behavior:flies');
+  a.tags = [...tags];
+  if (a.tags.length > before) bodyTagged++;
+}
+console.log(`derive-tags: body/behaviour/diet tags added to ${bodyTagged} animals`);
 
 let heavy = 0;
 let marine = 0;

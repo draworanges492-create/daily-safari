@@ -40,15 +40,17 @@ function hidesAnimal(word: string, own: Set<string>, hidden: Set<string>): boole
 }
 
 /**
- * Another animal in the name: a separate word ("Turkey Vulture") or a
+ * Another animal in the name: a separate word before its kind ("Turkey Vulture") or a
  * well-known animal hidden inside a word ("Kingfisher", "Antbird", "Frogmouth").
  * People's names ("Bates's Swift") don't count.
  */
 function containsOtherAnimal(animal: Animal, sets: NameSets): boolean {
   const name = normalize(animal.name);
   const words = name.split(' ');
-  if (words.length > 1 && words.some((w) => sets.words.has(w) && w !== name)) return true;
+  // A separate word, but not the animal's own kind: "TURKEY Vulture" and
+  // "TIGER Shark" hide an animal; "Bengal Tiger" is just a tiger.
   const own = new Set([name, ...animal.aliases.map(normalize)]);
+  if (words.length > 1 && words.slice(0, -1).some((w) => sets.words.has(w) && !own.has(w))) return true;
   return animal.name
     .split(/[\s-]+/)
     .filter((w) => !/['’]/.test(w))

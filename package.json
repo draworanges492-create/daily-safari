@@ -24,7 +24,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "typecheck": "tsc --noEmit",
-    "data:facts": "tsx scripts/make-facts.ts"
+    "data:facts": "tsx scripts/make-facts.ts",
+    "data:regions": "tsx scripts/mine-regions.ts"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",

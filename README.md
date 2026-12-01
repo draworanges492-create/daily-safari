@@ -74,6 +74,16 @@ counted on localhost. Besides page views it counts these events
 unlimited), `result-shared`, `result-copied`, `paywall-shown`,
 `paywall-checkout`, `unlimited-unlocked`.
 
+**Traits and continents for every animal.** Hand tags only cover famous
+animals, so `derive-tags` fills in what follows from an animal's class and
+group (birds have feathers and wings and fly unless flightless, mammals have
+fur except whales and a few bare ones, bovids have hooves and horns, owls eat
+other animals, and so on). Animals with no hand-tagged continent get one from
+their Wikipedia article and the place they're endemic to: `npm run
+data:regions` writes `data-sources/wikipedia-regions.json` from the text cached
+by `data:habitats` (`scripts/region-text.ts`). Introduced ranges are ignored, and
+pure sea animals stay off land continents.
+
 **Legendary facts.** After each stop the Legendary answer comes with a short
 Wikipedia blurb and a link (CC BY-SA). `npm run data:facts` writes
 `src/data/facts.json` from the article text cached by `npm run data:habitats`;
@@ -165,13 +175,13 @@ Prompts are **generated** by `scripts/generate-prompts.ts` from *components*: a 
 | wordplay | whose name contains a colour, whose name hides another animal, with "fish" in its name that isn't actually a fish |
 | diet, feature, behavior, trait, color | eats fish, with a pouch, lives in herds, is endangered, is mostly white (only in combinations, never on their own) |
 
-Name rules always come last ("…that is endangered and whose name starts with A").
+**One or two broad ideas per prompt**, like "a bird native to Africa" or "a kind of deer": a few obvious answers, then a long tail of niche ones. Narrow filters (only found in one country, a letter or name rule, an IUCN status) appear on their own or with a class, never stacked ("found only in India and ends in R" left almost nothing anyone could think of). There are no three-part prompts. A pair must cut its smaller part to 85% or less (`NARROWING`), so "a mammal with fur" isn't just "a mammal" again. "A kind of deer" is dropped when "a deer" covers most of the same animals.
 
 Vague tags (relative sizes, "famously fast", "impressive claws"…) are never used, and pairs that add nothing ("found in the Pacific Ocean that swims") are skipped.
 
-**Every prompt needs at least 25 answers** (`MIN_PROMPT_POOL`; 20 for "a kind of…") and must actually rank into a proper pyramid (at least 3 Trailside and 3 Undergrowth answers). Each component's matching animals are computed once and combinations are intersections, so generating the bank from 13,000+ animals takes about 20 seconds. Prompts with identical pools are deduplicated, and a continent prompt must be at least half animals explicitly tagged with that continent. Worldwide land animals count for every continent, but worldwide *sea* animals, domestic animals and pets don't (a deep-sea crab or a house cat isn't "native to Europe"). A forest prompt also accepts rainforest animals.
+**Every prompt needs at least 100 answers** (`MIN_PROMPT_POOL`, `MIN_KIND_POOL`) and must actually rank into a proper pyramid (at least 3 Trailside and 3 Undergrowth answers). Each component's matching animals are computed once and combinations are intersections, so generating the bank from 13,000+ animals takes about 20 seconds. Prompts with identical pools are deduplicated, and a continent prompt must be at least half animals explicitly tagged with that continent. Worldwide land animals count for every continent, but worldwide *sea* animals, domestic animals and pets don't (a deep-sea crab or a house cat isn't "native to Europe"). A forest prompt also accepts rainforest animals.
 
-**Every prompt must be knowable:** at least 3 answers with popularity 90+ (roughly the 750 best-known animals) and 8 with 80+ (about 1,750), so a prompt can't pass on pool size alone when almost nobody could name an answer (`FAMOUS_POPULARITY`, `MIN_FAMOUS`, `KNOWN_POPULARITY`, `MIN_KNOWN`). Difficulty follows the number of well-known answers (12+ easy, 6–11 medium, 3–5 hard) and `minPool` is recorded and re-checked by validation. Each prompt in `prompts.json` has `id`, `text`, `tags`, `minPool`, `difficulty` (1–3) and `family`.
+**Every prompt must be knowable:** at least 3 answers with popularity 90+ (roughly the 750 best-known animals) and 15 with 80+ (about 1,750), so a prompt can't pass on pool size alone when almost nobody could name an answer (`FAMOUS_POPULARITY`, `MIN_FAMOUS`, `KNOWN_POPULARITY`, `MIN_KNOWN`). Difficulty follows the number of well-known answers (25+ easy, 12–24 medium, 3–11 hard) and `minPool` is recorded and re-checked by validation. Each prompt in `prompts.json` has `id`, `text`, `tags`, `minPool`, `difficulty` (1–3) and `family`.
 
 To add a new kind of question, add components in the generator (and a phrase in `scripts/source/prompt-phrases.ts` for plain tags). Tag forms supported by `src/game/pool.ts`: `letter:q`, `name:kind-shark`, `name:ends-a`, `name:letters-5`, `name:double-letter`, `name:same-ends`, `name:multiword`, `name:contains-fish`, `name:has-color`, `name:contains-animal`, `!tag` for negation and `a|b` for either.
 

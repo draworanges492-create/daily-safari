@@ -24,9 +24,9 @@ import { PHRASES, type Phrase } from './source/prompt-phrases';
 const animals = readJson<Animal[]>(join(DATA_DIR, 'animals.json'));
 
 /** Answers a prompt needs: enough for 3+ Trailside, Undergrowth, a Canopy, a long Deep Jungle tail and a Legendary. */
-export const MIN_PROMPT_POOL = 25;
+export const MIN_PROMPT_POOL = 100;
 /** "Name a kind of shark" pools are naturally smaller. */
-export const MIN_KIND_POOL = 20;
+export const MIN_KIND_POOL = 100;
 /**
  * Knowable prompts: every prompt needs a few answers most players know
  * (popularity is a percentile; 90+ is roughly the 750 best-known animals) and
@@ -37,7 +37,10 @@ export const MIN_KIND_POOL = 20;
 export const FAMOUS_POPULARITY = 90;
 export const MIN_FAMOUS = 3;
 export const KNOWN_POPULARITY = 80;
-export const MIN_KNOWN = 8;
+export const MIN_KNOWN = 15;
+
+/** A pair's pool must be at most this share of its smaller part. */
+const NARROWING = 0.85;
 
 /** Share of a continent prompt's pool that must be explicitly tagged with it. */
 const MIN_EXPLICIT_REGION_SHARE = 0.5;
@@ -144,7 +147,7 @@ add('letters', 'name:one-word', ['name:one-word'], { prep: 'whose name is a sing
 add('wordplay', 'name:has-color', ['name:has-color'], { prep: 'whose name contains a colour' });
 add('wordplay', 'name:contains-animal', ['name:contains-animal'], { prep: 'whose name hides another animal' });
 add('wordplay', 'name:contains-fish', ['name:contains-fish', '!class:fish'], { prep: 'with "fish" in its name that isn’t actually a fish' });
-add('wordplay', 'name:multiword', ['name:multiword'], { prep: 'whose name is at least two words' });
+// No "at least two words": nearly every animal fits, so it isn't a question.
 
 // ---------------------------------------------------------------- traits, features, behaviour, diet, colour
 const VAGUE = new Set([
@@ -190,6 +193,10 @@ for (const [tag, n] of endemicCounts) {
 // ---------------------------------------------------------------- combos
 /** Groups that may be paired (first is the "main" group for family purposes). */
 const PAIRS: [string, string][] = [
+  // Two broad ideas at most ("a bird native to Africa", "a mammal heavier than
+  // an adult human"). Narrow filters (only found in one country, a letter, an
+  // IUCN status) stay on their own or with a class, never stacked: "endemic to
+  // India and ends in R" leaves almost nothing anyone can think of.
   ['place', 'class'], ['ocean', 'class'], ['continent', 'class'], ['weight', 'class'], ['letters', 'class'],
   ['feature', 'class'], ['behavior', 'class'], ['trait', 'class'], ['diet', 'class'], ['color', 'class'],
   ['place', 'weight'], ['ocean', 'weight'], ['continent', 'weight'],
@@ -197,14 +204,9 @@ const PAIRS: [string, string][] = [
   ['place', 'feature'], ['ocean', 'feature'], ['continent', 'feature'],
   ['place', 'behavior'], ['ocean', 'behavior'], ['continent', 'behavior'],
   ['continent', 'trait'], ['ocean', 'trait'],
-  ['kind', 'place'], ['kind', 'ocean'], ['kind', 'continent'],
-  // groups: "Name an owl native to Asia", "Name a critically endangered frog"…
-  ['group', 'continent'], ['group', 'place'], ['group', 'ocean'], ['group', 'status'], ['group', 'endemic'],
-  ['group', 'letters'], ['group', 'weight'], ['group', 'diet'], ['group', 'feature'], ['group', 'behavior'], ['group', 'color'],
-  ['status', 'class'], ['status', 'continent'], ['status', 'endemic'], ['status', 'place'], ['status', 'ocean'],
-  ['endemic', 'class'], ['endemic', 'letters'], ['endemic', 'diet'],
-  ['wordplay', 'class'], ['wordplay', 'group'], ['kind', 'status'], ['kind', 'letters'], ['kind', 'endemic'],
-  ['status', 'letters'], ['status', 'weight'], ['status', 'diet'], ['status', 'feature'],
+  ['kind', 'continent'],
+  ['group', 'continent'], ['group', 'place'], ['group', 'ocean'],
+  ['status', 'class'], ['endemic', 'class'], ['wordplay', 'class'],
 ];
 
 /**
@@ -212,16 +214,7 @@ const PAIRS: [string, string][] = [
  * critically endangered frog whose name starts with A". [subject group,
  * second, third]; each part must narrow the pool.
  */
-const TRIPLES: [string, string, string][] = [
-  ['class', 'status', 'continent'],
-  ['class', 'status', 'endemic'],
-  ['group', 'status', 'continent'],
-  ['class', 'continent', 'letters'],
-  ['group', 'continent', 'letters'],
-  ['class', 'place', 'diet'],
-  ['class', 'continent', 'diet'],
-  ['class', 'continent', 'feature'],
-];
+const TRIPLES: [string, string, string][] = [];
 /** Broad on their own ("Name an animal that swims"): only used in pairs. */
 const PAIR_ONLY_GROUPS = new Set(['diet', 'feature', 'behavior', 'color', 'trait']);
 /** Groups that only stand alone or with a class. */
@@ -255,7 +248,7 @@ const famousIn = (pool: Animal[]) => pool.filter((a) => a.popularity >= FAMOUS_P
 function grade(pool: Animal[]): { difficulty: 1 | 2 | 3; minPool: number } {
   const famous = famousIn(pool);
   const minPool = pool.length >= 200 ? 150 : pool.length >= 80 ? 60 : MIN_KIND_POOL;
-  return { difficulty: famous >= 12 ? 1 : famous >= 6 ? 2 : 3, minPool };
+  return { difficulty: famous >= 25 ? 1 : famous >= 12 ? 2 : 3, minPool };
 }
 
 /** Big enough, knowable, and the real per-prompt ranking gives a proper pyramid (3+ Trailside and Undergrowth). */
@@ -344,11 +337,12 @@ for (const [ga, gb] of PAIRS) {
       const parts = gb === 'class' ? [b, a] : [a, b];
       // A group is the subject, so it never pairs with a class or another subject.
       if (ga === 'group' && gb === 'class') continue;
-      // A pair must narrow both components.
+      // A pair must narrow both components...
       const pool = sizeOf(parts);
       const pa = sizeOf([a]);
       const pb = sizeOf([b]);
-      if (pool === pa || pool === pb) continue;
+      // ...by a real amount: "a mammal with fur" is just "a mammal".
+      if (pool > NARROWING * Math.min(pa, pb)) continue;
       consider(parts, ga);
     }
   }
@@ -369,6 +363,20 @@ for (const [g1, g2, g3] of TRIPLES) {
         consider(parts, g2 === 'status' ? 'status' : g3);
       }
     }
+  }
+}
+
+// "Name a kind of deer" next to "Name a deer": keep the group (it also takes
+// moose and elk) and drop a kind prompt whose answers it mostly covers.
+const poolIds = (p: Prompt) => new Set(promptPool(p, animals).map((a) => a.id));
+const groupPools = prompts.filter((p) => p.family === 'group' && p.tags.length === 1).map(poolIds);
+for (let i = prompts.length - 1; i >= 0; i--) {
+  const p = prompts[i];
+  if (p.family !== 'kind' || p.tags.length !== 1) continue;
+  const ids = [...poolIds(p)];
+  if (groupPools.some((g) => ids.filter((id) => g.has(id)).length >= ids.length * 0.6)) {
+    prompts.splice(i, 1);
+    rejected.duplicate++;
   }
 }
 
