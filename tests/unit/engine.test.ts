@@ -67,10 +67,11 @@ describe('daily safari creation', () => {
     expect(a).not.toEqual(c);
   });
   it('every stop is a different kind of question', () => {
-    for (const date of ['2026-01-01', '2026-06-15', '2027-03-09']) {
-      const families = createSafari(data, date).rounds.map((r) => data.promptById.get(r.promptId)!.family);
+    // Real prompts only: the fixed test prompts above share one family.
+    const real = createGameData(animals as Animal[], prompts as Prompt[]);
+    for (const date of ['2026-01-01', '2026-06-15', '2027-03-09', '2026-12-01']) {
+      const families = createSafari(real, date).rounds.map((r) => real.promptById.get(r.promptId)!.family);
       expect(new Set(families).size).toBe(families.length);
-      expect(families).not.toContain('test');
     }
   });
   it('uses the local calendar date', () => {

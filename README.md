@@ -79,10 +79,17 @@ animals, so `derive-tags` fills in what follows from an animal's class and
 group (birds have feathers and wings and fly unless flightless, mammals have
 fur except whales and a few bare ones, bovids have hooves and horns, owls eat
 other animals, and so on). Animals with no hand-tagged continent get one from
-their Wikipedia article and the place they're endemic to: `npm run
-data:regions` writes `data-sources/wikipedia-regions.json` from the text cached
-by `data:habitats` (`scripts/region-text.ts`). Introduced ranges are ignored, and
-pure sea animals stay off land continents.
+their Wikipedia article and the place they're endemic to; hand-tagged animals
+get an extra continent only when two separate sentences name it. Animals with
+no diet get one from what their article says they feed on (`scripts/diet-text.ts`).
+`npm run data:regions` writes `data-sources/wikipedia-regions.json` and
+`wikipedia-diets.json` from the text cached by `data:habitats`. Introduced and
+invasive ranges are ignored, and pure sea animals stay off land continents.
+"Eats other animals" also accepts fish- and insect-eaters.
+
+**Extra names.** `scripts/source/aliases.ts` adds names players type for
+animals already in the list (dog and cat breeds, "black panther", "joey"), and
+`scripts/source/families.txt` adds family names like flycatcher and shrike.
 
 **Legendary facts.** After each stop the Legendary answer comes with a short
 Wikipedia blurb and a link (CC BY-SA). `npm run data:facts` writes

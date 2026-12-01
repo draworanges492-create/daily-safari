@@ -21,6 +21,7 @@ import { DATA_DIR, writeJsonLines } from './lib';
 import { GROUPS, IUCN } from './source/groups';
 import { HABITAT_EXTRA } from './source/habitat-extra';
 import { regionOfPlace } from './region-text';
+import { EXTRA_ALIASES } from './source/aliases';
 import { NOT_HEAVY, OVER_1T, OVER_70KG } from './source/mass';
 import { existsSync } from 'node:fs';
 import { ROOT } from './lib';
@@ -128,8 +129,9 @@ if (existsSync(minedFile)) {
     // "home" stays hand-tagged (pets); the text can't tell a pet from a pest.
     // "Farm" from text means fields nearby, so it's kept off big wild animals
     // and wild cats: nobody "might see a tiger on a farm".
-    const wildBig = (listed(a!, over70) || listed(a!, over1t) || a!.tags.includes('group:cat')) && !a!.tags.some((t) => t === 'trait:domestic' || t === 'trait:farm' || t === 'trait:pet');
-    if (a) habitats.filter((h) => h !== 'home' && (!SEA_HABITATS.has(h) || livesInSea(a)) && !(h === 'farm' && wildBig)).forEach((h) => addHabitat(a, h));
+    if (!a) continue;
+    const wildBig = (listed(a, over70) || listed(a, over1t) || a.tags.includes('group:cat')) && !a.tags.some((t) => t === 'trait:domestic' || t === 'trait:farm' || t === 'trait:pet');
+    habitats.filter((h) => h !== 'home' && (!SEA_HABITATS.has(h) || livesInSea(a)) && !(h === 'farm' && wildBig)).forEach((h) => addHabitat(a, h));
   }
 }
 const byName = new Map<string, Animal[]>();
@@ -140,14 +142,28 @@ for (const a of animals) for (const n of [a.name, ...a.aliases]) byName.set(norm
 // endemic to) say where they live. Hand-tagged continents are never changed,
 // and pure sea animals stay off land continents.
 const regionFile = join(ROOT, 'data-sources', 'wikipedia-regions.json');
-const minedRegions: Record<string, string[]> = existsSync(regionFile) ? JSON.parse(readFileSync(regionFile, 'utf8')) : {};
+const minedRegions: Record<string, Record<string, number>> = existsSync(regionFile) ? JSON.parse(readFileSync(regionFile, 'utf8')) : {};
 const placeNames: Record<string, string> = existsSync(enrichFile) ? (JSON.parse(readFileSync(enrichFile, 'utf8')).places ?? {}) : {};
 const pureSea = (a: Animal) => a.habitats.some((h) => SEA_HABITATS.has(h)) && !a.habitats.some((h) => ['river', 'lake', 'freshwater', 'wetland'].includes(h));
+/** Sentences naming a continent before it's added to an animal that already has hand-tagged ones. */
+const CONFIRM_SENTENCES = 2;
 let regioned = 0;
+let widened = 0;
 for (const a of animals) {
-  if (a.tags.some((t) => t.startsWith('region:')) || pureSea(a)) continue;
+  if (pureSea(a)) continue;
+  const had = a.tags.filter((t) => t.startsWith('region:')).map((t) => t.slice(7));
+  const mined = minedRegions[a.id] ?? {};
+  if (had.length) {
+    // Widen hand-tagged animals only on firm evidence (cheetahs live in Iran,
+    // capybaras in Panama), never "worldwide" ones.
+    if (had.includes('worldwide')) continue;
+    const extra = Object.keys(mined).filter((r) => mined[r] >= CONFIRM_SENTENCES && !had.includes(r));
+    extra.forEach((r) => a.tags.push(`region:${r}`));
+    if (extra.length) widened++;
+    continue;
+  }
   const fromEndemic = a.tags.filter((t) => t.startsWith('endemic:')).map((t) => regionOfPlace(placeNames[t.slice(8)] ?? '')).filter((r): r is string => !!r);
-  const regions = new Set([...fromEndemic, ...(minedRegions[a.id] ?? [])]);
+  const regions = new Set([...fromEndemic, ...Object.keys(mined)]);
   // A subspecies without its own article lives where its parent does.
   if (!regions.size && a.parentId) {
     const parent = byId.get(a.parentId);
@@ -156,6 +172,7 @@ for (const a of animals) {
   for (const r of regions) a.tags.push(`region:${r}`);
   if (regions.size) regioned++;
 }
+console.log(`derive-tags: continents widened for ${widened} hand-tagged animals`);
 console.log(`derive-tags: continents added to ${regioned} animals from Wikipedia text and endemic places`);
 
 const missingExtra: string[] = [];
@@ -167,6 +184,19 @@ for (const [habitat, names] of Object.entries(HABITAT_EXTRA)) {
   }
 }
 if (missingExtra.length) console.warn(`derive-tags: ${missingExtra.length} habitat-extra names not in the dataset (fine): ${missingExtra.slice(0, 12).join(', ')}…`);
+
+// ---------------------------------------------------------------- extra aliases (breeds, nicknames)
+const missingAlias: string[] = [];
+for (const [name, extra] of Object.entries(EXTRA_ALIASES)) {
+  const a = animals.find((x) => normalize(x.name) === normalize(name));
+  if (!a) {
+    missingAlias.push(name);
+    continue;
+  }
+  const have = new Set(a.aliases.map(normalize));
+  for (const al of extra) if (!have.has(normalize(al))) a.aliases.push(al);
+}
+if (missingAlias.length) console.warn(`derive-tags: alias targets not in the dataset: ${missingAlias.join(', ')}`);
 
 // ---------------------------------------------------------------- body, behaviour and diet by class and group
 // Hand tags cover the famous animals; bulk-imported species had none, so "a
@@ -189,6 +219,8 @@ const BY_GROUP: Record<string, string[]> = {
   bivalve: ['feature:shell', 'diet:filter-feeder'], crab: ['feature:shell', 'feature:claws'], 'decapod-lobster': ['feature:shell', 'feature:claws'],
   jellyfish: ['feature:tentacles'], lepidoptera: ['feature:wings', 'behavior:flies'], odonata: ['feature:wings', 'behavior:flies', 'diet:carnivore'],
 };
+const dietFile = join(ROOT, 'data-sources', 'wikipedia-diets.json');
+const minedDiets: Record<string, string[]> = existsSync(dietFile) ? JSON.parse(readFileSync(dietFile, 'utf8')) : {};
 let bodyTagged = 0;
 for (const a of animals) {
   const before = a.tags.length;
@@ -215,6 +247,8 @@ for (const a of animals) {
   const handDiets = a.tags.filter((t) => t.startsWith('diet:'));
   if (handDiets.length) for (const d of diets) if (!handDiets.includes(d)) tags.delete(d);
   if (tags.has('trait:cannot-fly')) tags.delete('behavior:flies');
+  // Still no diet: what its Wikipedia article says it eats.
+  if (![...tags].some((t) => t.startsWith('diet:'))) (minedDiets[a.id] ?? []).forEach((d) => tags.add(`diet:${d}`));
   a.tags = [...tags];
   if (a.tags.length > before) bodyTagged++;
 }

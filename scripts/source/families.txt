@@ -1,0 +1,20 @@
+# Family names players type for groups of birds and other animals (2026-12-01).
+# Name | class | habitats | tag tokens | tier | popularity | aliases
+Flycatcher|bird|forest|insectivore worldwide tiny|3|40|flycatchers,fly catcher
+Shrike|bird|grassland,farm|carnivore worldwide small|3|36|shrikes,butcherbird,butcher bird
+Vireo|bird|forest|insectivore nam sam tiny|4|22|vireos
+Grackle|bird|urban,farm,wetland|omnivore nam sam medium black|3|34|grackles,common grackle
+Cowbird|bird|farm,grassland|omnivore nam sam small black|4|24|cowbirds
+Junco|bird|forest|herbivore nam tiny gray|4|26|juncos,dark-eyed junco,snowbird
+Towhee|bird|forest|omnivore nam small|4|22|towhees
+Nutcracker|bird|forest,mountain|herbivore europe asia nam medium|4|24|nutcrackers
+Wigeon|bird|lake,wetland|herbivore worldwide medium swims webbed migrates|4|20|wigeons,widgeon
+Godwit|bird|coast,wetland|insectivore worldwide medium migrates longneck|4|24|godwits
+Sapsucker|bird|forest|insectivore nam small|4|22|sapsuckers
+Flicker|bird|forest,urban|insectivore nam sam medium|4|26|flickers
+Siskin|bird|forest|herbivore europe asia nam tiny yellow|4|20|siskins
+Honeyeater|bird|forest|nectar australia small|4|22|honeyeaters,honey eater
+Pipit|bird|grassland|insectivore worldwide tiny brown|4|22|pipits
+Kinglet|bird|forest|insectivore nam europe tiny|4|20|kinglets
+Rosella|bird|forest,urban|herbivore australia small colorful|4|26|rosellas
+Mealworm|ins|farm,home|herbivore worldwide tiny|3|32|mealworms,mealworm beetle

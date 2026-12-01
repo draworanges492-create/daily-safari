@@ -123,6 +123,17 @@ describe('prompt bank', () => {
     expect(size('class:mammal', 'feature:hooves')).toBeGreaterThan(300);
     expect(size('region:south-america')).toBeGreaterThan(2000);
   });
+  it('"eats other animals" takes fish- and insect-eaters; breeds and nicknames are recognised', async () => {
+    const pool = promptPool({ tags: ['class:bird', 'diet:carnivore'] }, animals).map((a) => a.id);
+    for (const id of ['penguin', 'owl', 'heron']) expect(pool).toContain(id);
+    const { gameData } = await import('../../src/game/data');
+    const r = gameData().resolver;
+    for (const [typed, id] of [['golden retriever', 'dog'], ['maine coon', 'cat'], ['black panther', 'leopard'], ['joey', 'kangaroo']]) {
+      const res = r.resolve(typed);
+      expect(res.kind === 'exact' || res.kind === 'corrected' ? res.animalId : res.kind, typed).toBe(id);
+    }
+    expect(r.resolve('flycatcher').kind).toBe('exact');
+  });
   it('every prompt has answers most players know (no all-obscure prompts)', () => {
     for (const p of prompts) {
       const pool = promptPool(p, animals);

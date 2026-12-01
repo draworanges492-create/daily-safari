@@ -58,18 +58,25 @@ const RE = new RegExp(`(?<![\\w-])(${NAMES.map(escape).join('|')})(?![\\w-])`, '
 const NOT_PLACE = /\b(Victoria (Falls|crowned|amazonica)|Amazon (parrot|molly|kingfisher|river dolphin)|Java (sparrow)|Congo (eel|tetra))\b/g;
 
 /** Places it was brought to, not where it comes from. */
-const NOT_NATIVE = /\b(introduc\w*|feral|naturali[sz]ed|escaped|released|farmed|farms?|vagrants?|accidental|rare visitor|occasionally)\b/;
+const NOT_NATIVE = /\b(introduc\w*|established|invad\w*|invasive|spread (to|into)|non-native|pest|feral|naturali[sz]ed|escaped|released|farmed|farms?|vagrants?|accidental|rare visitor|occasionally)\b/;
 
 /** Continents named in the "where it lives" sentences of a text. */
-export function regionsFromText(text: string): string[] {
-  const found = new Set<string>();
+export function regionsFromText(text: string, minSentences = 1): string[] {
+  const counts = regionCounts(text);
+  return Object.keys(counts).filter((r) => counts[r] >= minSentences);
+}
+
+/** In how many "where it lives" sentences each continent is named. */
+export function regionCounts(text: string): Record<string, number> {
+  const counts: Record<string, number> = {};
   const sentences = text.replace(/\s+/g, ' ').split(/(?<=[.!?])\s+(?=[A-Z])/);
   for (const raw of sentences) {
     const lower = raw.toLowerCase();
     if (!WHERE.test(lower) || SKIP.test(lower) || NOT_NATIVE.test(lower)) continue;
-    for (const m of raw.replace(NOT_PLACE, '').matchAll(RE)) found.add(PLACES[m[1]]);
+    const here = new Set([...raw.replace(NOT_PLACE, '').matchAll(RE)].map((m) => PLACES[m[1]]));
+    for (const r of here) counts[r] = (counts[r] ?? 0) + 1;
   }
-  return [...found];
+  return counts;
 }
 
 /** Continent of a place name (for endemic tags), if it has one. */

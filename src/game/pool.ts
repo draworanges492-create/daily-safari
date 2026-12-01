@@ -8,6 +8,11 @@ const HABITAT_INCLUDES: Record<string, string[]> = {
   forest: ['rainforest'],
 };
 
+/** "Eats other animals" also takes fish-eaters and insect-eaters (a penguin, an anteater). */
+const DIET_INCLUDES: Record<string, string[]> = {
+  carnivore: ['piscivore', 'insectivore'],
+};
+
 const COLOR_WORDS =['black', 'white', 'red', 'blue', 'green', 'golden', 'yellow', 'gray', 'grey', 'brown', 'pink', 'purple', 'orange', 'silver'];
 
 /** Hidden inside a word only counts for animals most players know. */
@@ -100,6 +105,8 @@ export function matchesTag(animal: Animal, tag: string, all: readonly Animal[] =
       if (value === 'has-color') return name.split(' ').some((w) => COLOR_WORDS.includes(w));
       if (value === 'contains-animal') return containsOtherAnimal(animal, nameSetFor(all));
       return matchesNameRule(name, value);
+    case 'diet':
+      return animal.tags.includes(tag) || (DIET_INCLUDES[value] ?? []).some((x) => animal.tags.includes(`diet:${x}`));
     case 'region':
       // "worldwide" land and freshwater animals count for every inhabited
       // continent (not the poles or Madagascar, which have their own very

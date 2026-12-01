@@ -1,6 +1,6 @@
 {
- "animals": 13576,
- "terms": 20419,
+ "animals": 13591,
+ "terms": 20557,
  "phoneticGroups": {
   "ADR": [
    "adder",
@@ -18,6 +18,10 @@
    "african-wild-dog",
    "mallard",
    "yak"
+  ],
+  "AKT": [
+   "agouti",
+   "dog"
   ],
   "AKK": [
    "akeke-e",
@@ -95,6 +99,7 @@
   ],
   "RSL": [
    "asian-swamp-eel",
+   "rosella",
    "ross-seal"
   ],
   "RKFX": [
@@ -236,6 +241,7 @@
    "beluga",
    "bleak",
    "blue-coua",
+   "cattle",
    "mountain-black-eye"
   ],
   "WTL": [
@@ -328,6 +334,10 @@
    "blue-acara",
    "cape-crow",
    "pinyon-jay"
+  ],
+  "BLDK": [
+   "blue-duck",
+   "dog"
   ],
   "BLFNX": [
    "blue-finch",
@@ -428,6 +438,7 @@
   ],
   "KLK": [
    "bushbaby",
+   "cat",
    "colugo",
    "horsefly",
    "kaluga"
@@ -444,6 +455,10 @@
    "cairo-spiny-mouse",
    "gray-spiny-mouse"
   ],
+  "KRJ": [
+   "canada-jay",
+   "dog"
+  ],
   "KNDR": [
    "candiru",
    "condor",
@@ -457,6 +472,14 @@
    "moose",
    "mosquito",
    "mouse"
+  ],
+  "KRKL": [
+   "caracal",
+   "grackle"
+  ],
+  "KRKLS": [
+   "caracal",
+   "grackle"
   ],
   "KRKR": [
    "caracara",
@@ -492,6 +515,19 @@
    "cat",
    "skate"
   ],
+  "SMS": [
+   "cat",
+   "hausa-mouse",
+   "house-mouse"
+  ],
+  "MNKN": [
+   "cat",
+   "manakin"
+  ],
+  "TB": [
+   "cat",
+   "tube-eye"
+  ],
   "KTL": [
    "cattle",
    "long-eared-owl"
@@ -510,10 +546,12 @@
   ],
   "FR": [
    "cattle",
-   "veery"
+   "veery",
+   "vireo"
   ],
   "STR": [
    "cattle",
+   "dog",
    "sea-otter"
   ],
   "PR": [
@@ -646,6 +684,7 @@
   ],
   "PK": [
    "corroboree-frog",
+   "dog",
    "paca",
    "pacu",
    "pig",
@@ -760,6 +799,50 @@
    "dog",
    "eurasian-bullfinch"
   ],
+  "SK": [
+   "dog",
+   "manatee",
+   "osprey",
+   "saiga",
+   "salmon",
+   "skua"
+  ],
+  "KL": [
+   "dog",
+   "galah",
+   "hawk-owl",
+   "koala",
+   "pollock",
+   "seagull"
+  ],
+  "ARK": [
+   "dog",
+   "orca"
+  ],
+  "KRND": [
+   "dog",
+   "sea-lily"
+  ],
+  "WPT": [
+   "dog",
+   "elk"
+  ],
+  "MLTS": [
+   "dog",
+   "many-banded-shell-dweller"
+  ],
+  "KKP": [
+   "dog",
+   "kakapo"
+  ],
+  "PNTR": [
+   "dog",
+   "jaguar"
+  ],
+  "MT": [
+   "dog",
+   "mite"
+  ],
   "JKS": [
    "donkey",
    "gecko"
@@ -843,13 +926,6 @@
   "KBNFPR": [
    "gaboon-viper",
    "viper"
-  ],
-  "KL": [
-   "galah",
-   "hawk-owl",
-   "koala",
-   "pollock",
-   "seagull"
   ],
   "SS": [
    "ganges-river-dolphin",
@@ -998,10 +1074,6 @@
    "hatchetfish",
    "wels-catfish"
   ],
-  "SMS": [
-   "hausa-mouse",
-   "house-mouse"
-  ],
   "AKP": [
    "hawai-i-akepa",
    "okapi"
@@ -1041,6 +1113,14 @@
   "KDR": [
    "hog-deer",
    "key-deer"
+  ],
+  "NTR": [
+   "honeyeater",
+   "nutria"
+  ],
+  "NTRS": [
+   "honeyeater",
+   "nutria"
   ],
   "DDPT": [
    "hooded-pitohui",
@@ -1104,6 +1184,10 @@
   "JFNMN": [
    "javan-munia",
    "javan-myna"
+  ],
+  "SNBRD": [
+   "junco",
+   "sunbird"
   ],
   "RDKT": [
    "jungle-cat",
@@ -1201,13 +1285,6 @@
   "MNT": [
    "manatee",
    "manta-ray"
-  ],
-  "SK": [
-   "manatee",
-   "osprey",
-   "saiga",
-   "salmon",
-   "skua"
   ],
   "MNTS": [
    "manatee",
@@ -1505,6 +1582,14 @@
   "KMNSL": [
    "seal",
    "sole"
+  ],
+  "XRK": [
+   "shark",
+   "shrike"
+  ],
+  "XRKS": [
+   "shark",
+   "shrike"
   ],
   "XP": [
    "sheep",
@@ -1882,6 +1967,11 @@
   [
    "pere-davids-mole",
    "pere-davids-vole",
+   1
+  ],
+  [
+   "pigeon",
+   "wigeon",
    1
   ],
   [
