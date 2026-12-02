@@ -134,6 +134,13 @@ describe('prompt bank', () => {
     }
     expect(r.resolve('flycatcher').kind).toBe('exact');
   });
+  it('"native to" sentences place animals on their continent, without passing mentions', () => {
+    const has = (name: string, region: string) => animals.find((a) => a.name === name)!.tags.includes(`region:${region}`);
+    expect(has('Fox Squirrel', 'north-america')).toBe(true);
+    expect(has('Grey Parrot', 'africa')).toBe(true);
+    expect(has('Olive Baboon', 'africa')).toBe(true);
+    expect(has("Cooper's Hawk", 'europe')).toBe(false);
+  });
   it('behaviours from Wikipedia widen behaviour prompts; near-miss names no longer jump to the wrong animal', async () => {
     expect(promptPool({ tags: ['class:mammal', 'behavior:nocturnal'] }, animals).length).toBeGreaterThan(900);
     const migrates = promptPool({ tags: ['class:bird', 'behavior:migrates'] }, animals).map((a) => a.id);

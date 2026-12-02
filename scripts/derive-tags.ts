@@ -163,7 +163,11 @@ for (const a of animals) {
     continue;
   }
   const fromEndemic = a.tags.filter((t) => t.startsWith('endemic:')).map((t) => regionOfPlace(placeNames[t.slice(8)] ?? '')).filter((r): r is string => !!r);
-  const regions = new Set([...fromEndemic, ...Object.keys(mined)]);
+  // Continents the article dwells on: named in a full sentence, and at least a
+  // quarter as often as the main one (a passing "also in Europe" is dropped).
+  const top = Math.max(0, ...Object.values(mined));
+  const firm = Object.keys(mined).filter((r) => mined[r] >= Math.max(top >= 1 ? 1 : top, top / 4));
+  const regions = new Set([...fromEndemic, ...firm]);
   // A subspecies without its own article lives where its parent does.
   if (!regions.size && a.parentId) {
     const parent = byId.get(a.parentId);

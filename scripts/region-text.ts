@@ -48,6 +48,7 @@ const PLACES: Record<string, string> = {
   // Australia and New Zealand
   Australia: AU, 'New Zealand': AU, Tasmania: AU, Queensland: AU, 'New South Wales': AU, Victoria: AU, 'Western Australia': AU,
   'Northern Territory': AU, 'South Australia': AU,
+  'Middle East': AS, Mesoamerica: NA, 'Indochina': AS, 'Horn of Africa': AF, 'West Africa': AF, 'East Africa': AF,
 };
 
 // Longest first, so "South Africa" is read before "Africa", "New Mexico" before "Mexico".
@@ -60,6 +61,14 @@ const NOT_PLACE = /\b(Victoria (Falls|crowned|amazonica)|Amazon (parrot|molly|ki
 /** Places it was brought to, not where it comes from. */
 const NOT_NATIVE = /\b(introduc\w*|established|invad\w*|invasive|spread (to|into)|non-native|pest|feral|naturali[sz]ed|escaped|released|farmed|farms?|vagrants?|accidental|rare visitor|occasionally)\b/;
 
+/** Sentences about an animal's range that WHERE misses ("native to North America"). */
+const RANGE = /\b(native (to|of)|endemic (to|of)|resident breeders? in|breeds? (across|throughout)|ranges? (from|across|throughout|over|in)|distributed|distribution|occurs? (across|throughout)|resident in)\b/;
+/** "An African parrot", "a South American penguin": only in the opening sentence. */
+const ADJ: Record<string, string> = {
+  African: AF, Asian: AS, European: EU, 'North American': NA, 'Central American': NA, 'South American': SA, Australian: AU, Malagasy: MG,
+};
+const ADJ_RE = new RegExp(`\\b(?:is|was|are) (?:a|an|the)? ?(?:[\\w-]+ ){0,3}?(${Object.keys(ADJ).sort((a, b) => b.length - a.length).join('|')}) `);
+
 /** Continents named in the "where it lives" sentences of a text. */
 export function regionsFromText(text: string, minSentences = 1): string[] {
   const counts = regionCounts(text);
@@ -70,12 +79,24 @@ export function regionsFromText(text: string, minSentences = 1): string[] {
 export function regionCounts(text: string): Record<string, number> {
   const counts: Record<string, number> = {};
   const sentences = text.replace(/\s+/g, ' ').split(/(?<=[.!?])\s+(?=[A-Z])/);
-  for (const raw of sentences) {
+  sentences.forEach((raw, i) => {
     const lower = raw.toLowerCase();
-    if (!WHERE.test(lower) || SKIP.test(lower) || NOT_NATIVE.test(lower)) continue;
-    const here = new Set([...raw.replace(NOT_PLACE, '').matchAll(RE)].map((m) => PLACES[m[1]]));
-    for (const r of here) counts[r] = (counts[r] ?? 0) + 1;
-  }
+    if (SKIP.test(lower) || NOT_NATIVE.test(lower)) return;
+    const here = new Set<string>();
+    if (i === 0) {
+      const adj = raw.match(ADJ_RE);
+      if (adj) here.add(ADJ[adj[1]]);
+    }
+    const where = WHERE.test(lower);
+    const range = RANGE.test(lower) && !/\b(no|nor|not|namely|related|relatives?|other species|congeners?|sister species|models?|niche)\b/.test(lower);
+    if (where || range) {
+      for (const m of raw.replace(NOT_PLACE, '').matchAll(RE)) here.add(PLACES[m[1]]);
+      if (/\bthe Americas\b/.test(raw)) [NA, SA].forEach((r) => here.add(r));
+    }
+    // Range and lead-adjective sentences count half: enough to place an
+    // untagged animal, not enough on their own to widen a hand-tagged one.
+    for (const r of here) counts[r] = (counts[r] ?? 0) + (where ? 1 : 0.5);
+  });
   return counts;
 }
 

@@ -80,7 +80,7 @@ group (birds have feathers and wings and fly unless flightless, mammals have
 fur except whales and a few bare ones, bovids have hooves and horns, owls eat
 other animals, and so on). Animals with no hand-tagged continent get one from
 their Wikipedia article and the place they're endemic to; hand-tagged animals
-get an extra continent only when two separate sentences name it. Animals with
+get an extra continent only when two separate sentences name it. "Native to…" and range sentences, and the opening "an African parrot", also place untagged animals (at half weight, so they never widen hand tags alone); a continent mentioned only in passing is dropped. Animals with
 no diet get one from what their article says they feed on (`scripts/diet-text.ts`).
 `npm run data:regions` writes `data-sources/wikipedia-regions.json` and
 `wikipedia-diets.json` from the text cached by `data:habitats`. Introduced and
